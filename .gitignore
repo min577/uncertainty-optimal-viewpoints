@@ -1,0 +1,11 @@
+# never commit credentials or local environment
+.env
+*.key
+__pycache__/
+*.pyc
+.venv/
+
+# raw captures and session folders are tens of GB; see README
+data/sessions/
+**/images/
+**/depths/

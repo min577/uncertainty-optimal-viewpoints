@@ -1,0 +1,13 @@
+budget,strategy,success_pct,mean_ci_mm,mean_abs_err_mm,catastrophic,n_eval
+3,passive,58.7,133.98,35.65,33,92
+3,random,29.3,25.99,5.19,0,92
+3,coverage,44.6,8.97,4.25,0,92
+3,uncertainty,90.2,9.66,5.2,2,92
+4,passive,67.4,65.57,16.63,14,92
+4,random,40.2,17.27,5.48,1,92
+4,coverage,84.8,9.41,4.18,0,92
+4,uncertainty,98.9,5.79,4.44,1,92
+6,passive,88.0,38.54,12.59,12,92
+6,random,92.4,42.88,11.67,10,92
+6,coverage,96.7,8.14,4.88,1,92
+6,uncertainty,98.9,4.8,4.29,1,92

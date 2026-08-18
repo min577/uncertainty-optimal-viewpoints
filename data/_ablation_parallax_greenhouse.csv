@@ -1,0 +1,991 @@
+plant,petiole,budget,strategy,gt_mm,ok,ci_mm,abs_err_mm,catastrophic,pool,views
+greenhouse_p10,1,2,parallax,48.0,1,3.255,4.618,0,15,3 13
+greenhouse_p10,1,2,coverage,48.0,0,,,0,15,12 24
+greenhouse_p10,1,2,uncertainty,48.0,0,,,0,15,0 12
+greenhouse_p10,1,3,parallax,48.0,1,7.059,3.81,0,15,0 3 13
+greenhouse_p10,1,3,coverage,48.0,0,,,0,15,5 12 24
+greenhouse_p10,1,3,uncertainty,48.0,0,,,0,15,0 12 24
+greenhouse_p10,1,4,parallax,48.0,1,8.583,4.304,0,15,0 1 3 13
+greenhouse_p10,1,4,coverage,48.0,0,,,0,15,3 5 12 24
+greenhouse_p10,1,4,uncertainty,48.0,0,,,0,15,0 1 12 24
+greenhouse_p10,1,5,parallax,48.0,1,7.538,4.301,0,15,0 1 2 3 13
+greenhouse_p10,1,5,coverage,48.0,0,,,0,15,3 5 9 12 24
+greenhouse_p10,1,5,uncertainty,48.0,1,17.06,4.918,0,15,0 1 12 24 30
+greenhouse_p10,1,6,parallax,48.0,1,8.64,2.585,0,15,0 1 2 3 5 13
+greenhouse_p10,1,6,coverage,48.0,1,33.761,6.569,0,15,3 5 9 12 16 24
+greenhouse_p10,1,6,uncertainty,48.0,1,8.019,3.801,0,15,0 1 12 13 24 30
+greenhouse_p10,1,7,parallax,48.0,1,8.797,3.088,0,15,0 1 2 3 5 8 13
+greenhouse_p10,1,7,coverage,48.0,1,11.52,1.036,0,15,3 5 9 12 13 16 24
+greenhouse_p10,1,7,uncertainty,48.0,1,6.695,3.364,0,15,0 1 12 13 14 24 30
+greenhouse_p10,2,2,parallax,49.0,1,2.535,9.408,0,16,7 17
+greenhouse_p10,2,2,coverage,49.0,0,,,0,16,19 26
+greenhouse_p10,2,2,uncertainty,49.0,0,,,0,16,1 26
+greenhouse_p10,2,3,parallax,49.0,1,5.65,8.987,0,16,1 7 17
+greenhouse_p10,2,3,coverage,49.0,0,,,0,16,19 26 30
+greenhouse_p10,2,3,uncertainty,49.0,1,16.739,3.222,0,16,1 7 26
+greenhouse_p10,2,4,parallax,49.0,1,7.011,8.56,0,16,1 2 7 17
+greenhouse_p10,2,4,coverage,49.0,0,,,0,16,6 19 26 30
+greenhouse_p10,2,4,uncertainty,49.0,1,9.286,7.675,0,16,1 7 17 26
+greenhouse_p10,2,5,parallax,49.0,1,6.41,8.264,0,16,1 2 3 7 17
+greenhouse_p10,2,5,coverage,49.0,0,,,0,16,6 19 26 28 30
+greenhouse_p10,2,5,uncertainty,49.0,1,9.285,6.173,0,16,1 7 17 26 28
+greenhouse_p10,2,6,parallax,49.0,1,9.843,9.113,0,16,1 2 3 4 7 17
+greenhouse_p10,2,6,coverage,49.0,1,35.08,4.418,0,16,2 6 19 26 28 30
+greenhouse_p10,2,6,uncertainty,49.0,1,9.315,6.371,0,16,1 7 17 18 26 28
+greenhouse_p10,2,7,parallax,49.0,1,9.701,8.018,0,16,1 2 3 4 5 7 17
+greenhouse_p10,2,7,coverage,49.0,1,30.817,6.321,0,16,2 3 6 19 26 28 30
+greenhouse_p10,2,7,uncertainty,49.0,1,9.043,6.369,0,16,1 3 7 17 18 26 28
+greenhouse_p10,3,2,parallax,48.0,1,23.932,0.676,0,16,16 17
+greenhouse_p10,3,2,coverage,48.0,0,,,0,16,19 26
+greenhouse_p10,3,2,uncertainty,48.0,0,,,0,16,1 26
+greenhouse_p10,3,3,parallax,48.0,1,43.326,17.12,0,16,2 16 17
+greenhouse_p10,3,3,coverage,48.0,0,,,0,16,19 26 30
+greenhouse_p10,3,3,uncertainty,48.0,1,86.68,14.21,0,16,1 17 26
+greenhouse_p10,3,4,parallax,48.0,1,45.016,4.969,0,16,2 4 16 17
+greenhouse_p10,3,4,coverage,48.0,1,12.399,1.485,0,16,6 19 26 30
+greenhouse_p10,3,4,uncertainty,48.0,1,10.824,0.621,0,16,1 17 19 26
+greenhouse_p10,3,5,parallax,48.0,1,11.35,2.942,0,16,2 4 16 17 19
+greenhouse_p10,3,5,coverage,48.0,1,11.213,0.524,0,16,6 13 19 26 30
+greenhouse_p10,3,5,uncertainty,48.0,1,9.729,0.576,0,16,1 7 17 19 26
+greenhouse_p10,3,6,parallax,48.0,1,9.012,2.625,0,16,2 4 7 16 17 19
+greenhouse_p10,3,6,coverage,48.0,1,10.019,0.912,0,16,6 13 19 26 28 30
+greenhouse_p10,3,6,uncertainty,48.0,1,9.001,0.518,0,16,1 5 7 17 19 26
+greenhouse_p10,3,7,parallax,48.0,1,8.655,1.048,0,16,2 4 7 16 17 19 26
+greenhouse_p10,3,7,coverage,48.0,1,10.863,0.82,0,16,2 6 13 19 26 28 30
+greenhouse_p10,3,7,uncertainty,48.0,1,8.743,0.48,0,16,1 5 7 16 17 19 26
+greenhouse_p11,1,2,parallax,128.0,1,4.787,5.122,0,22,3 18
+greenhouse_p11,1,2,coverage,128.0,0,,,0,22,19 26
+greenhouse_p11,1,2,uncertainty,128.0,1,5.511,6.064,0,22,0 18
+greenhouse_p11,1,3,parallax,128.0,1,4.133,1.373,0,22,3 6 18
+greenhouse_p11,1,3,coverage,128.0,0,,,0,22,19 26 30
+greenhouse_p11,1,3,uncertainty,128.0,1,3.381,1.412,0,22,0 6 18
+greenhouse_p11,1,4,parallax,128.0,1,5.251,2.015,0,22,3 4 6 18
+greenhouse_p11,1,4,coverage,128.0,0,,,0,22,9 19 26 30
+greenhouse_p11,1,4,uncertainty,128.0,1,3.281,0.685,0,22,0 3 6 18
+greenhouse_p11,1,5,parallax,128.0,1,4.024,1.508,0,22,3 4 6 18 26
+greenhouse_p11,1,5,coverage,128.0,0,,,0,22,6 9 19 26 30
+greenhouse_p11,1,5,uncertainty,128.0,1,3.86,2.757,0,22,0 3 6 18 29
+greenhouse_p11,1,6,parallax,128.0,1,4.972,1.418,0,22,3 4 6 18 19 26
+greenhouse_p11,1,6,coverage,128.0,0,,,0,22,6 9 19 23 26 30
+greenhouse_p11,1,6,uncertainty,128.0,1,3.301,3.053,0,22,0 3 6 18 29 30
+greenhouse_p11,1,7,parallax,128.0,1,4.192,0.564,0,22,0 3 4 6 18 19 26
+greenhouse_p11,1,7,coverage,128.0,0,,,0,22,6 9 13 19 23 26 30
+greenhouse_p11,1,7,uncertainty,128.0,1,3.831,2.647,0,22,0 3 6 9 18 29 30
+greenhouse_p11,2,2,parallax,96.0,1,2.798,7.607,0,17,13 26
+greenhouse_p11,2,2,coverage,96.0,0,,,0,17,19 26
+greenhouse_p11,2,2,uncertainty,96.0,1,3.444,8.972,0,17,1 26
+greenhouse_p11,2,3,parallax,96.0,1,3.951,6.523,0,17,13 19 26
+greenhouse_p11,2,3,coverage,96.0,1,4.694,7.55,0,17,19 26 30
+greenhouse_p11,2,3,uncertainty,96.0,1,2.397,7.813,0,17,1 13 26
+greenhouse_p11,2,4,parallax,96.0,1,3.214,7.314,0,17,1 13 19 26
+greenhouse_p11,2,4,coverage,96.0,1,4.681,7.392,0,17,9 19 26 30
+greenhouse_p11,2,4,uncertainty,96.0,1,2.363,7.839,0,17,1 13 16 26
+greenhouse_p11,2,5,parallax,96.0,1,3.079,6.929,0,17,1 2 13 19 26
+greenhouse_p11,2,5,coverage,96.0,1,5.146,5.468,0,17,9 12 19 26 30
+greenhouse_p11,2,5,uncertainty,96.0,1,2.159,7.53,0,17,1 13 14 16 26
+greenhouse_p11,2,6,parallax,96.0,1,3.247,7.142,0,17,1 2 3 13 19 26
+greenhouse_p11,2,6,coverage,96.0,1,5.095,5.483,0,17,6 9 12 19 26 30
+greenhouse_p11,2,6,uncertainty,96.0,1,2.335,7.374,0,17,1 9 13 14 16 26
+greenhouse_p11,2,7,parallax,96.0,1,3.154,6.929,0,17,1 2 3 6 13 19 26
+greenhouse_p11,2,7,coverage,96.0,1,4.65,5.114,0,17,6 9 12 14 19 26 30
+greenhouse_p11,2,7,uncertainty,96.0,1,2.105,7.409,0,17,1 9 13 14 15 16 26
+greenhouse_p11,3,2,parallax,120.0,1,3.685,3.45,0,17,17 26
+greenhouse_p11,3,2,coverage,120.0,0,,,0,17,19 26
+greenhouse_p11,3,2,uncertainty,120.0,0,,,0,17,0 12
+greenhouse_p11,3,3,parallax,120.0,1,5.025,4.308,0,17,17 18 26
+greenhouse_p11,3,3,coverage,120.0,1,5.215,3.804,0,17,19 26 30
+greenhouse_p11,3,3,uncertainty,120.0,1,5.812,1.139,0,17,0 2 12
+greenhouse_p11,3,4,parallax,120.0,1,6.095,3.548,0,17,12 17 18 26
+greenhouse_p11,3,4,coverage,120.0,1,5.437,6.867,0,17,0 19 26 30
+greenhouse_p11,3,4,uncertainty,120.0,1,5.562,1.372,0,17,0 1 2 12
+greenhouse_p11,3,5,parallax,120.0,1,5.344,3.401,0,17,12 17 18 19 26
+greenhouse_p11,3,5,coverage,120.0,1,5.038,6.049,0,17,0 12 19 26 30
+greenhouse_p11,3,5,uncertainty,120.0,1,3.784,2.869,0,17,0 1 2 12 26
+greenhouse_p11,3,6,parallax,120.0,1,5.344,5.223,0,17,0 12 17 18 19 26
+greenhouse_p11,3,6,coverage,120.0,1,6.144,4.884,0,17,0 6 12 19 26 30
+greenhouse_p11,3,6,uncertainty,120.0,1,3.084,2.272,0,17,0 1 2 12 16 26
+greenhouse_p11,3,7,parallax,120.0,1,4.513,3.976,0,17,0 1 12 17 18 19 26
+greenhouse_p11,3,7,coverage,120.0,1,5.296,7.732,0,17,0 6 12 19 23 26 30
+greenhouse_p11,3,7,uncertainty,120.0,1,2.692,1.64,0,17,0 1 2 12 15 16 26
+greenhouse_p11,4,2,parallax,128.0,1,3.234,2.585,0,26,8 27
+greenhouse_p11,4,2,coverage,128.0,0,,,0,26,18 26
+greenhouse_p11,4,2,uncertainty,128.0,1,3.477,1.471,0,26,0 27
+greenhouse_p11,4,3,parallax,128.0,1,4.947,3.209,0,26,8 20 27
+greenhouse_p11,4,3,coverage,128.0,0,,,0,26,18 26 30
+greenhouse_p11,4,3,uncertainty,128.0,1,2.674,2.104,0,26,0 8 27
+greenhouse_p11,4,4,parallax,128.0,1,5.283,3.752,0,26,1 8 20 27
+greenhouse_p11,4,4,coverage,128.0,1,11.92,7.102,0,26,18 21 26 30
+greenhouse_p11,4,4,uncertainty,128.0,1,2.481,2.076,0,26,0 8 9 27
+greenhouse_p11,4,5,parallax,128.0,1,5.014,3.783,0,26,1 5 8 20 27
+greenhouse_p11,4,5,coverage,128.0,1,11.759,7.953,0,26,18 21 25 26 30
+greenhouse_p11,4,5,uncertainty,128.0,1,2.394,2.377,0,26,0 8 9 18 27
+greenhouse_p11,4,6,parallax,128.0,1,5.862,3.699,0,26,1 5 8 13 20 27
+greenhouse_p11,4,6,coverage,128.0,1,12.835,8.504,0,26,6 18 21 25 26 30
+greenhouse_p11,4,6,uncertainty,128.0,1,2.463,3.362,0,26,0 3 8 9 18 27
+greenhouse_p11,4,7,parallax,128.0,1,5.15,3.038,0,26,1 5 8 13 20 27 28
+greenhouse_p11,4,7,coverage,128.0,1,10.565,7.358,0,26,6 13 18 21 25 26 30
+greenhouse_p11,4,7,uncertainty,128.0,1,2.854,3.45,0,26,0 1 3 8 9 18 27
+greenhouse_p12,1,2,parallax,93.0,1,2.308,1.266,0,17,13 27
+greenhouse_p12,1,2,coverage,93.0,0,,,0,17,18 27
+greenhouse_p12,1,2,uncertainty,93.0,1,2.329,2.928,0,17,1 27
+greenhouse_p12,1,3,parallax,93.0,1,4.602,1.937,0,17,13 25 27
+greenhouse_p12,1,3,coverage,93.0,1,6.648,0.272,0,17,18 27 30
+greenhouse_p12,1,3,uncertainty,93.0,1,1.946,2.218,0,17,1 14 27
+greenhouse_p12,1,4,parallax,93.0,1,3.308,2.06,0,17,1 13 25 27
+greenhouse_p12,1,4,coverage,93.0,1,5.856,2.013,0,17,18 25 27 30
+greenhouse_p12,1,4,uncertainty,93.0,1,1.791,1.817,0,17,1 14 17 27
+greenhouse_p12,1,5,parallax,93.0,1,2.873,2.103,0,17,1 2 13 25 27
+greenhouse_p12,1,5,coverage,93.0,1,6.133,1.698,0,17,12 18 25 27 30
+greenhouse_p12,1,5,uncertainty,93.0,1,1.842,2.739,0,17,1 6 14 17 27
+greenhouse_p12,1,6,parallax,93.0,1,2.618,1.713,0,17,1 2 3 13 25 27
+greenhouse_p12,1,6,coverage,93.0,1,4.259,1.911,0,17,7 12 18 25 27 30
+greenhouse_p12,1,6,uncertainty,93.0,1,1.573,2.543,0,17,1 6 14 15 17 27
+greenhouse_p12,1,7,parallax,93.0,1,2.434,2.573,0,17,1 2 3 5 13 25 27
+greenhouse_p12,1,7,coverage,93.0,1,3.145,1.565,0,17,7 12 14 18 25 27 30
+greenhouse_p12,1,7,uncertainty,93.0,1,1.45,2.717,0,17,1 2 6 14 15 17 27
+greenhouse_p12,2,2,parallax,136.0,1,3.874,0.62,0,17,13 22
+greenhouse_p12,2,2,coverage,136.0,0,,,0,17,12 24
+greenhouse_p12,2,2,uncertainty,136.0,0,,,0,17,0 12
+greenhouse_p12,2,3,parallax,136.0,1,4.368,0.916,0,17,13 22 24
+greenhouse_p12,2,3,coverage,136.0,1,11.794,6.994,0,17,7 12 24
+greenhouse_p12,2,3,uncertainty,136.0,0,,,0,17,0 12 24
+greenhouse_p12,2,4,parallax,136.0,1,5.202,0.774,0,17,12 13 22 24
+greenhouse_p12,2,4,coverage,136.0,1,11.382,5.555,0,17,7 12 24 29
+greenhouse_p12,2,4,uncertainty,136.0,1,7.245,2.569,0,17,0 2 12 24
+greenhouse_p12,2,5,parallax,136.0,1,5.64,1.858,0,17,0 12 13 22 24
+greenhouse_p12,2,5,coverage,136.0,1,5.583,4.984,0,17,1 7 12 24 29
+greenhouse_p12,2,5,uncertainty,136.0,1,4.601,1.086,0,17,0 2 12 15 24
+greenhouse_p12,2,6,parallax,136.0,1,4.057,0.247,0,17,0 1 12 13 22 24
+greenhouse_p12,2,6,coverage,136.0,1,4.67,4.412,0,17,1 3 7 12 24 29
+greenhouse_p12,2,6,uncertainty,136.0,1,4.206,0.955,0,17,0 2 12 14 15 24
+greenhouse_p12,2,7,parallax,136.0,1,3.693,1.076,0,17,0 1 2 12 13 22 24
+greenhouse_p12,2,7,coverage,136.0,1,3.73,2.483,0,17,1 3 7 12 13 24 29
+greenhouse_p12,2,7,uncertainty,136.0,1,3.42,1.726,0,17,0 2 12 14 15 22 24
+greenhouse_p12,3,2,parallax,126.0,1,3.952,7.132,0,21,13 25
+greenhouse_p12,3,2,coverage,126.0,0,,,0,21,18 27
+greenhouse_p12,3,2,uncertainty,126.0,0,,,0,21,0 28
+greenhouse_p12,3,3,parallax,126.0,1,4.938,10.172,0,21,0 13 25
+greenhouse_p12,3,3,coverage,126.0,0,,,0,21,18 27 30
+greenhouse_p12,3,3,uncertainty,126.0,1,4.885,6.651,0,21,0 25 28
+greenhouse_p12,3,4,parallax,126.0,1,6.51,10.282,0,21,0 1 13 25
+greenhouse_p12,3,4,coverage,126.0,0,,,0,21,18 22 27 30
+greenhouse_p12,3,4,uncertainty,126.0,1,3.167,4.447,0,21,0 15 25 28
+greenhouse_p12,3,5,parallax,126.0,1,6.575,10.359,0,21,0 1 2 13 25
+greenhouse_p12,3,5,coverage,126.0,1,5.584,3.292,0,21,18 22 25 27 30
+greenhouse_p12,3,5,uncertainty,126.0,1,3.032,4.409,0,21,0 7 15 25 28
+greenhouse_p12,3,6,parallax,126.0,1,4.914,6.51,0,21,0 1 2 3 13 25
+greenhouse_p12,3,6,coverage,126.0,1,4.533,3.883,0,21,7 18 22 25 27 30
+greenhouse_p12,3,6,uncertainty,126.0,1,2.174,6.106,0,21,0 6 7 15 25 28
+greenhouse_p12,3,7,parallax,126.0,1,4.536,7.386,0,21,0 1 2 3 4 13 25
+greenhouse_p12,3,7,coverage,126.0,1,3.48,4.796,0,21,7 13 18 22 25 27 30
+greenhouse_p12,3,7,uncertainty,126.0,1,2.552,5.776,0,21,0 6 7 15 23 25 28
+greenhouse_p12,4,2,parallax,121.0,1,7.823,1.637,0,21,18 27
+greenhouse_p12,4,2,coverage,121.0,0,,,0,21,19 27
+greenhouse_p12,4,2,uncertainty,121.0,1,3.616,0.039,0,21,1 27
+greenhouse_p12,4,3,parallax,121.0,1,2.482,0.088,0,21,1 18 27
+greenhouse_p12,4,3,coverage,121.0,1,5.141,1.72,0,21,19 27 30
+greenhouse_p12,4,3,uncertainty,121.0,1,2.424,0.658,0,21,1 23 27
+greenhouse_p12,4,4,parallax,121.0,1,2.441,0.29,0,21,1 2 18 27
+greenhouse_p12,4,4,coverage,121.0,1,4.815,1.967,0,21,19 22 27 30
+greenhouse_p12,4,4,uncertainty,121.0,1,2.129,2.14,0,21,1 16 23 27
+greenhouse_p12,4,5,parallax,121.0,1,2.698,1.19,0,21,1 2 3 18 27
+greenhouse_p12,4,5,coverage,121.0,1,4.522,2.853,0,21,19 22 25 27 30
+greenhouse_p12,4,5,uncertainty,121.0,1,1.905,2.163,0,21,1 16 18 23 27
+greenhouse_p12,4,6,parallax,121.0,1,3.272,2.597,0,21,1 2 3 5 18 27
+greenhouse_p12,4,6,coverage,121.0,1,4.99,2.115,0,21,12 19 22 25 27 30
+greenhouse_p12,4,6,uncertainty,121.0,1,1.898,4.35,0,21,1 16 18 23 27 28
+greenhouse_p12,4,7,parallax,121.0,1,3.393,3.017,0,21,1 2 3 5 6 18 27
+greenhouse_p12,4,7,coverage,121.0,1,5.021,3.181,0,21,7 12 19 22 25 27 30
+greenhouse_p12,4,7,uncertainty,121.0,1,1.928,4.165,0,21,1 2 16 18 23 27 28
+greenhouse_p13,1,2,parallax,107.0,1,5.336,1.196,0,20,22 30
+greenhouse_p13,1,2,coverage,107.0,0,,,0,20,18 26
+greenhouse_p13,1,2,uncertainty,107.0,0,,,0,20,0 12
+greenhouse_p13,1,3,parallax,107.0,1,6.432,4.429,0,20,12 22 30
+greenhouse_p13,1,3,coverage,107.0,0,,,0,20,18 26 30
+greenhouse_p13,1,3,uncertainty,107.0,0,,,0,20,0 12 25
+greenhouse_p13,1,4,parallax,107.0,1,6.067,2.99,0,20,12 22 23 30
+greenhouse_p13,1,4,coverage,107.0,0,,,0,20,18 21 26 30
+greenhouse_p13,1,4,uncertainty,107.0,0,,,0,20,0 11 12 25
+greenhouse_p13,1,5,parallax,107.0,1,6.936,1.4,0,20,5 12 22 23 30
+greenhouse_p13,1,5,coverage,107.0,0,,,0,20,12 18 21 26 30
+greenhouse_p13,1,5,uncertainty,107.0,1,9.351,1.906,0,20,0 11 12 25 30
+greenhouse_p13,1,6,parallax,107.0,1,5.609,2.846,0,20,5 12 22 23 26 30
+greenhouse_p13,1,6,coverage,107.0,0,,,0,20,12 18 21 25 26 30
+greenhouse_p13,1,6,uncertainty,107.0,1,7.369,1.484,0,20,0 11 12 22 25 30
+greenhouse_p13,1,7,parallax,107.0,1,5.87,2.397,0,20,5 11 12 22 23 26 30
+greenhouse_p13,1,7,coverage,107.0,1,7.825,2.032,0,20,5 12 18 21 25 26 30
+greenhouse_p13,1,7,uncertainty,107.0,1,6.505,1.887,0,20,0 11 12 22 25 27 30
+greenhouse_p13,2,2,parallax,80.0,1,1.343,10.883,0,21,18 27
+greenhouse_p13,2,2,coverage,80.0,0,,,0,21,19 26
+greenhouse_p13,2,2,uncertainty,80.0,0,,,0,21,0 12
+greenhouse_p13,2,3,parallax,80.0,1,1.935,10.955,0,21,0 18 27
+greenhouse_p13,2,3,coverage,80.0,0,,,0,21,19 26 30
+greenhouse_p13,2,3,uncertainty,80.0,1,3.979,15.699,0,21,0 12 27
+greenhouse_p13,2,4,parallax,80.0,1,5.367,6.442,0,21,0 4 18 27
+greenhouse_p13,2,4,coverage,80.0,1,5.908,1.181,0,21,19 21 26 30
+greenhouse_p13,2,4,uncertainty,80.0,1,2.463,9.79,0,21,0 12 14 27
+greenhouse_p13,2,5,parallax,80.0,1,6.163,3.296,0,21,0 4 5 18 27
+greenhouse_p13,2,5,coverage,80.0,1,4.862,4.256,0,21,12 19 21 26 30
+greenhouse_p13,2,5,uncertainty,80.0,1,2.217,6.225,0,21,0 12 14 27 29
+greenhouse_p13,2,6,parallax,80.0,1,5.669,4.604,0,21,0 4 5 8 18 27
+greenhouse_p13,2,6,coverage,80.0,1,5.316,4.404,0,21,12 19 21 25 26 30
+greenhouse_p13,2,6,uncertainty,80.0,1,1.874,3.314,0,21,0 12 14 21 27 29
+greenhouse_p13,2,7,parallax,80.0,1,5.322,5.428,0,21,0 4 5 8 9 18 27
+greenhouse_p13,2,7,coverage,80.0,1,5.213,2.904,0,21,5 12 19 21 25 26 30
+greenhouse_p13,2,7,uncertainty,80.0,1,1.978,3.022,0,21,0 12 14 21 25 27 29
+greenhouse_p13,3,2,parallax,74.0,1,3.365,2.016,0,25,3 12
+greenhouse_p13,3,2,coverage,74.0,0,,,0,25,12 25
+greenhouse_p13,3,2,uncertainty,74.0,0,,,0,25,0 12
+greenhouse_p13,3,3,parallax,74.0,1,4.416,2.277,0,25,3 5 12
+greenhouse_p13,3,3,coverage,74.0,1,6.691,3.398,0,25,5 12 25
+greenhouse_p13,3,3,uncertainty,74.0,1,4.091,4.483,0,25,0 12 15
+greenhouse_p13,3,4,parallax,74.0,1,4.707,2.742,0,25,3 5 6 12
+greenhouse_p13,3,4,coverage,74.0,1,4.363,3.548,0,25,3 5 12 25
+greenhouse_p13,3,4,uncertainty,74.0,1,3.022,3.551,0,25,0 3 12 15
+greenhouse_p13,3,5,parallax,74.0,1,4.26,0.292,0,25,3 5 6 12 27
+greenhouse_p13,3,5,coverage,74.0,1,4.151,3.445,0,25,3 5 12 20 25
+greenhouse_p13,3,5,uncertainty,74.0,1,2.668,2.967,0,25,0 3 12 15 30
+greenhouse_p13,3,6,parallax,74.0,1,5.092,1.594,0,25,3 5 6 12 23 27
+greenhouse_p13,3,6,coverage,74.0,1,3.976,3.9,0,25,0 3 5 12 20 25
+greenhouse_p13,3,6,uncertainty,74.0,1,2.45,3.244,0,25,0 3 12 15 22 30
+greenhouse_p13,3,7,parallax,74.0,1,5.421,1.954,0,25,0 3 5 6 12 23 27
+greenhouse_p13,3,7,coverage,74.0,1,4.975,4.121,0,25,0 3 5 7 12 20 25
+greenhouse_p13,3,7,uncertainty,74.0,1,1.996,3.561,0,25,0 3 12 14 15 22 30
+greenhouse_p13,4,2,parallax,102.0,1,3.28,6.143,0,25,24 28
+greenhouse_p13,4,2,coverage,102.0,0,,,0,25,20 28
+greenhouse_p13,4,2,uncertainty,102.0,0,,,0,25,0 28
+greenhouse_p13,4,3,parallax,102.0,1,5.738,7.819,0,25,0 24 28
+greenhouse_p13,4,3,coverage,102.0,0,,,0,25,13 20 28
+greenhouse_p13,4,3,uncertainty,102.0,1,6.032,8.206,0,25,0 23 28
+greenhouse_p13,4,4,parallax,102.0,1,6.018,5.833,0,25,0 1 24 28
+greenhouse_p13,4,4,coverage,102.0,1,5.47,4.624,0,25,13 20 25 28
+greenhouse_p13,4,4,uncertainty,102.0,1,4.248,7.447,0,25,0 23 24 28
+greenhouse_p13,4,5,parallax,102.0,1,6.164,5.208,0,25,0 1 2 24 28
+greenhouse_p13,4,5,coverage,102.0,1,6.057,4.951,0,25,3 13 20 25 28
+greenhouse_p13,4,5,uncertainty,102.0,1,3.336,6.157,0,25,0 7 23 24 28
+greenhouse_p13,4,6,parallax,102.0,1,6.222,5.055,0,25,0 1 2 3 24 28
+greenhouse_p13,4,6,coverage,102.0,1,6.647,5.565,0,25,0 3 13 20 25 28
+greenhouse_p13,4,6,uncertainty,102.0,1,3.03,5.591,0,25,0 7 23 24 25 28
+greenhouse_p13,4,7,parallax,102.0,1,6.176,5.439,0,25,0 1 2 3 5 24 28
+greenhouse_p13,4,7,coverage,102.0,1,5.172,4.98,0,25,0 3 7 13 20 25 28
+greenhouse_p13,4,7,uncertainty,102.0,1,2.991,5.141,0,25,0 5 7 23 24 25 28
+greenhouse_p14,1,2,parallax,118.0,1,2.605,2.073,0,21,19 23
+greenhouse_p14,1,2,coverage,118.0,0,,,0,21,13 25
+greenhouse_p14,1,2,uncertainty,118.0,0,,,0,21,0 13
+greenhouse_p14,1,3,parallax,118.0,1,2.417,1.614,0,21,1 19 23
+greenhouse_p14,1,3,coverage,118.0,1,11.348,3.545,0,21,13 19 25
+greenhouse_p14,1,3,uncertainty,118.0,1,8.231,0.24,0,21,0 13 18
+greenhouse_p14,1,4,parallax,118.0,1,3.048,1.595,0,21,1 19 23 25
+greenhouse_p14,1,4,coverage,118.0,1,5.303,0.452,0,21,13 19 20 25
+greenhouse_p14,1,4,uncertainty,118.0,1,5.489,0.363,0,21,0 13 18 20
+greenhouse_p14,1,5,parallax,118.0,1,2.452,0.999,0,21,1 17 19 23 25
+greenhouse_p14,1,5,coverage,118.0,1,6.102,0.087,0,21,3 13 19 20 25
+greenhouse_p14,1,5,uncertainty,118.0,1,4.852,2.311,0,21,0 13 18 20 23
+greenhouse_p14,1,6,parallax,118.0,1,3.133,1.991,0,21,0 1 17 19 23 25
+greenhouse_p14,1,6,coverage,118.0,1,5.886,1.011,0,21,0 3 13 19 20 25
+greenhouse_p14,1,6,uncertainty,118.0,1,3.991,2.072,0,21,0 1 13 18 20 23
+greenhouse_p14,1,7,parallax,118.0,1,3.281,2.641,0,21,0 1 2 17 19 23 25
+greenhouse_p14,1,7,coverage,118.0,1,5.996,1.418,0,21,0 3 13 14 19 20 25
+greenhouse_p14,1,7,uncertainty,118.0,1,3.288,2.594,0,21,0 1 13 18 20 23 29
+greenhouse_p14,2,2,parallax,110.0,1,4.728,0.867,0,23,19 26
+greenhouse_p14,2,2,coverage,110.0,1,4.728,0.867,0,23,19 26
+greenhouse_p14,2,2,uncertainty,110.0,1,2.892,1.998,0,23,0 28
+greenhouse_p14,2,3,parallax,110.0,1,2.105,5.354,0,23,0 19 26
+greenhouse_p14,2,3,coverage,110.0,1,1.929,2.149,0,23,19 26 30
+greenhouse_p14,2,3,uncertainty,110.0,1,1.986,2.601,0,23,0 19 28
+greenhouse_p14,2,4,parallax,110.0,1,1.603,5.339,0,23,0 1 19 26
+greenhouse_p14,2,4,coverage,110.0,1,1.968,3.454,0,23,19 21 26 30
+greenhouse_p14,2,4,uncertainty,110.0,1,1.635,4.134,0,23,0 14 19 28
+greenhouse_p14,2,5,parallax,110.0,1,1.547,5.717,0,23,0 1 2 19 26
+greenhouse_p14,2,5,coverage,110.0,1,1.714,4.616,0,23,19 21 25 26 30
+greenhouse_p14,2,5,uncertainty,110.0,1,1.382,4.656,0,23,0 14 19 26 28
+greenhouse_p14,2,6,parallax,110.0,1,1.49,5.573,0,23,0 1 2 3 19 26
+greenhouse_p14,2,6,coverage,110.0,1,1.729,4.435,0,23,7 19 21 25 26 30
+greenhouse_p14,2,6,uncertainty,110.0,1,1.21,5.051,0,23,0 14 18 19 26 28
+greenhouse_p14,2,7,parallax,110.0,1,1.697,5.017,0,23,0 1 2 3 7 19 26
+greenhouse_p14,2,7,coverage,110.0,1,1.438,3.825,0,23,7 19 21 25 26 28 30
+greenhouse_p14,2,7,uncertainty,110.0,1,1.359,6.255,0,23,0 14 18 19 23 26 28
+greenhouse_p14,3,2,parallax,90.0,1,3.778,0.748,0,24,19 26
+greenhouse_p14,3,2,coverage,90.0,1,3.778,0.748,0,24,19 26
+greenhouse_p14,3,2,uncertainty,90.0,1,2.956,2.57,0,24,0 26
+greenhouse_p14,3,3,parallax,90.0,1,1.826,1.202,0,24,0 19 26
+greenhouse_p14,3,3,coverage,90.0,1,1.817,1.14,0,24,19 26 30
+greenhouse_p14,3,3,uncertainty,90.0,1,1.826,1.202,0,24,0 19 26
+greenhouse_p14,3,4,parallax,90.0,1,4.669,0.982,0,24,0 1 19 26
+greenhouse_p14,3,4,coverage,90.0,1,1.473,1.835,0,24,19 21 26 30
+greenhouse_p14,3,4,uncertainty,90.0,1,1.443,1.111,0,24,0 15 19 26
+greenhouse_p14,3,5,parallax,90.0,1,3.139,0.537,0,24,0 1 2 19 26
+greenhouse_p14,3,5,coverage,90.0,1,1.557,2.302,0,24,19 21 25 26 30
+greenhouse_p14,3,5,uncertainty,90.0,1,1.326,1.373,0,24,0 7 15 19 26
+greenhouse_p14,3,6,parallax,90.0,1,2.42,0.405,0,24,0 1 2 3 19 26
+greenhouse_p14,3,6,coverage,90.0,1,2.039,2.386,0,24,6 19 21 25 26 30
+greenhouse_p14,3,6,uncertainty,90.0,1,1.257,1.881,0,24,0 7 15 19 21 26
+greenhouse_p14,3,7,parallax,90.0,1,2.673,0.665,0,24,0 1 2 3 6 19 26
+greenhouse_p14,3,7,coverage,90.0,1,2.876,2.71,0,24,6 19 20 21 25 26 30
+greenhouse_p14,3,7,uncertainty,90.0,1,1.251,1.661,0,24,0 3 7 15 19 21 26
+greenhouse_p14,4,2,parallax,125.0,1,3.108,4.304,0,27,20 28
+greenhouse_p14,4,2,coverage,125.0,0,,,0,27,19 26
+greenhouse_p14,4,2,uncertainty,125.0,0,,,0,27,0 28
+greenhouse_p14,4,3,parallax,125.0,1,5.029,2.445,0,27,0 20 28
+greenhouse_p14,4,3,coverage,125.0,0,,,0,27,19 26 30
+greenhouse_p14,4,3,uncertainty,125.0,1,5.029,2.445,0,27,0 20 28
+greenhouse_p14,4,4,parallax,125.0,1,5.231,1.961,0,27,0 1 20 28
+greenhouse_p14,4,4,coverage,125.0,1,5.001,4.766,0,27,19 21 26 30
+greenhouse_p14,4,4,uncertainty,125.0,1,3.246,0.624,0,27,0 6 20 28
+greenhouse_p14,4,5,parallax,125.0,1,4.855,1.826,0,27,0 1 2 20 28
+greenhouse_p14,4,5,coverage,125.0,1,4.296,3.637,0,27,19 21 25 26 30
+greenhouse_p14,4,5,uncertainty,125.0,1,3.254,0.953,0,27,0 6 20 22 28
+greenhouse_p14,4,6,parallax,125.0,1,5.094,1.647,0,27,0 1 2 3 20 28
+greenhouse_p14,4,6,coverage,125.0,1,3.337,0.275,0,27,6 19 21 25 26 30
+greenhouse_p14,4,6,uncertainty,125.0,1,2.429,2.167,0,27,0 6 9 20 22 28
+greenhouse_p14,4,7,parallax,125.0,1,5.75,3.45,0,27,0 1 2 3 4 20 28
+greenhouse_p14,4,7,coverage,125.0,1,2.814,1.226,0,27,6 19 20 21 25 26 30
+greenhouse_p14,4,7,uncertainty,125.0,1,2.553,2.03,0,27,0 6 9 20 22 26 28
+greenhouse_p15,1,2,parallax,84.0,1,9.863,18.098,0,20,8 21
+greenhouse_p15,1,2,coverage,84.0,0,,,0,20,19 26
+greenhouse_p15,1,2,uncertainty,84.0,1,10.66,18.577,0,20,0 21
+greenhouse_p15,1,3,parallax,84.0,1,20.712,13.896,0,20,1 8 21
+greenhouse_p15,1,3,coverage,84.0,0,,,0,20,1 19 26
+greenhouse_p15,1,3,uncertainty,84.0,1,9.826,15.336,0,20,0 21 22
+greenhouse_p15,1,4,parallax,84.0,1,9.924,4.66,0,20,1 8 12 21
+greenhouse_p15,1,4,coverage,84.0,1,7.928,1.624,0,20,1 19 22 26
+greenhouse_p15,1,4,uncertainty,84.0,1,8.119,14.883,0,20,0 9 21 22
+greenhouse_p15,1,5,parallax,84.0,1,6.69,0.257,0,20,1 8 12 21 26
+greenhouse_p15,1,5,coverage,84.0,1,7.227,0.697,0,20,1 12 19 22 26
+greenhouse_p15,1,5,uncertainty,84.0,1,7.261,14.151,0,20,0 8 9 21 22
+greenhouse_p15,1,6,parallax,84.0,1,6.872,0.495,0,20,1 8 12 21 22 26
+greenhouse_p15,1,6,coverage,84.0,1,7.133,0.355,0,20,1 12 19 22 24 26
+greenhouse_p15,1,6,uncertainty,84.0,1,8.512,10.163,0,20,0 8 9 21 22 29
+greenhouse_p15,1,7,parallax,84.0,1,6.067,1.56,0,20,1 8 12 13 21 22 26
+greenhouse_p15,1,7,coverage,84.0,1,7.061,0.097,0,20,0 1 12 19 22 24 26
+greenhouse_p15,1,7,uncertainty,84.0,1,9.019,0.331,0,20,0 8 9 21 22 24 29
+greenhouse_p15,2,2,parallax,40.0,1,1.668,1.379,0,12,1 26
+greenhouse_p15,2,2,coverage,40.0,0,,,0,12,13 26
+greenhouse_p15,2,2,uncertainty,40.0,1,1.266,5.531,0,12,1 5
+greenhouse_p15,2,3,parallax,40.0,1,2.449,2.647,0,12,1 14 26
+greenhouse_p15,2,3,coverage,40.0,1,4.975,2.452,0,12,3 13 26
+greenhouse_p15,2,3,uncertainty,40.0,1,1.123,6.257,0,12,1 5 15
+greenhouse_p15,2,4,parallax,40.0,1,3.323,1.445,0,12,1 2 14 26
+greenhouse_p15,2,4,coverage,40.0,1,2.518,2.166,0,12,3 5 13 26
+greenhouse_p15,2,4,uncertainty,40.0,1,0.98,2.83,0,12,1 5 15 26
+greenhouse_p15,2,5,parallax,40.0,1,2.772,1.564,0,12,1 2 3 14 26
+greenhouse_p15,2,5,coverage,40.0,1,2.935,0.931,0,12,3 5 13 14 26
+greenhouse_p15,2,5,uncertainty,40.0,1,0.885,2.344,0,12,1 5 15 16 26
+greenhouse_p15,2,6,parallax,40.0,1,1.997,0.991,0,12,1 2 3 5 14 26
+greenhouse_p15,2,6,coverage,40.0,1,3.157,1.62,0,12,3 5 13 14 26 30
+greenhouse_p15,2,6,uncertainty,40.0,1,0.879,1.861,0,12,1 3 5 15 16 26
+greenhouse_p15,2,7,parallax,40.0,1,2.534,2.1,0,12,1 2 3 5 13 14 26
+greenhouse_p15,2,7,coverage,40.0,1,3.508,1.226,0,12,3 5 13 14 26 27 30
+greenhouse_p15,2,7,uncertainty,40.0,1,1.204,1.508,0,12,1 3 5 14 15 16 26
+greenhouse_p15,3,2,parallax,64.0,1,2.135,0.9,0,10,25 28
+greenhouse_p15,3,2,coverage,64.0,0,,,0,10,16 26
+greenhouse_p15,3,2,uncertainty,64.0,0,,,0,10,0 28
+greenhouse_p15,3,3,parallax,64.0,1,3.177,2.296,0,10,0 25 28
+greenhouse_p15,3,3,coverage,64.0,0,,,0,10,8 16 26
+greenhouse_p15,3,3,uncertainty,64.0,1,3.177,2.296,0,10,0 25 28
+greenhouse_p15,3,4,parallax,64.0,1,3.444,1.249,0,10,0 3 25 28
+greenhouse_p15,3,4,coverage,64.0,1,4.751,2.91,0,10,8 16 25 26
+greenhouse_p15,3,4,uncertainty,64.0,1,3.063,0.864,0,10,0 25 26 28
+greenhouse_p15,3,5,parallax,64.0,1,3.815,2.198,0,10,0 3 8 25 28
+greenhouse_p15,3,5,coverage,64.0,1,3.085,0.869,0,10,8 16 25 26 28
+greenhouse_p15,3,5,uncertainty,64.0,1,3.054,2.094,0,10,0 8 25 26 28
+greenhouse_p15,3,6,parallax,64.0,1,4.19,0.126,0,10,0 3 8 16 25 28
+greenhouse_p15,3,6,coverage,64.0,1,3.09,0.698,0,10,3 8 16 25 26 28
+greenhouse_p15,3,6,uncertainty,64.0,1,3.327,1.501,0,10,0 3 8 25 26 28
+greenhouse_p15,3,7,parallax,64.0,1,4.585,1.116,0,10,0 3 8 16 17 25 28
+greenhouse_p15,3,7,coverage,64.0,1,3.471,0.393,0,10,3 8 16 25 26 28 30
+greenhouse_p15,3,7,uncertainty,64.0,1,3.273,0.24,0,10,0 3 8 16 25 26 28
+greenhouse_p2,1,2,parallax,79.0,1,2.755,2.558,0,22,13 21
+greenhouse_p2,1,2,coverage,79.0,0,,,0,22,11 24
+greenhouse_p2,1,2,uncertainty,79.0,1,3.362,1.108,0,22,0 13
+greenhouse_p2,1,3,parallax,79.0,1,3.844,1.8,0,22,13 21 22
+greenhouse_p2,1,3,coverage,79.0,1,9.028,2.39,0,22,3 11 24
+greenhouse_p2,1,3,uncertainty,79.0,1,2.102,1.297,0,22,0 13 21
+greenhouse_p2,1,4,parallax,79.0,1,5.275,1.404,0,22,10 13 21 22
+greenhouse_p2,1,4,coverage,79.0,1,9.598,0.375,0,22,3 11 24 28
+greenhouse_p2,1,4,uncertainty,79.0,1,2.263,1.783,0,22,0 3 13 21
+greenhouse_p2,1,5,parallax,79.0,1,4.122,0.193,0,22,10 13 21 22 23
+greenhouse_p2,1,5,coverage,79.0,1,10.098,0.667,0,22,3 11 20 24 28
+greenhouse_p2,1,5,uncertainty,79.0,1,2.147,1.344,0,22,0 3 8 13 21
+greenhouse_p2,1,6,parallax,79.0,1,4.066,0.116,0,22,0 10 13 21 22 23
+greenhouse_p2,1,6,coverage,79.0,1,8.249,0.25,0,22,0 3 11 20 24 28
+greenhouse_p2,1,6,uncertainty,79.0,1,2.126,1.678,0,22,0 3 8 13 21 29
+greenhouse_p2,1,7,parallax,79.0,1,4.503,0.312,0,22,0 10 13 21 22 23 24
+greenhouse_p2,1,7,coverage,79.0,1,5.169,0.607,0,22,0 3 11 13 20 24 28
+greenhouse_p2,1,7,uncertainty,79.0,1,1.998,0.974,0,22,0 3 8 9 13 21 29
+greenhouse_p2,2,2,parallax,119.0,1,8.599,1.217,0,23,1 12
+greenhouse_p2,2,2,coverage,119.0,0,,,0,23,11 25
+greenhouse_p2,2,2,uncertainty,119.0,0,,,0,23,0 12
+greenhouse_p2,2,3,parallax,119.0,1,6.912,0.477,0,23,1 10 12
+greenhouse_p2,2,3,coverage,119.0,0,,,0,23,3 11 25
+greenhouse_p2,2,3,uncertainty,119.0,1,7.92,0.46,0,23,0 12 20
+greenhouse_p2,2,4,parallax,119.0,1,8.436,0.521,0,23,0 1 10 12
+greenhouse_p2,2,4,coverage,119.0,1,12.72,3.996,0,23,3 11 20 25
+greenhouse_p2,2,4,uncertainty,119.0,1,4.713,0.783,0,23,0 12 17 20
+greenhouse_p2,2,5,parallax,119.0,1,5.315,0.823,0,23,0 1 10 12 20
+greenhouse_p2,2,5,coverage,119.0,1,12.223,4.399,0,23,3 11 18 20 25
+greenhouse_p2,2,5,uncertainty,119.0,1,4.075,1.384,0,23,0 12 13 17 20
+greenhouse_p2,2,6,parallax,119.0,1,5.378,0.767,0,23,0 1 10 11 12 20
+greenhouse_p2,2,6,coverage,119.0,1,12.002,4.508,0,23,0 3 11 18 20 25
+greenhouse_p2,2,6,uncertainty,119.0,1,3.596,1.498,0,23,0 1 12 13 17 20
+greenhouse_p2,2,7,parallax,119.0,1,5.667,1.52,0,23,0 1 10 11 12 20 22
+greenhouse_p2,2,7,coverage,119.0,1,6.748,4.884,0,23,0 3 11 13 18 20 25
+greenhouse_p2,2,7,uncertainty,119.0,1,3.289,1.789,0,23,0 1 12 13 17 20 25
+greenhouse_p2,3,2,parallax,178.0,1,14.877,4.814,0,20,3 13
+greenhouse_p2,3,2,coverage,178.0,0,,,0,20,10 25
+greenhouse_p2,3,2,uncertainty,178.0,0,,,0,20,0 12
+greenhouse_p2,3,3,parallax,178.0,1,12.441,3.578,0,20,3 10 13
+greenhouse_p2,3,3,coverage,178.0,1,12.232,3.677,0,20,3 10 25
+greenhouse_p2,3,3,uncertainty,178.0,1,13.059,2.792,0,20,0 3 12
+greenhouse_p2,3,4,parallax,178.0,1,15.368,4.081,0,20,0 3 10 13
+greenhouse_p2,3,4,coverage,178.0,1,13.924,3.329,0,20,3 10 22 25
+greenhouse_p2,3,4,uncertainty,178.0,1,8.264,1.636,0,20,0 3 12 21
+greenhouse_p2,3,5,parallax,178.0,1,7.654,0.252,0,20,0 3 10 13 21
+greenhouse_p2,3,5,coverage,178.0,1,11.319,4.209,0,20,3 10 18 22 25
+greenhouse_p2,3,5,uncertainty,178.0,1,6.802,2.776,0,20,0 3 12 15 21
+greenhouse_p2,3,6,parallax,178.0,1,8.823,0.163,0,20,0 3 10 13 21 22
+greenhouse_p2,3,6,coverage,178.0,1,12.635,5.039,0,20,3 10 13 18 22 25
+greenhouse_p2,3,6,uncertainty,178.0,1,6.919,2.472,0,20,0 3 12 15 21 30
+greenhouse_p2,3,7,parallax,178.0,1,7.757,1.355,0,20,0 1 3 10 13 21 22
+greenhouse_p2,3,7,coverage,178.0,1,10.138,3.352,0,20,3 10 13 14 18 22 25
+greenhouse_p2,3,7,uncertainty,178.0,1,6.194,2.141,0,20,0 3 12 15 21 24 30
+greenhouse_p2,4,2,parallax,93.0,1,3.085,2.035,0,23,13 25
+greenhouse_p2,4,2,coverage,93.0,0,,,0,23,12 25
+greenhouse_p2,4,2,uncertainty,93.0,1,5.036,4.814,0,23,0 13
+greenhouse_p2,4,3,parallax,93.0,1,2.766,3.001,0,23,0 13 25
+greenhouse_p2,4,3,coverage,93.0,0,,,0,23,12 25 28
+greenhouse_p2,4,3,uncertainty,93.0,1,2.766,3.001,0,23,0 13 25
+greenhouse_p2,4,4,parallax,93.0,1,4.647,1.107,0,23,0 1 13 25
+greenhouse_p2,4,4,coverage,93.0,1,11.477,5.069,0,23,3 12 25 28
+greenhouse_p2,4,4,uncertainty,93.0,1,2.834,2.367,0,23,0 13 23 25
+greenhouse_p2,4,5,parallax,93.0,1,5.38,1.066,0,23,0 1 2 13 25
+greenhouse_p2,4,5,coverage,93.0,1,11.488,6.581,0,23,3 12 22 25 28
+greenhouse_p2,4,5,uncertainty,93.0,1,2.356,2.305,0,23,0 13 23 25 30
+greenhouse_p2,4,6,parallax,93.0,1,5.729,1.465,0,23,0 1 2 3 13 25
+greenhouse_p2,4,6,coverage,93.0,1,8.023,7.138,0,23,3 7 12 22 25 28
+greenhouse_p2,4,6,uncertainty,93.0,1,2.258,2.473,0,23,0 13 22 23 25 30
+greenhouse_p2,4,7,parallax,93.0,1,5.994,1.234,0,23,0 1 2 3 4 13 25
+greenhouse_p2,4,7,coverage,93.0,1,7.609,7.341,0,23,3 7 12 22 25 26 28
+greenhouse_p2,4,7,uncertainty,93.0,1,1.985,2.784,0,23,0 7 13 22 23 25 30
+greenhouse_p2,5,2,parallax,151.0,1,4.084,1.757,0,21,7 19
+greenhouse_p2,5,2,coverage,151.0,0,,,0,21,19 26
+greenhouse_p2,5,2,uncertainty,151.0,1,6.541,4.191,0,21,0 19
+greenhouse_p2,5,3,parallax,151.0,1,3.644,3.105,0,21,0 7 19
+greenhouse_p2,5,3,coverage,151.0,1,6.175,7.861,0,21,19 26 30
+greenhouse_p2,5,3,uncertainty,151.0,1,3.644,3.105,0,21,0 7 19
+greenhouse_p2,5,4,parallax,151.0,1,3.436,1.516,0,21,0 1 7 19
+greenhouse_p2,5,4,coverage,151.0,1,5.583,6.886,0,21,9 19 26 30
+greenhouse_p2,5,4,uncertainty,151.0,1,3.379,2.737,0,21,0 7 17 19
+greenhouse_p2,5,5,parallax,151.0,1,3.656,1.798,0,21,0 1 2 7 19
+greenhouse_p2,5,5,coverage,151.0,1,6.594,6.283,0,21,9 12 19 26 30
+greenhouse_p2,5,5,uncertainty,151.0,1,3.091,2.585,0,21,0 3 7 17 19
+greenhouse_p2,5,6,parallax,151.0,1,3.745,2.005,0,21,0 1 2 3 7 19
+greenhouse_p2,5,6,coverage,151.0,1,5.442,3.923,0,21,9 12 19 23 26 30
+greenhouse_p2,5,6,uncertainty,151.0,1,3.056,3.027,0,21,0 3 7 13 17 19
+greenhouse_p2,5,7,parallax,151.0,1,5.081,2.215,0,21,0 1 2 3 4 7 19
+greenhouse_p2,5,7,coverage,151.0,1,4.718,3.526,0,21,7 9 12 19 23 26 30
+greenhouse_p2,5,7,uncertainty,151.0,1,3.329,2.33,0,21,0 3 7 13 17 19 23
+greenhouse_p3,1,2,parallax,181.0,1,5.845,5.251,0,22,8 19
+greenhouse_p3,1,2,coverage,181.0,0,,,0,22,11 25
+greenhouse_p3,1,2,uncertainty,181.0,0,,,0,22,0 11
+greenhouse_p3,1,3,parallax,181.0,1,5.404,1.352,0,22,8 10 19
+greenhouse_p3,1,3,coverage,181.0,0,,,0,22,3 11 25
+greenhouse_p3,1,3,uncertainty,181.0,1,10.221,1.365,0,22,0 11 20
+greenhouse_p3,1,4,parallax,181.0,1,7.477,1.493,0,22,8 10 19 23
+greenhouse_p3,1,4,coverage,181.0,1,11.047,0.8,0,22,3 11 20 25
+greenhouse_p3,1,4,uncertainty,181.0,1,7.711,1.627,0,22,0 8 11 20
+greenhouse_p3,1,5,parallax,181.0,1,7.118,0.526,0,22,8 10 11 19 23
+greenhouse_p3,1,5,coverage,181.0,1,10.684,1.644,0,22,3 11 19 20 25
+greenhouse_p3,1,5,uncertainty,181.0,1,7.09,2.334,0,22,0 8 11 20 25
+greenhouse_p3,1,6,parallax,181.0,1,6.671,3.401,0,22,8 10 11 19 22 23
+greenhouse_p3,1,6,coverage,181.0,1,10.341,1.177,0,22,0 3 11 19 20 25
+greenhouse_p3,1,6,uncertainty,181.0,1,6.093,2.721,0,22,0 8 11 19 20 25
+greenhouse_p3,1,7,parallax,181.0,1,6.653,3.418,0,22,0 8 10 11 19 22 23
+greenhouse_p3,1,7,coverage,181.0,1,10.956,0.621,0,22,0 3 11 16 19 20 25
+greenhouse_p3,1,7,uncertainty,181.0,1,5.635,3.16,0,22,0 8 9 11 19 20 25
+greenhouse_p3,2,2,parallax,189.0,1,5.614,0.602,0,25,6 21
+greenhouse_p3,2,2,coverage,189.0,0,,,0,25,19 26
+greenhouse_p3,2,2,uncertainty,189.0,0,,,0,25,0 5
+greenhouse_p3,2,3,parallax,189.0,1,5.287,0.733,0,25,5 6 21
+greenhouse_p3,2,3,coverage,189.0,0,,,0,25,19 26 30
+greenhouse_p3,2,3,uncertainty,189.0,1,12.11,8.039,0,25,0 5 21
+greenhouse_p3,2,4,parallax,189.0,1,6.014,1.798,0,25,5 6 18 21
+greenhouse_p3,2,4,coverage,189.0,1,8.969,1.606,0,25,19 21 26 30
+greenhouse_p3,2,4,uncertainty,189.0,1,6.481,2.196,0,25,0 5 6 21
+greenhouse_p3,2,5,parallax,189.0,1,5.946,0.444,0,25,5 6 18 21 27
+greenhouse_p3,2,5,coverage,189.0,1,10.556,1.052,0,25,19 21 25 26 30
+greenhouse_p3,2,5,uncertainty,189.0,1,6.427,3.486,0,25,0 5 6 7 21
+greenhouse_p3,2,6,parallax,189.0,1,6.294,1.748,0,25,0 5 6 18 21 27
+greenhouse_p3,2,6,coverage,189.0,1,7.517,3.807,0,25,6 19 21 25 26 30
+greenhouse_p3,2,6,uncertainty,189.0,1,5.723,2.417,0,25,0 5 6 7 17 21
+greenhouse_p3,2,7,parallax,189.0,1,5.679,1.161,0,25,0 1 5 6 18 21 27
+greenhouse_p3,2,7,coverage,189.0,1,7.196,4.269,0,25,6 14 19 21 25 26 30
+greenhouse_p3,2,7,uncertainty,189.0,1,5.53,2.257,0,25,0 1 5 6 7 17 21
+greenhouse_p3,3,2,parallax,120.0,1,4.776,5.313,0,21,26 29
+greenhouse_p3,3,2,coverage,120.0,0,,,0,21,19 26
+greenhouse_p3,3,2,uncertainty,120.0,1,4.587,3.552,0,21,0 6
+greenhouse_p3,3,3,parallax,120.0,1,4.596,5.284,0,21,19 26 29
+greenhouse_p3,3,3,coverage,120.0,0,,,0,21,19 26 30
+greenhouse_p3,3,3,uncertainty,120.0,1,3.37,4.496,0,21,0 6 29
+greenhouse_p3,3,4,parallax,120.0,1,6.103,5.076,0,21,19 26 28 29
+greenhouse_p3,3,4,coverage,120.0,0,,,0,21,19 21 26 30
+greenhouse_p3,3,4,uncertainty,120.0,1,2.842,0.271,0,21,0 6 26 29
+greenhouse_p3,3,5,parallax,120.0,1,5.84,4.286,0,21,0 19 26 28 29
+greenhouse_p3,3,5,coverage,120.0,1,5.943,0.963,0,21,6 19 21 26 30
+greenhouse_p3,3,5,uncertainty,120.0,1,2.799,0.307,0,21,0 6 9 26 29
+greenhouse_p3,3,6,parallax,120.0,1,5.218,4.178,0,21,0 1 19 26 28 29
+greenhouse_p3,3,6,coverage,120.0,1,4.563,0.07,0,21,6 19 21 26 28 30
+greenhouse_p3,3,6,uncertainty,120.0,1,2.991,0.255,0,21,0 6 8 9 26 29
+greenhouse_p3,3,7,parallax,120.0,1,5.955,3.774,0,21,0 1 2 19 26 28 29
+greenhouse_p3,3,7,coverage,120.0,1,5.543,0.38,0,21,2 6 19 21 26 28 30
+greenhouse_p3,3,7,uncertainty,120.0,1,3.174,0.33,0,21,0 6 8 9 22 26 29
+greenhouse_p3,4,2,parallax,146.0,0,,,0,18,0 1
+greenhouse_p3,4,2,coverage,146.0,0,,,0,18,19 26
+greenhouse_p3,4,2,uncertainty,146.0,0,,,0,18,0 27
+greenhouse_p3,4,3,parallax,146.0,1,6.752,8.667,0,18,0 1 26
+greenhouse_p3,4,3,coverage,146.0,0,,,0,18,19 26 30
+greenhouse_p3,4,3,uncertainty,146.0,1,25.874,5.248,0,18,0 26 27
+greenhouse_p3,4,4,parallax,146.0,1,7.779,8.403,0,18,0 1 18 26
+greenhouse_p3,4,4,coverage,146.0,0,,,0,18,19 21 26 30
+greenhouse_p3,4,4,uncertainty,146.0,1,8.415,8.185,0,18,0 1 26 27
+greenhouse_p3,4,5,parallax,146.0,1,7.36,8.29,0,18,0 1 2 18 26
+greenhouse_p3,4,5,coverage,146.0,0,,,0,18,6 19 21 26 30
+greenhouse_p3,4,5,uncertainty,146.0,1,7.026,6.901,0,18,0 1 22 26 27
+greenhouse_p3,4,6,parallax,146.0,1,6.694,8.387,0,18,0 1 2 3 18 26
+greenhouse_p3,4,6,coverage,146.0,0,,,0,18,6 14 19 21 26 30
+greenhouse_p3,4,6,uncertainty,146.0,1,6.47,6.767,0,18,0 1 2 22 26 27
+greenhouse_p3,4,7,parallax,146.0,1,7.139,7.538,0,18,0 1 2 3 6 18 26
+greenhouse_p3,4,7,coverage,146.0,1,24.126,2.044,0,18,6 14 19 21 26 27 30
+greenhouse_p3,4,7,uncertainty,146.0,1,5.925,6.774,0,18,0 1 2 9 22 26 27
+greenhouse_p4,1,2,parallax,62.0,1,39.703,16.225,0,16,20 21
+greenhouse_p4,1,2,coverage,62.0,0,,,0,16,19 26
+greenhouse_p4,1,2,uncertainty,62.0,0,,,0,16,1 26
+greenhouse_p4,1,3,parallax,62.0,1,35.961,5.858,0,16,1 20 21
+greenhouse_p4,1,3,coverage,62.0,0,,,0,16,19 26 30
+greenhouse_p4,1,3,uncertainty,62.0,0,,,0,16,1 19 26
+greenhouse_p4,1,4,parallax,62.0,1,13.073,0.12,0,16,1 19 20 21
+greenhouse_p4,1,4,coverage,62.0,1,11.739,0.926,0,16,19 21 26 30
+greenhouse_p4,1,4,uncertainty,62.0,1,11.669,0.302,0,16,1 19 20 26
+greenhouse_p4,1,5,parallax,62.0,1,11.425,1.817,0,16,1 2 19 20 21
+greenhouse_p4,1,5,coverage,62.0,1,10.98,0.247,0,16,12 19 21 26 30
+greenhouse_p4,1,5,uncertainty,62.0,1,9.167,0.742,0,16,1 18 19 20 26
+greenhouse_p4,1,6,parallax,62.0,1,12.419,1.715,0,16,1 2 3 19 20 21
+greenhouse_p4,1,6,coverage,62.0,1,10.155,0.451,0,16,12 19 20 21 26 30
+greenhouse_p4,1,6,uncertainty,62.0,1,8.935,0.836,0,16,1 18 19 20 21 26
+greenhouse_p4,1,7,parallax,62.0,1,9.52,1.334,0,16,1 2 3 12 19 20 21
+greenhouse_p4,1,7,coverage,62.0,1,10.605,0.385,0,16,12 14 19 20 21 26 30
+greenhouse_p4,1,7,uncertainty,62.0,1,8.962,1.381,0,16,1 16 18 19 20 21 26
+greenhouse_p4,2,2,parallax,83.0,1,20.425,1.284,0,16,15 17
+greenhouse_p4,2,2,coverage,83.0,0,,,0,16,20 28
+greenhouse_p4,2,2,uncertainty,83.0,1,32.846,12.797,0,16,1 15
+greenhouse_p4,2,3,parallax,83.0,1,22.501,7.625,0,16,3 15 17
+greenhouse_p4,2,3,coverage,83.0,0,,,0,16,13 20 28
+greenhouse_p4,2,3,uncertainty,83.0,1,19.437,0.129,0,16,1 15 17
+greenhouse_p4,2,4,parallax,83.0,1,19.601,0.206,0,16,3 5 15 17
+greenhouse_p4,2,4,coverage,83.0,0,,,0,16,3 13 20 28
+greenhouse_p4,2,4,uncertainty,83.0,1,17.659,0.824,0,16,1 14 15 17
+greenhouse_p4,2,5,parallax,83.0,1,8.286,2.434,0,16,3 5 15 17 20
+greenhouse_p4,2,5,coverage,83.0,0,,,0,16,3 7 13 20 28
+greenhouse_p4,2,5,uncertainty,83.0,1,14.374,8.416,0,16,1 14 15 17 28
+greenhouse_p4,2,6,parallax,83.0,1,7.448,3.308,0,16,2 3 5 15 17 20
+greenhouse_p4,2,6,coverage,83.0,0,,,0,16,3 7 13 20 21 28
+greenhouse_p4,2,6,uncertainty,83.0,1,6.561,3.509,0,16,1 14 15 17 20 28
+greenhouse_p4,2,7,parallax,83.0,1,7.316,4.692,0,16,2 3 5 6 15 17 20
+greenhouse_p4,2,7,coverage,83.0,0,,,0,16,3 7 13 14 20 21 28
+greenhouse_p4,2,7,uncertainty,83.0,1,5.859,5.291,0,16,1 14 15 17 20 22 28
+greenhouse_p5,1,2,parallax,126.0,1,3.884,1.707,0,21,0 12
+greenhouse_p5,1,2,coverage,126.0,0,,,0,21,18 26
+greenhouse_p5,1,2,uncertainty,126.0,1,3.884,1.707,0,21,0 12
+greenhouse_p5,1,3,parallax,126.0,1,3.35,0.213,0,21,0 1 12
+greenhouse_p5,1,3,coverage,126.0,0,,,0,21,18 26 30
+greenhouse_p5,1,3,uncertainty,126.0,1,3.04,1.598,0,21,0 8 12
+greenhouse_p5,1,4,parallax,126.0,1,3.45,0.242,0,21,0 1 2 12
+greenhouse_p5,1,4,coverage,126.0,0,,,0,21,18 21 26 30
+greenhouse_p5,1,4,uncertainty,126.0,1,2.821,0.826,0,21,0 2 8 12
+greenhouse_p5,1,5,parallax,126.0,1,4.56,0.019,0,21,0 1 2 3 12
+greenhouse_p5,1,5,coverage,126.0,0,,,0,21,12 18 21 26 30
+greenhouse_p5,1,5,uncertainty,126.0,1,2.668,0.574,0,21,0 2 8 12 13
+greenhouse_p5,1,6,parallax,126.0,1,3.52,0.273,0,21,0 1 2 3 8 12
+greenhouse_p5,1,6,coverage,126.0,0,,,0,21,12 18 21 24 26 30
+greenhouse_p5,1,6,uncertainty,126.0,1,2.568,0.694,0,21,0 2 8 12 13 16
+greenhouse_p5,1,7,parallax,126.0,1,3.868,0.226,0,21,0 1 2 3 8 9 12
+greenhouse_p5,1,7,coverage,126.0,0,,,0,21,12 18 20 21 24 26 30
+greenhouse_p5,1,7,uncertainty,126.0,1,2.573,0.179,0,21,0 2 8 12 13 16 18
+greenhouse_p5,2,2,parallax,99.0,1,3.12,2.607,0,25,12 20
+greenhouse_p5,2,2,coverage,99.0,0,,,0,25,19 26
+greenhouse_p5,2,2,uncertainty,99.0,1,3.683,0.165,0,25,0 12
+greenhouse_p5,2,3,parallax,99.0,1,3.371,1.933,0,25,12 20 22
+greenhouse_p5,2,3,coverage,99.0,1,8.841,0.542,0,25,19 26 30
+greenhouse_p5,2,3,uncertainty,99.0,1,2.794,2.308,0,25,0 12 20
+greenhouse_p5,2,4,parallax,99.0,1,3.019,1.668,0,25,0 12 20 22
+greenhouse_p5,2,4,coverage,99.0,1,8.393,1.126,0,25,19 21 26 30
+greenhouse_p5,2,4,uncertainty,99.0,1,2.397,2.205,0,25,0 12 20 30
+greenhouse_p5,2,5,parallax,99.0,1,3.266,1.018,0,25,0 12 20 22 23
+greenhouse_p5,2,5,coverage,99.0,1,5.04,0.767,0,25,12 19 21 26 30
+greenhouse_p5,2,5,uncertainty,99.0,1,2.204,1.507,0,25,0 2 12 20 30
+greenhouse_p5,2,6,parallax,99.0,1,4.419,1.956,0,25,0 5 12 20 22 23
+greenhouse_p5,2,6,coverage,99.0,1,6.102,0.167,0,25,12 19 21 25 26 30
+greenhouse_p5,2,6,uncertainty,99.0,1,2.241,1.28,0,25,0 2 12 17 20 30
+greenhouse_p5,2,7,parallax,99.0,1,4.212,2.209,0,25,0 5 12 20 22 23 26
+greenhouse_p5,2,7,coverage,99.0,1,5.299,0.109,0,25,12 19 21 25 26 28 30
+greenhouse_p5,2,7,uncertainty,99.0,1,2.128,1.189,0,25,0 2 9 12 17 20 30
+greenhouse_p5,3,2,parallax,127.0,1,3.602,7.021,0,24,28 29
+greenhouse_p5,3,2,coverage,127.0,0,,,0,24,19 27
+greenhouse_p5,3,2,uncertainty,127.0,1,3.252,3.789,0,24,0 28
+greenhouse_p5,3,3,parallax,127.0,1,2.861,4.905,0,24,12 28 29
+greenhouse_p5,3,3,coverage,127.0,0,,,0,24,19 27 30
+greenhouse_p5,3,3,uncertainty,127.0,1,2.573,4.095,0,24,0 14 28
+greenhouse_p5,3,4,parallax,127.0,1,2.837,4.762,0,24,12 18 28 29
+greenhouse_p5,3,4,coverage,127.0,1,7.748,3.051,0,24,19 21 27 30
+greenhouse_p5,3,4,uncertainty,127.0,1,2.243,3.647,0,24,0 8 14 28
+greenhouse_p5,3,5,parallax,127.0,1,2.936,4.986,0,24,12 18 19 28 29
+greenhouse_p5,3,5,coverage,127.0,1,4.895,1.258,0,24,12 19 21 27 30
+greenhouse_p5,3,5,uncertainty,127.0,1,2.371,4.161,0,24,0 8 9 14 28
+greenhouse_p5,3,6,parallax,127.0,1,2.841,3.88,0,24,0 12 18 19 28 29
+greenhouse_p5,3,6,coverage,127.0,1,5.998,0.97,0,24,7 12 19 21 27 30
+greenhouse_p5,3,6,uncertainty,127.0,1,2.104,3.291,0,24,0 8 9 12 14 28
+greenhouse_p5,3,7,parallax,127.0,1,2.585,3.45,0,24,0 1 12 18 19 28 29
+greenhouse_p5,3,7,coverage,127.0,1,5.482,1.01,0,24,7 12 19 21 23 27 30
+greenhouse_p5,3,7,uncertainty,127.0,1,2.046,3.171,0,24,0 8 9 12 14 20 28
+greenhouse_p5,4,2,parallax,79.0,1,3.639,0.647,0,20,13 29
+greenhouse_p5,4,2,coverage,79.0,0,,,0,20,12 26
+greenhouse_p5,4,2,uncertainty,79.0,0,,,0,20,0 12
+greenhouse_p5,4,3,parallax,79.0,1,5.656,1.744,0,20,6 13 29
+greenhouse_p5,4,3,coverage,79.0,0,,,0,20,12 26 29
+greenhouse_p5,4,3,uncertainty,79.0,1,6.539,0.801,0,20,0 12 17
+greenhouse_p5,4,4,parallax,79.0,1,6.512,1.352,0,20,5 6 13 29
+greenhouse_p5,4,4,coverage,79.0,1,10.785,0.754,0,20,3 12 26 29
+greenhouse_p5,4,4,uncertainty,79.0,1,4.649,0.117,0,20,0 12 17 30
+greenhouse_p5,4,5,parallax,79.0,1,6.555,1.394,0,20,5 6 13 23 29
+greenhouse_p5,4,5,coverage,79.0,1,6.82,2.801,0,20,3 12 23 26 29
+greenhouse_p5,4,5,uncertainty,79.0,1,4.084,0.752,0,20,0 1 12 17 30
+greenhouse_p5,4,6,parallax,79.0,1,6.724,1.717,0,20,0 5 6 13 23 29
+greenhouse_p5,4,6,coverage,79.0,1,7.042,1.658,0,20,3 6 12 23 26 29
+greenhouse_p5,4,6,uncertainty,79.0,1,3.708,0.466,0,20,0 1 9 12 17 30
+greenhouse_p5,4,7,parallax,79.0,1,4.058,1.748,0,20,0 1 5 6 13 23 29
+greenhouse_p5,4,7,coverage,79.0,1,5.1,0.392,0,20,3 6 12 16 23 26 29
+greenhouse_p5,4,7,uncertainty,79.0,1,3.441,0.189,0,20,0 1 9 12 15 17 30
+greenhouse_p5,5,2,parallax,106.0,1,3.489,1.756,0,23,14 28
+greenhouse_p5,5,2,coverage,106.0,0,,,0,23,12 26
+greenhouse_p5,5,2,uncertainty,106.0,0,,,0,23,0 12
+greenhouse_p5,5,3,parallax,106.0,1,4.648,0.559,0,23,4 14 28
+greenhouse_p5,5,3,coverage,106.0,0,,,0,23,12 26 29
+greenhouse_p5,5,3,uncertainty,106.0,0,,,0,23,0 12 26
+greenhouse_p5,5,4,parallax,106.0,1,5.119,0.26,0,23,4 12 14 28
+greenhouse_p5,5,4,coverage,106.0,0,,,0,23,3 12 26 29
+greenhouse_p5,5,4,uncertainty,106.0,0,,,0,23,0 1 12 26
+greenhouse_p5,5,5,parallax,106.0,1,5.181,0.06,0,23,4 12 14 27 28
+greenhouse_p5,5,5,coverage,106.0,0,,,0,23,3 12 24 26 29
+greenhouse_p5,5,5,uncertainty,106.0,1,4.795,0.414,0,23,0 1 6 12 26
+greenhouse_p5,5,6,parallax,106.0,1,3.607,0.705,0,23,4 6 12 14 27 28
+greenhouse_p5,5,6,coverage,106.0,1,4.721,0.721,0,23,3 6 12 24 26 29
+greenhouse_p5,5,6,uncertainty,106.0,1,3.855,0.074,0,23,0 1 6 12 15 26
+greenhouse_p5,5,7,parallax,106.0,1,4.082,0.502,0,23,0 4 6 12 14 27 28
+greenhouse_p5,5,7,coverage,106.0,1,4.138,0.117,0,23,3 6 12 16 24 26 29
+greenhouse_p5,5,7,uncertainty,106.0,1,3.515,0.113,0,23,0 1 2 6 12 15 26
+greenhouse_p6,1,2,parallax,53.0,1,3.18,0.033,0,22,9 13
+greenhouse_p6,1,2,coverage,53.0,0,,,0,22,12 26
+greenhouse_p6,1,2,uncertainty,53.0,0,,,0,22,0 12
+greenhouse_p6,1,3,parallax,53.0,1,6.247,1.121,0,22,5 9 13
+greenhouse_p6,1,3,coverage,53.0,0,,,0,22,12 20 26
+greenhouse_p6,1,3,uncertainty,53.0,1,12.705,2.334,0,22,0 12 17
+greenhouse_p6,1,4,parallax,53.0,1,6.036,0.044,0,22,5 9 12 13
+greenhouse_p6,1,4,coverage,53.0,0,,,0,22,3 12 20 26
+greenhouse_p6,1,4,uncertainty,53.0,1,7.891,1.067,0,22,0 9 12 17
+greenhouse_p6,1,5,parallax,53.0,1,6.79,0.032,0,22,5 8 9 12 13
+greenhouse_p6,1,5,coverage,53.0,0,,,0,22,3 6 12 20 26
+greenhouse_p6,1,5,uncertainty,53.0,1,5.428,1.044,0,22,0 9 12 13 17
+greenhouse_p6,1,6,parallax,53.0,1,6.541,0.398,0,22,0 5 8 9 12 13
+greenhouse_p6,1,6,coverage,53.0,0,,,0,22,0 3 6 12 20 26
+greenhouse_p6,1,6,uncertainty,53.0,1,4.905,0.727,0,22,0 9 12 13 17 22
+greenhouse_p6,1,7,parallax,53.0,1,5.859,0.587,0,22,0 1 5 8 9 12 13
+greenhouse_p6,1,7,coverage,53.0,0,,,0,22,0 3 6 12 16 20 26
+greenhouse_p6,1,7,uncertainty,53.0,1,4.588,0.075,0,22,0 1 9 12 13 17 22
+greenhouse_p6,2,2,parallax,51.0,1,1.544,3.276,0,19,6 12
+greenhouse_p6,2,2,coverage,51.0,0,,,0,19,11 25
+greenhouse_p6,2,2,uncertainty,51.0,0,,,0,19,1 25
+greenhouse_p6,2,3,parallax,51.0,1,4.164,3.23,0,19,6 12 27
+greenhouse_p6,2,3,coverage,51.0,0,,,0,19,3 11 25
+greenhouse_p6,2,3,uncertainty,51.0,1,6.341,5.133,0,19,1 6 25
+greenhouse_p6,2,4,parallax,51.0,1,4.525,2.665,0,19,6 11 12 27
+greenhouse_p6,2,4,coverage,51.0,1,5.384,1.766,0,19,3 11 25 28
+greenhouse_p6,2,4,uncertainty,51.0,1,3.951,3.015,0,19,1 6 25 28
+greenhouse_p6,2,5,parallax,51.0,1,4.938,2.236,0,19,1 6 11 12 27
+greenhouse_p6,2,5,coverage,51.0,1,5.096,2.58,0,19,3 11 22 25 28
+greenhouse_p6,2,5,uncertainty,51.0,1,2.916,2.878,0,19,1 6 25 28 30
+greenhouse_p6,2,6,parallax,51.0,1,4.947,2.293,0,19,1 2 6 11 12 27
+greenhouse_p6,2,6,coverage,51.0,1,4.569,2.201,0,19,3 7 11 22 25 28
+greenhouse_p6,2,6,uncertainty,51.0,1,2.82,2.203,0,19,1 6 12 25 28 30
+greenhouse_p6,2,7,parallax,51.0,1,4.077,3.626,0,19,1 2 3 6 11 12 27
+greenhouse_p6,2,7,coverage,51.0,1,3.722,2.096,0,19,3 7 11 13 22 25 28
+greenhouse_p6,2,7,uncertainty,51.0,1,2.172,2.746,0,19,1 6 7 12 25 28 30
+greenhouse_p7,1,2,parallax,43.0,1,2.441,1.643,0,17,26 28
+greenhouse_p7,1,2,coverage,43.0,0,,,0,17,19 26
+greenhouse_p7,1,2,uncertainty,43.0,0,,,0,17,1 26
+greenhouse_p7,1,3,parallax,43.0,1,3.801,2.748,0,17,1 26 28
+greenhouse_p7,1,3,coverage,43.0,0,,,0,17,19 26 30
+greenhouse_p7,1,3,uncertainty,43.0,1,3.801,2.748,0,17,1 26 28
+greenhouse_p7,1,4,parallax,43.0,1,4.389,1.002,0,17,1 11 26 28
+greenhouse_p7,1,4,coverage,43.0,0,,,0,17,19 23 26 30
+greenhouse_p7,1,4,uncertainty,43.0,1,3.515,1.381,0,17,1 5 26 28
+greenhouse_p7,1,5,parallax,43.0,1,4.29,2.156,0,17,1 11 19 26 28
+greenhouse_p7,1,5,coverage,43.0,0,,,0,17,12 19 23 26 30
+greenhouse_p7,1,5,uncertainty,43.0,1,3.667,1.628,0,17,1 5 12 26 28
+greenhouse_p7,1,6,parallax,43.0,1,3.438,2.053,0,17,1 11 19 26 27 28
+greenhouse_p7,1,6,coverage,43.0,0,,,0,17,6 12 19 23 26 30
+greenhouse_p7,1,6,uncertainty,43.0,1,3.285,0.852,0,17,1 5 11 12 26 28
+greenhouse_p7,1,7,parallax,43.0,1,2.86,2.106,0,17,1 5 11 19 26 27 28
+greenhouse_p7,1,7,coverage,43.0,1,4.812,2.02,0,17,6 12 19 23 26 28 30
+greenhouse_p7,1,7,uncertainty,43.0,1,2.812,0.973,0,17,1 5 11 12 26 27 28
+greenhouse_p8,1,2,parallax,124.0,1,4.299,0.398,0,24,8 13
+greenhouse_p8,1,2,coverage,124.0,0,,,0,24,18 26
+greenhouse_p8,1,2,uncertainty,124.0,0,,,0,24,0 12
+greenhouse_p8,1,3,parallax,124.0,1,7.272,0.518,0,24,0 8 13
+greenhouse_p8,1,3,coverage,124.0,1,6.324,2.174,0,24,18 26 30
+greenhouse_p8,1,3,uncertainty,124.0,1,8.112,1.899,0,24,0 12 16
+greenhouse_p8,1,4,parallax,124.0,1,7.074,1.925,0,24,0 8 10 13
+greenhouse_p8,1,4,coverage,124.0,1,8.614,1.596,0,24,18 21 26 30
+greenhouse_p8,1,4,uncertainty,124.0,1,6.11,2.867,0,24,0 9 12 16
+greenhouse_p8,1,5,parallax,124.0,1,7.138,2.743,0,24,0 6 8 10 13
+greenhouse_p8,1,5,coverage,124.0,1,8.219,2.293,0,24,12 18 21 26 30
+greenhouse_p8,1,5,uncertainty,124.0,1,4.631,2.088,0,24,0 9 12 16 17
+greenhouse_p8,1,6,parallax,124.0,1,5.918,2.482,0,24,0 1 6 8 10 13
+greenhouse_p8,1,6,coverage,124.0,1,8.517,2.837,0,24,12 18 21 25 26 30
+greenhouse_p8,1,6,uncertainty,124.0,1,3.619,1.752,0,24,0 8 9 12 16 17
+greenhouse_p8,1,7,parallax,124.0,1,5.087,2.063,0,24,0 1 2 6 8 10 13
+greenhouse_p8,1,7,coverage,124.0,1,8.288,2.789,0,24,6 12 18 21 25 26 30
+greenhouse_p8,1,7,uncertainty,124.0,1,3.869,1.311,0,24,0 8 9 12 16 17 23
+greenhouse_p8,2,2,parallax,98.0,1,3.879,6.621,0,21,0 12
+greenhouse_p8,2,2,coverage,98.0,0,,,0,21,18 28
+greenhouse_p8,2,2,uncertainty,98.0,1,3.879,6.621,0,21,0 12
+greenhouse_p8,2,3,parallax,98.0,1,4.217,5.725,0,21,0 6 12
+greenhouse_p8,2,3,coverage,98.0,0,,,0,21,18 24 28
+greenhouse_p8,2,3,uncertainty,98.0,1,3.023,6.033,0,21,0 9 12
+greenhouse_p8,2,4,parallax,98.0,1,3.279,4.598,0,21,0 1 6 12
+greenhouse_p8,2,4,coverage,98.0,1,9.237,0.15,0,21,3 18 24 28
+greenhouse_p8,2,4,uncertainty,98.0,1,2.634,3.924,0,21,0 3 9 12
+greenhouse_p8,2,5,parallax,98.0,1,3.312,3.586,0,21,0 1 2 6 12
+greenhouse_p8,2,5,coverage,98.0,1,5.209,1.387,0,21,3 12 18 24 28
+greenhouse_p8,2,5,uncertainty,98.0,1,2.786,4.437,0,21,0 3 9 12 16
+greenhouse_p8,2,6,parallax,98.0,1,3.317,2.895,0,21,0 1 2 3 6 12
+greenhouse_p8,2,6,coverage,98.0,1,4.226,1.35,0,21,3 12 18 24 28 29
+greenhouse_p8,2,6,uncertainty,98.0,1,2.308,2.866,0,21,0 3 9 12 16 29
+greenhouse_p8,2,7,parallax,98.0,1,2.874,3.086,0,21,0 1 2 3 6 8 12
+greenhouse_p8,2,7,coverage,98.0,1,4.198,1.555,0,21,3 12 16 18 24 28 29
+greenhouse_p8,2,7,uncertainty,98.0,1,2.232,3.006,0,21,0 3 8 9 12 16 29
+greenhouse_p8,3,2,parallax,126.0,1,4.068,7.928,0,20,12 23
+greenhouse_p8,3,2,coverage,126.0,0,,,0,20,10 23
+greenhouse_p8,3,2,uncertainty,126.0,1,3.375,5.733,0,20,0 28
+greenhouse_p8,3,3,parallax,126.0,1,2.896,5.229,0,20,0 12 23
+greenhouse_p8,3,3,coverage,126.0,1,5.424,5.332,0,20,10 23 28
+greenhouse_p8,3,3,uncertainty,126.0,1,2.667,6.665,0,20,0 14 28
+greenhouse_p8,3,4,parallax,126.0,1,2.576,5.305,0,20,0 1 12 23
+greenhouse_p8,3,4,coverage,126.0,1,3.439,5.388,0,20,3 10 23 28
+greenhouse_p8,3,4,uncertainty,126.0,1,2.259,6.601,0,20,0 8 14 28
+greenhouse_p8,3,5,parallax,126.0,1,2.643,5.159,0,20,0 1 2 12 23
+greenhouse_p8,3,5,coverage,126.0,1,3.487,4.288,0,20,3 10 23 28 29
+greenhouse_p8,3,5,uncertainty,126.0,1,2.153,5.337,0,20,0 8 14 23 28
+greenhouse_p8,3,6,parallax,126.0,1,2.552,5.419,0,20,0 1 2 3 12 23
+greenhouse_p8,3,6,coverage,126.0,1,4.062,3.314,0,20,3 7 10 23 28 29
+greenhouse_p8,3,6,uncertainty,126.0,1,2.172,4.983,0,20,0 8 9 14 23 28
+greenhouse_p8,3,7,parallax,126.0,1,3.433,5.164,0,20,0 1 2 3 5 12 23
+greenhouse_p8,3,7,coverage,126.0,1,3.393,3.815,0,20,3 7 10 13 23 28 29
+greenhouse_p8,3,7,uncertainty,126.0,1,2.044,5.513,0,20,0 8 9 12 14 23 28
+greenhouse_p8,4,2,parallax,80.0,1,5.453,1.309,0,17,3 13
+greenhouse_p8,4,2,coverage,80.0,0,,,0,17,12 27
+greenhouse_p8,4,2,uncertainty,80.0,0,,,0,17,0 12
+greenhouse_p8,4,3,parallax,80.0,1,3.933,0.133,0,17,0 3 13
+greenhouse_p8,4,3,coverage,80.0,0,,,0,17,12 27 29
+greenhouse_p8,4,3,uncertainty,80.0,1,7.849,0.135,0,17,0 12 17
+greenhouse_p8,4,4,parallax,80.0,1,6.024,1.286,0,17,0 3 13 27
+greenhouse_p8,4,4,coverage,80.0,1,11.377,3.783,0,17,3 12 27 29
+greenhouse_p8,4,4,uncertainty,80.0,1,5.422,0.487,0,17,0 12 17 30
+greenhouse_p8,4,5,parallax,80.0,1,5.202,1.714,0,17,0 3 6 13 27
+greenhouse_p8,4,5,coverage,80.0,1,8.156,1.863,0,17,3 6 12 27 29
+greenhouse_p8,4,5,uncertainty,80.0,1,4.367,0.661,0,17,0 12 13 17 30
+greenhouse_p8,4,6,parallax,80.0,1,5.512,0.795,0,17,0 1 3 6 13 27
+greenhouse_p8,4,6,coverage,80.0,1,6.075,0.05,0,17,3 6 12 16 27 29
+greenhouse_p8,4,6,uncertainty,80.0,1,3.564,1.841,0,17,0 12 13 17 29 30
+greenhouse_p8,4,7,parallax,80.0,1,4.075,0.335,0,17,0 1 2 3 6 13 27
+greenhouse_p8,4,7,coverage,80.0,1,4.437,0.733,0,17,3 6 12 13 16 27 29
+greenhouse_p8,4,7,uncertainty,80.0,1,2.707,2.28,0,17,0 12 13 16 17 29 30
+greenhouse_p8,5,2,parallax,105.0,1,2.819,5.885,0,21,13 26
+greenhouse_p8,5,2,coverage,105.0,1,2.819,5.885,0,21,13 26
+greenhouse_p8,5,2,uncertainty,105.0,0,,,0,21,0 4
+greenhouse_p8,5,3,parallax,105.0,1,2.137,5.117,0,21,13 14 26
+greenhouse_p8,5,3,coverage,105.0,1,3.168,6.425,0,21,13 26 29
+greenhouse_p8,5,3,uncertainty,105.0,1,7.375,3.269,0,21,0 4 17
+greenhouse_p8,5,4,parallax,105.0,1,2.834,5.194,0,21,0 13 14 26
+greenhouse_p8,5,4,coverage,105.0,1,4.922,4.858,0,21,7 13 26 29
+greenhouse_p8,5,4,uncertainty,105.0,1,4.865,3.367,0,21,0 4 17 26
+greenhouse_p8,5,5,parallax,105.0,1,2.345,4.338,0,21,0 1 13 14 26
+greenhouse_p8,5,5,coverage,105.0,1,4.839,4.487,0,21,7 13 24 26 29
+greenhouse_p8,5,5,uncertainty,105.0,1,3.537,2.732,0,21,0 4 15 17 26
+greenhouse_p8,5,6,parallax,105.0,1,2.176,3.581,0,21,0 1 2 13 14 26
+greenhouse_p8,5,6,coverage,105.0,1,3.592,3.108,0,21,3 7 13 24 26 29
+greenhouse_p8,5,6,uncertainty,105.0,1,3.012,2.042,0,21,0 4 15 17 26 30
+greenhouse_p8,5,7,parallax,105.0,1,2.084,3.207,0,21,0 1 2 3 13 14 26
+greenhouse_p8,5,7,coverage,105.0,1,3.758,2.581,0,21,3 4 7 13 24 26 29
+greenhouse_p8,5,7,uncertainty,105.0,1,2.671,2.398,0,21,0 4 13 15 17 26 30
+greenhouse_p9,1,2,parallax,86.0,1,4.815,0.896,0,22,19 27
+greenhouse_p9,1,2,coverage,86.0,1,2.236,2.541,0,22,19 26
+greenhouse_p9,1,2,uncertainty,86.0,1,3.225,2.512,0,22,0 19
+greenhouse_p9,1,3,parallax,86.0,1,1.429,2.696,0,22,0 19 27
+greenhouse_p9,1,3,coverage,86.0,1,1.761,2.218,0,22,8 19 26
+greenhouse_p9,1,3,uncertainty,86.0,1,1.429,2.696,0,22,0 19 27
+greenhouse_p9,1,4,parallax,86.0,1,3.04,2.466,0,22,0 5 19 27
+greenhouse_p9,1,4,coverage,86.0,1,1.937,1.605,0,22,8 17 19 26
+greenhouse_p9,1,4,uncertainty,86.0,1,1.451,2.976,0,22,0 8 19 27
+greenhouse_p9,1,5,parallax,86.0,1,3.136,2.124,0,22,0 5 6 19 27
+greenhouse_p9,1,5,coverage,86.0,1,2.61,1.696,0,22,7 8 17 19 26
+greenhouse_p9,1,5,uncertainty,86.0,1,1.366,2.255,0,22,0 8 19 21 27
+greenhouse_p9,1,6,parallax,86.0,1,3.084,2.237,0,22,0 5 6 7 19 27
+greenhouse_p9,1,6,coverage,86.0,1,3.305,0.113,0,22,7 8 17 19 25 26
+greenhouse_p9,1,6,uncertainty,86.0,1,1.354,1.174,0,22,0 8 19 21 27 28
+greenhouse_p9,1,7,parallax,86.0,1,3.588,2.194,0,22,0 5 6 7 8 19 27
+greenhouse_p9,1,7,coverage,86.0,1,3.608,0.027,0,22,7 8 17 19 20 25 26
+greenhouse_p9,1,7,uncertainty,86.0,1,1.404,1.46,0,22,0 8 19 21 23 27 28
+greenhouse_p9,2,2,parallax,89.0,1,3.794,3.74,0,21,17 29
+greenhouse_p9,2,2,coverage,89.0,0,,,0,21,10 23
+greenhouse_p9,2,2,uncertainty,89.0,1,3.498,5.621,0,21,0 17
+greenhouse_p9,2,3,parallax,89.0,1,5.919,7.312,0,21,4 17 29
+greenhouse_p9,2,3,coverage,89.0,0,,,0,21,10 23 28
+greenhouse_p9,2,3,uncertainty,89.0,1,3.254,4.971,0,21,0 17 29
+greenhouse_p9,2,4,parallax,89.0,1,5.003,7.571,0,21,4 12 17 29
+greenhouse_p9,2,4,coverage,89.0,0,,,0,21,3 10 23 28
+greenhouse_p9,2,4,uncertainty,89.0,1,2.517,5.81,0,21,0 10 17 29
+greenhouse_p9,2,5,parallax,89.0,1,5.326,7.06,0,21,2 4 12 17 29
+greenhouse_p9,2,5,coverage,89.0,0,,,0,21,3 10 20 23 28
+greenhouse_p9,2,5,uncertainty,89.0,1,2.307,5.451,0,21,0 10 14 17 29
+greenhouse_p9,2,6,parallax,89.0,1,3.71,6.488,0,21,0 2 4 12 17 29
+greenhouse_p9,2,6,coverage,89.0,1,7.906,7.125,0,21,0 3 10 20 23 28
+greenhouse_p9,2,6,uncertainty,89.0,1,1.931,5.567,0,21,0 9 10 14 17 29
+greenhouse_p9,2,7,parallax,89.0,1,4.748,8.296,0,21,0 2 4 5 12 17 29
+greenhouse_p9,2,7,coverage,89.0,1,5.562,5.632,0,21,0 3 10 13 20 23 28
+greenhouse_p9,2,7,uncertainty,89.0,1,1.984,5.435,0,21,0 8 9 10 14 17 29
+greenhouse_p9,3,2,parallax,78.0,1,2.275,5.958,0,25,13 23
+greenhouse_p9,3,2,coverage,78.0,0,,,0,25,12 26
+greenhouse_p9,3,2,uncertainty,78.0,0,,,0,25,0 12
+greenhouse_p9,3,3,parallax,78.0,1,3.888,5.61,0,25,12 13 23
+greenhouse_p9,3,3,coverage,78.0,0,,,0,25,12 20 26
+greenhouse_p9,3,3,uncertainty,78.0,0,,,0,25,0 12 26
+greenhouse_p9,3,4,parallax,78.0,1,3.794,5.537,0,25,12 13 23 26
+greenhouse_p9,3,4,coverage,78.0,1,10.468,3.165,0,25,3 12 20 26
+greenhouse_p9,3,4,uncertainty,78.0,1,6.197,1.419,0,25,0 12 17 26
+greenhouse_p9,3,5,parallax,78.0,1,4.573,4.729,0,25,0 12 13 23 26
+greenhouse_p9,3,5,coverage,78.0,1,6.8,5.158,0,25,3 12 20 23 26
+greenhouse_p9,3,5,uncertainty,78.0,1,4.347,4.63,0,25,0 12 17 23 26
+greenhouse_p9,3,6,parallax,78.0,1,4.554,4.1,0,25,0 1 12 13 23 26
+greenhouse_p9,3,6,coverage,78.0,1,4.271,2.881,0,25,3 6 12 20 23 26
+greenhouse_p9,3,6,uncertainty,78.0,1,3.413,4.332,0,25,0 12 13 17 23 26
+greenhouse_p9,3,7,parallax,78.0,1,3.66,4.236,0,25,0 1 2 12 13 23 26
+greenhouse_p9,3,7,coverage,78.0,1,4.361,3.01,0,25,0 3 6 12 20 23 26
+greenhouse_p9,3,7,uncertainty,78.0,1,2.7,3.351,0,25,0 6 12 13 17 23 26
+greenhouse_p9,4,2,parallax,98.0,1,2.748,1.456,0,27,14 27
+greenhouse_p9,4,2,coverage,98.0,0,,,0,27,19 26
+greenhouse_p9,4,2,uncertainty,98.0,0,,,0,27,0 12
+greenhouse_p9,4,3,parallax,98.0,1,2.034,1.008,0,27,13 14 27
+greenhouse_p9,4,3,coverage,98.0,0,,,0,27,19 26 30
+greenhouse_p9,4,3,uncertainty,98.0,1,6.039,1.047,0,27,0 12 14
+greenhouse_p9,4,4,parallax,98.0,1,2.685,0.632,0,27,12 13 14 27
+greenhouse_p9,4,4,coverage,98.0,0,,,0,27,19 21 26 30
+greenhouse_p9,4,4,uncertainty,98.0,1,4.045,0.129,0,27,0 12 14 27
+greenhouse_p9,4,5,parallax,98.0,1,3.114,0.755,0,27,12 13 14 20 27
+greenhouse_p9,4,5,coverage,98.0,0,,,0,27,12 19 21 26 30
+greenhouse_p9,4,5,uncertainty,98.0,1,3.153,0.888,0,27,0 5 12 14 27
+greenhouse_p9,4,6,parallax,98.0,1,2.343,1.131,0,27,5 12 13 14 20 27
+greenhouse_p9,4,6,coverage,98.0,1,8.288,3.197,0,27,6 12 19 21 26 30
+greenhouse_p9,4,6,uncertainty,98.0,1,3.335,1.125,0,27,0 5 12 14 22 27
+greenhouse_p9,4,7,parallax,98.0,1,2.715,1.909,0,27,5 12 13 14 18 20 27
+greenhouse_p9,4,7,coverage,98.0,1,7.625,2.398,0,27,6 12 19 21 23 26 30
+greenhouse_p9,4,7,uncertainty,98.0,1,2.888,1.793,0,27,0 5 7 12 14 22 27
+greenhouse_p9,5,2,parallax,73.0,1,6.778,90.87,1,26,10 26
+greenhouse_p9,5,2,coverage,73.0,0,,,0,26,11 26
+greenhouse_p9,5,2,uncertainty,73.0,1,2.105,15.476,0,26,0 10
+greenhouse_p9,5,3,parallax,73.0,1,9.479,99.565,1,26,10 11 26
+greenhouse_p9,5,3,coverage,73.0,0,,,0,26,11 20 26
+greenhouse_p9,5,3,uncertainty,73.0,1,1.677,11.538,0,26,0 5 10
+greenhouse_p9,5,4,parallax,73.0,1,3.746,27.253,1,26,0 10 11 26
+greenhouse_p9,5,4,coverage,73.0,0,,,0,26,3 11 20 26
+greenhouse_p9,5,4,uncertainty,73.0,1,1.267,1.013,0,26,0 5 10 14
+greenhouse_p9,5,5,parallax,73.0,1,6.052,7.178,0,26,0 1 10 11 26
+greenhouse_p9,5,5,coverage,73.0,1,14.992,7.316,0,26,3 11 20 23 26
+greenhouse_p9,5,5,uncertainty,73.0,1,1.18,3.163,0,26,0 5 6 10 14
+greenhouse_p9,5,6,parallax,73.0,1,7.074,0.234,0,26,0 1 2 10 11 26
+greenhouse_p9,5,6,coverage,73.0,1,9.949,11.687,0,26,3 6 11 20 23 26
+greenhouse_p9,5,6,uncertainty,73.0,1,1.205,3.746,0,26,0 5 6 7 10 14
+greenhouse_p9,5,7,parallax,73.0,1,5.97,1.547,0,26,0 1 2 3 10 11 26
+greenhouse_p9,5,7,coverage,73.0,1,6.329,6.067,0,26,0 3 6 11 20 23 26
+greenhouse_p9,5,7,uncertainty,73.0,1,1.033,2.071,0,26,0 5 6 7 8 10 14
+greenhouse_v1,1,2,parallax,127.0,1,5.743,8.092,0,26,6 29
+greenhouse_v1,1,2,coverage,127.0,0,,,0,26,19 26
+greenhouse_v1,1,2,uncertainty,127.0,1,7.622,3.94,0,26,0 6
+greenhouse_v1,1,3,parallax,127.0,1,6.618,0.571,0,26,6 21 29
+greenhouse_v1,1,3,coverage,127.0,0,,,0,26,19 26 30
+greenhouse_v1,1,3,uncertainty,127.0,1,5.335,0.173,0,26,0 6 9
+greenhouse_v1,1,4,parallax,127.0,1,6.447,0.231,0,26,0 6 21 29
+greenhouse_v1,1,4,coverage,127.0,1,10.565,1.686,0,26,19 21 26 30
+greenhouse_v1,1,4,uncertainty,127.0,1,4.597,2.73,0,26,0 6 9 22
+greenhouse_v1,1,5,parallax,127.0,1,5.954,2.914,0,26,0 1 6 21 29
+greenhouse_v1,1,5,coverage,127.0,1,10.915,2.245,0,26,12 19 21 26 30
+greenhouse_v1,1,5,uncertainty,127.0,1,4.866,4.374,0,26,0 6 9 22 25
+greenhouse_v1,1,6,parallax,127.0,1,5.82,5.803,0,26,0 1 6 21 26 29
+greenhouse_v1,1,6,coverage,127.0,1,10.39,4.483,0,26,12 19 21 25 26 30
+greenhouse_v1,1,6,uncertainty,127.0,1,4.795,6.606,0,26,0 6 9 22 25 29
+greenhouse_v1,1,7,parallax,127.0,1,6.24,4.283,0,26,0 1 6 17 21 26 29
+greenhouse_v1,1,7,coverage,127.0,1,8.031,2.881,0,26,6 12 19 21 25 26 30
+greenhouse_v1,1,7,uncertainty,127.0,1,4.277,8.223,0,26,0 6 9 22 25 26 29
+greenhouse_v1,2,2,parallax,98.0,1,4.299,7.507,0,22,26 29
+greenhouse_v1,2,2,coverage,98.0,0,,,0,22,13 26
+greenhouse_v1,2,2,uncertainty,98.0,0,,,0,22,0 5
+greenhouse_v1,2,3,parallax,98.0,1,5.306,4.535,0,22,13 26 29
+greenhouse_v1,2,3,coverage,98.0,0,,,0,22,13 21 26
+greenhouse_v1,2,3,uncertainty,98.0,1,11.091,0.09,0,22,0 5 30
+greenhouse_v1,2,4,parallax,98.0,1,6.212,4.208,0,22,0 13 26 29
+greenhouse_v1,2,4,coverage,98.0,1,7.673,1.661,0,22,7 13 21 26
+greenhouse_v1,2,4,uncertainty,98.0,1,5.332,2.953,0,22,0 5 26 30
+greenhouse_v1,2,5,parallax,98.0,1,6.127,4.315,0,22,0 1 13 26 29
+greenhouse_v1,2,5,coverage,98.0,1,7.677,1.849,0,22,7 13 21 25 26
+greenhouse_v1,2,5,uncertainty,98.0,1,4.32,0.024,0,22,0 3 5 26 30
+greenhouse_v1,2,6,parallax,98.0,1,6.383,3.862,0,22,0 1 2 13 26 29
+greenhouse_v1,2,6,coverage,98.0,1,5.878,1.23,0,22,3 7 13 21 25 26
+greenhouse_v1,2,6,uncertainty,98.0,1,3.635,1.461,0,22,0 3 5 21 26 30
+greenhouse_v1,2,7,parallax,98.0,1,4.524,0.146,0,22,0 1 2 3 13 26 29
+greenhouse_v1,2,7,coverage,98.0,1,5.2,1.445,0,22,3 5 7 13 21 25 26
+greenhouse_v1,2,7,uncertainty,98.0,1,4.109,2.974,0,22,0 3 5 14 21 26 30
+greenhouse_v1,3,2,parallax,91.0,1,2.876,5.371,0,22,17 26
+greenhouse_v1,3,2,coverage,91.0,0,,,0,22,13 26
+greenhouse_v1,3,2,uncertainty,91.0,0,,,0,22,0 28
+greenhouse_v1,3,3,parallax,91.0,1,3.414,5.863,0,22,14 17 26
+greenhouse_v1,3,3,coverage,91.0,1,5.767,5.548,0,22,13 22 26
+greenhouse_v1,3,3,uncertainty,91.0,1,4.589,5.05,0,22,0 17 28
+greenhouse_v1,3,4,parallax,91.0,1,5.002,5.708,0,22,0 14 17 26
+greenhouse_v1,3,4,coverage,91.0,1,4.887,4.99,0,22,7 13 22 26
+greenhouse_v1,3,4,uncertainty,91.0,1,3.067,3.971,0,22,0 6 17 28
+greenhouse_v1,3,5,parallax,91.0,1,4.172,4.838,0,22,0 1 14 17 26
+greenhouse_v1,3,5,coverage,91.0,1,4.94,4.778,0,22,7 13 22 25 26
+greenhouse_v1,3,5,uncertainty,91.0,1,2.512,3.552,0,22,0 6 7 17 28
+greenhouse_v1,3,6,parallax,91.0,1,3.809,4.973,0,22,0 1 2 14 17 26
+greenhouse_v1,3,6,coverage,91.0,1,4.501,4.642,0,22,3 7 13 22 25 26
+greenhouse_v1,3,6,uncertainty,91.0,1,2.389,3.981,0,22,0 6 7 17 26 28
+greenhouse_v1,3,7,parallax,91.0,1,4.032,5.135,0,22,0 1 2 3 14 17 26
+greenhouse_v1,3,7,coverage,91.0,1,3.249,4.002,0,22,3 7 13 22 25 26 28
+greenhouse_v1,3,7,uncertainty,91.0,1,2.175,3.882,0,22,0 6 7 17 26 28 29
+greenhouse_v1,4,2,parallax,138.0,1,7.508,3.29,0,22,7 27
+greenhouse_v1,4,2,coverage,138.0,0,,,0,22,14 26
+greenhouse_v1,4,2,uncertainty,138.0,0,,,0,22,0 28
+greenhouse_v1,4,3,parallax,138.0,1,5.904,2.068,0,22,7 26 27
+greenhouse_v1,4,3,coverage,138.0,0,,,0,22,14 22 26
+greenhouse_v1,4,3,uncertainty,138.0,1,7.863,2.552,0,22,0 7 28
+greenhouse_v1,4,4,parallax,138.0,1,9.372,2.223,0,22,0 7 26 27
+greenhouse_v1,4,4,coverage,138.0,1,8.722,5.849,0,22,7 14 22 26
+greenhouse_v1,4,4,uncertainty,138.0,1,7.699,0.862,0,22,0 7 26 28
+greenhouse_v1,4,5,parallax,138.0,1,8.736,2.208,0,22,0 1 7 26 27
+greenhouse_v1,4,5,coverage,138.0,1,10.292,4.718,0,22,7 14 22 25 26
+greenhouse_v1,4,5,uncertainty,138.0,1,6.287,1.187,0,22,0 6 7 26 28
+greenhouse_v1,4,6,parallax,138.0,1,9.709,2.267,0,22,0 1 2 7 26 27
+greenhouse_v1,4,6,coverage,138.0,1,9.436,1.621,0,22,7 14 22 25 26 28
+greenhouse_v1,4,6,uncertainty,138.0,1,7.197,1.142,0,22,0 4 6 7 26 28
+greenhouse_v1,4,7,parallax,138.0,1,10.362,2.674,0,22,0 1 2 3 7 26 27
+greenhouse_v1,4,7,coverage,138.0,1,7.936,1.518,0,22,3 7 14 22 25 26 28
+greenhouse_v1,4,7,uncertainty,138.0,1,6.276,1.386,0,22,0 4 5 6 7 26 28

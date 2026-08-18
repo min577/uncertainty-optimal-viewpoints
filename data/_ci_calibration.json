@@ -1,0 +1,21 @@
+{
+  "n": 92,
+  "coverage_raw": {
+    "50": 0.283,
+    "68": 0.359,
+    "80": 0.457,
+    "90": 0.587,
+    "95": 0.663
+  },
+  "coverage_calibrated": {
+    "50": 0.663,
+    "68": 0.826,
+    "80": 0.891,
+    "90": 0.946,
+    "95": 0.967
+  },
+  "z_mean": 0.635,
+  "z_std": 2.899,
+  "inflation_factor": 2.899,
+  "verdict": "optimistic — unmodeled systematic error (report honestly)"
+}

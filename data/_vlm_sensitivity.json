@@ -1,0 +1,44 @@
+{
+  "auc": 0.7547108512020793,
+  "n": 84,
+  "n_visible": 27,
+  "n_occluded": 57,
+  "operating_thresh": 6.0,
+  "sensitivity": [
+    {
+      "thresh": 4,
+      "precision": 1.0,
+      "recall": 0.228,
+      "f1": 0.371,
+      "accuracy": 0.476
+    },
+    {
+      "thresh": 5,
+      "precision": 0.95,
+      "recall": 0.333,
+      "f1": 0.494,
+      "accuracy": 0.536
+    },
+    {
+      "thresh": 6,
+      "precision": 0.95,
+      "recall": 0.333,
+      "f1": 0.494,
+      "accuracy": 0.536
+    },
+    {
+      "thresh": 7,
+      "precision": 0.827,
+      "recall": 0.754,
+      "f1": 0.789,
+      "accuracy": 0.726
+    },
+    {
+      "thresh": 8,
+      "precision": 0.683,
+      "recall": 0.982,
+      "f1": 0.806,
+      "accuracy": 0.679
+    }
+  ]
+}

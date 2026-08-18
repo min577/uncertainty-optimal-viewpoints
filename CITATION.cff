@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the paper below."
+title: "Active viewpoints that minimize uncertainty in depth-free robotic measurement of strawberry petiole length"
+abstract: "Viewpoint selection that minimizes the predicted variance of a measured organ length, for depth-free robotic measurement of strawberry petiole length."
+authors:
+  - family-names: Kim
+    given-names: Min-Woo
+    affiliation: "Department of Smart Farm Science, Kyung Hee University"
+  - family-names: Jung
+    given-names: Dae-Hyun
+    affiliation: "Department of Smart Farm Science, Kyung Hee University"
+    email: daehyun@khu.ac.kr
+license: CC-BY-4.0
+repository-code: "https://github.com/min577/uncertainty-optimal-viewpoints"
+keywords:
+  - plant phenotyping
+  - active vision
+  - next-best-view
+  - strawberry

@@ -1,0 +1,20 @@
+{
+  "title": "Active viewpoints that minimize uncertainty in depth-free robotic measurement of strawberry petiole length",
+  "description": "Code, trained keypoint detector, annotated training set and per-petiole measurements for the paper of the same name. The robot selects viewpoints by minimizing the predicted variance of the measured petiole length rather than scene coverage, and measures from RGB views only, with no depth sensor.",
+  "upload_type": "software",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    { "name": "Kim, Min-Woo", "affiliation": "Department of Smart Farm Science, Kyung Hee University, Yongin, Republic of Korea" },
+    { "name": "Jung, Dae-Hyun", "affiliation": "Department of Smart Farm Science, Kyung Hee University, Yongin, Republic of Korea" }
+  ],
+  "keywords": [
+    "plant phenotyping",
+    "active vision",
+    "next-best-view",
+    "multi-view triangulation",
+    "strawberry",
+    "etiolation",
+    "agricultural robotics"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "budget": 8,
+  "tau": 5.0,
+  "throughput": {
+    "passive": {
+      "mean_views": 6.15625,
+      "reached_pct": 34.78260869565217
+    },
+    "coverage": {
+      "mean_views": 5.317073170731708,
+      "reached_pct": 44.56521739130435
+    },
+    "online": {
+      "mean_views": 2.5535714285714284,
+      "reached_pct": 60.869565217391305
+    }
+  },
+  "example": "plant17/1"
+}

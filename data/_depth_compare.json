@@ -1,0 +1,648 @@
+{
+  "rows": [
+    {
+      "session": "plant01",
+      "pid": "1",
+      "gt": 140.0,
+      "depth_free_mm": 147.26463306296188,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant01",
+      "pid": "2",
+      "gt": 113.0,
+      "depth_free_mm": 120.31390428131218,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant01",
+      "pid": "3",
+      "gt": 145.0,
+      "depth_free_mm": 147.04596382437649,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant01",
+      "pid": "4",
+      "gt": 102.0,
+      "depth_free_mm": 98.13639933534841,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant01",
+      "pid": "5",
+      "gt": 140.0,
+      "depth_free_mm": 144.19616823563368,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant02",
+      "pid": "1",
+      "gt": 95.0,
+      "depth_free_mm": 93.29507220636874,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant02",
+      "pid": "2",
+      "gt": 82.0,
+      "depth_free_mm": 77.73761847887997,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant02",
+      "pid": "3",
+      "gt": 70.0,
+      "depth_free_mm": 75.06013329961375,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant02",
+      "pid": "4",
+      "gt": 57.0,
+      "depth_free_mm": 51.85919587599696,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant03",
+      "pid": "1",
+      "gt": 176.0,
+      "depth_free_mm": 173.59576716079812,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant03",
+      "pid": "2",
+      "gt": 69.0,
+      "depth_free_mm": 67.63979016817271,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant03",
+      "pid": "3",
+      "gt": 106.0,
+      "depth_free_mm": 112.13095045197346,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant03",
+      "pid": "4",
+      "gt": 132.0,
+      "depth_free_mm": 131.1226821736093,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant03",
+      "pid": "5",
+      "gt": 44.0,
+      "depth_free_mm": 44.47182169567606,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant04",
+      "pid": "1",
+      "gt": 108.0,
+      "depth_free_mm": 108.75970778132414,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant04",
+      "pid": "2",
+      "gt": 29.0,
+      "depth_free_mm": 28.007375208516066,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant04",
+      "pid": "3",
+      "gt": 128.0,
+      "depth_free_mm": 134.02597029668968,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant05",
+      "pid": "1",
+      "gt": 160.0,
+      "depth_free_mm": 162.8401239343923,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant05",
+      "pid": "2",
+      "gt": 57.0,
+      "depth_free_mm": 55.63899186294167,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant05",
+      "pid": "3",
+      "gt": 159.0,
+      "depth_free_mm": 158.98813903188258,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant05",
+      "pid": "4",
+      "gt": 118.0,
+      "depth_free_mm": 122.33995715734548,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant05",
+      "pid": "5",
+      "gt": 107.0,
+      "depth_free_mm": 106.6271562633827,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant06",
+      "pid": "1",
+      "gt": 165.0,
+      "depth_free_mm": 175.53139301423482,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant06",
+      "pid": "2",
+      "gt": 78.0,
+      "depth_free_mm": 77.7543271367661,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant06",
+      "pid": "3",
+      "gt": 180.0,
+      "depth_free_mm": 178.31622784063367,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant06",
+      "pid": "4",
+      "gt": 131.0,
+      "depth_free_mm": 148.18506671465983,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant06",
+      "pid": "5",
+      "gt": 126.0,
+      "depth_free_mm": 131.71051852151268,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant07",
+      "pid": "1",
+      "gt": 86.0,
+      "depth_free_mm": 82.5972123668325,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant07",
+      "pid": "2",
+      "gt": 95.0,
+      "depth_free_mm": 101.79025465649394,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant07",
+      "pid": "3",
+      "gt": 65.0,
+      "depth_free_mm": 62.396109020134816,
+      "depth_based_mm": null
+    },
+    {
+      "session": "plant08",
+      "pid": "1",
+      "gt": 145.0,
+      "depth_free_mm": 147.19367905110872,
+      "depth_based_mm": 126.94467214477255
+    },
+    {
+      "session": "plant08",
+      "pid": "2",
+      "gt": 95.0,
+      "depth_free_mm": 95.38026273556629,
+      "depth_based_mm": 600.9982268690844
+    },
+    {
+      "session": "plant08",
+      "pid": "3",
+      "gt": 131.0,
+      "depth_free_mm": 137.22133804604826,
+      "depth_based_mm": 131.5927815227121
+    },
+    {
+      "session": "plant09",
+      "pid": "1",
+      "gt": 165.0,
+      "depth_free_mm": 170.12008106322125,
+      "depth_based_mm": 159.34232753014368
+    },
+    {
+      "session": "plant09",
+      "pid": "2",
+      "gt": 77.0,
+      "depth_free_mm": 79.14440770744329,
+      "depth_based_mm": 58.92798974632314
+    },
+    {
+      "session": "plant09",
+      "pid": "3",
+      "gt": 116.0,
+      "depth_free_mm": 117.17825308372463,
+      "depth_based_mm": 103.85093926023214
+    },
+    {
+      "session": "plant09",
+      "pid": "4",
+      "gt": 182.0,
+      "depth_free_mm": 186.5285160622917,
+      "depth_based_mm": 169.70958756080412
+    },
+    {
+      "session": "plant09",
+      "pid": "5",
+      "gt": 127.0,
+      "depth_free_mm": 135.63914911964514,
+      "depth_based_mm": 130.85370407422494
+    },
+    {
+      "session": "plant09",
+      "pid": "6",
+      "gt": 150.0,
+      "depth_free_mm": 158.39750174350948,
+      "depth_based_mm": 286.3293453324821
+    },
+    {
+      "session": "plant10",
+      "pid": "1",
+      "gt": 136.0,
+      "depth_free_mm": 139.28197437175737,
+      "depth_based_mm": 129.47114873563447
+    },
+    {
+      "session": "plant10",
+      "pid": "2",
+      "gt": 36.0,
+      "depth_free_mm": 34.41770539421017,
+      "depth_based_mm": 32.254615366040106
+    },
+    {
+      "session": "plant10",
+      "pid": "3",
+      "gt": 134.0,
+      "depth_free_mm": 175.572634517388,
+      "depth_based_mm": 178.3984778690252
+    },
+    {
+      "session": "plant10",
+      "pid": "4",
+      "gt": 78.0,
+      "depth_free_mm": 74.09672116875619,
+      "depth_based_mm": 72.1920475847344
+    },
+    {
+      "session": "plant10",
+      "pid": "5",
+      "gt": 157.0,
+      "depth_free_mm": 157.1458905491753,
+      "depth_based_mm": 141.50825242988216
+    },
+    {
+      "session": "plant10",
+      "pid": "6",
+      "gt": 40.0,
+      "depth_free_mm": 49.92952872043691,
+      "depth_based_mm": 477.970348776331
+    },
+    {
+      "session": "plant10",
+      "pid": "7",
+      "gt": 182.0,
+      "depth_free_mm": 188.21486915685944,
+      "depth_based_mm": 154.65474015430166
+    },
+    {
+      "session": "plant11",
+      "pid": "1",
+      "gt": 44.0,
+      "depth_free_mm": 39.51058620184707,
+      "depth_based_mm": 34.10831437579139
+    },
+    {
+      "session": "plant11",
+      "pid": "2",
+      "gt": 181.0,
+      "depth_free_mm": 181.0605796112128,
+      "depth_based_mm": 176.24879195105413
+    },
+    {
+      "session": "plant11",
+      "pid": "3",
+      "gt": 110.0,
+      "depth_free_mm": 112.12818744550324,
+      "depth_based_mm": 218.98808716570483
+    },
+    {
+      "session": "plant11",
+      "pid": "4",
+      "gt": 205.0,
+      "depth_free_mm": 211.21428397528888,
+      "depth_based_mm": 198.07828462909941
+    },
+    {
+      "session": "plant11",
+      "pid": "5",
+      "gt": 155.0,
+      "depth_free_mm": 150.52400518108652,
+      "depth_based_mm": 135.9530147356361
+    },
+    {
+      "session": "plant11",
+      "pid": "6",
+      "gt": 81.0,
+      "depth_free_mm": 76.49689035293187,
+      "depth_based_mm": 77.29036593907249
+    },
+    {
+      "session": "plant11",
+      "pid": "7",
+      "gt": 196.0,
+      "depth_free_mm": 196.6869796980676,
+      "depth_based_mm": 188.363874192501
+    },
+    {
+      "session": "plant12",
+      "pid": "1",
+      "gt": 69.0,
+      "depth_free_mm": 68.11472799369194,
+      "depth_based_mm": 60.95948968119079
+    },
+    {
+      "session": "plant12",
+      "pid": "2",
+      "gt": 60.0,
+      "depth_free_mm": 59.34191448707469,
+      "depth_based_mm": 51.76031838392519
+    },
+    {
+      "session": "plant12",
+      "pid": "3",
+      "gt": 86.0,
+      "depth_free_mm": 87.942745488008,
+      "depth_based_mm": 81.61602304875665
+    },
+    {
+      "session": "plant13",
+      "pid": "1",
+      "gt": 160.0,
+      "depth_free_mm": 164.3917680396044,
+      "depth_based_mm": 168.24100137193204
+    },
+    {
+      "session": "plant13",
+      "pid": "2",
+      "gt": 130.0,
+      "depth_free_mm": 131.91041295193023,
+      "depth_based_mm": 124.3449032446083
+    },
+    {
+      "session": "plant13",
+      "pid": "3",
+      "gt": 119.0,
+      "depth_free_mm": 125.73056422215505,
+      "depth_based_mm": 142.98351057381413
+    },
+    {
+      "session": "plant13",
+      "pid": "4",
+      "gt": 164.0,
+      "depth_free_mm": 157.33908771164215,
+      "depth_based_mm": 341.20555555630847
+    },
+    {
+      "session": "plant14",
+      "pid": "1",
+      "gt": 106.0,
+      "depth_free_mm": 103.02822660046513,
+      "depth_based_mm": 681.4734782982147
+    },
+    {
+      "session": "plant14",
+      "pid": "2",
+      "gt": 98.0,
+      "depth_free_mm": 99.92371045120575,
+      "depth_based_mm": 88.72955438430695
+    },
+    {
+      "session": "plant14",
+      "pid": "3",
+      "gt": 153.0,
+      "depth_free_mm": 154.30872824994233,
+      "depth_based_mm": 145.26747204900647
+    },
+    {
+      "session": "plant14",
+      "pid": "4",
+      "gt": 122.0,
+      "depth_free_mm": 125.25099806757234,
+      "depth_based_mm": 120.57004496358091
+    },
+    {
+      "session": "plant15",
+      "pid": "1",
+      "gt": 109.0,
+      "depth_free_mm": 103.16362983523115,
+      "depth_based_mm": 91.11415752336258
+    },
+    {
+      "session": "plant15",
+      "pid": "2",
+      "gt": 120.0,
+      "depth_free_mm": 117.82850047494563,
+      "depth_based_mm": 134.81826396365892
+    },
+    {
+      "session": "plant15",
+      "pid": "3",
+      "gt": 99.0,
+      "depth_free_mm": 94.18814293160945,
+      "depth_based_mm": 88.13797812037996
+    },
+    {
+      "session": "plant15",
+      "pid": "4",
+      "gt": 118.0,
+      "depth_free_mm": 116.73199595207053,
+      "depth_based_mm": 106.90376583568187
+    },
+    {
+      "session": "plant15",
+      "pid": "5",
+      "gt": 104.0,
+      "depth_free_mm": 105.85424206048769,
+      "depth_based_mm": 210.61733734798807
+    },
+    {
+      "session": "plant16",
+      "pid": "1",
+      "gt": 107.0,
+      "depth_free_mm": 104.94577576871313,
+      "depth_based_mm": 87.00782956801584
+    },
+    {
+      "session": "plant16",
+      "pid": "2",
+      "gt": 127.0,
+      "depth_free_mm": 123.81360084365885,
+      "depth_based_mm": 111.9895076320838
+    },
+    {
+      "session": "plant16",
+      "pid": "3",
+      "gt": 115.0,
+      "depth_free_mm": 104.3849402220199,
+      "depth_based_mm": 99.6370137693852
+    },
+    {
+      "session": "plant17",
+      "pid": "1",
+      "gt": 136.0,
+      "depth_free_mm": 132.45591474965332,
+      "depth_based_mm": 124.27584051306854
+    },
+    {
+      "session": "plant17",
+      "pid": "2",
+      "gt": 112.0,
+      "depth_free_mm": 116.5653317042157,
+      "depth_based_mm": 102.42170867552107
+    },
+    {
+      "session": "plant17",
+      "pid": "3",
+      "gt": 135.0,
+      "depth_free_mm": 140.72687477722084,
+      "depth_based_mm": 123.94712104593484
+    },
+    {
+      "session": "plant17",
+      "pid": "4",
+      "gt": 120.0,
+      "depth_free_mm": 122.20643621833653,
+      "depth_based_mm": 113.93378636293609
+    },
+    {
+      "session": "plant18",
+      "pid": "1",
+      "gt": 115.0,
+      "depth_free_mm": 107.24226977884794,
+      "depth_based_mm": 102.6174285613006
+    },
+    {
+      "session": "plant18",
+      "pid": "2",
+      "gt": 114.0,
+      "depth_free_mm": 113.20417071237272,
+      "depth_based_mm": 128.23390790792968
+    },
+    {
+      "session": "plant18",
+      "pid": "3",
+      "gt": 153.0,
+      "depth_free_mm": 152.3581304937295,
+      "depth_based_mm": 138.8443320044996
+    },
+    {
+      "session": "plant18",
+      "pid": "4",
+      "gt": 115.0,
+      "depth_free_mm": 114.7810989593968,
+      "depth_based_mm": 352.603739996714
+    },
+    {
+      "session": "plant18",
+      "pid": "5",
+      "gt": 74.0,
+      "depth_free_mm": 74.45276562762803,
+      "depth_based_mm": 64.7680515647964
+    },
+    {
+      "session": "plant18",
+      "pid": "6",
+      "gt": 94.0,
+      "depth_free_mm": 98.14737850437106,
+      "depth_based_mm": 95.23211513743728
+    },
+    {
+      "session": "plant19",
+      "pid": "1",
+      "gt": 134.0,
+      "depth_free_mm": 135.99927706965406,
+      "depth_based_mm": 137.481866661223
+    },
+    {
+      "session": "plant19",
+      "pid": "2",
+      "gt": 136.0,
+      "depth_free_mm": 142.3241285373471,
+      "depth_based_mm": 134.8531326107327
+    },
+    {
+      "session": "plant19",
+      "pid": "3",
+      "gt": 85.0,
+      "depth_free_mm": 77.94580695180316,
+      "depth_based_mm": 71.26415282934822
+    },
+    {
+      "session": "plant19",
+      "pid": "4",
+      "gt": 86.0,
+      "depth_free_mm": 90.70956390634261,
+      "depth_based_mm": 91.81185971739164
+    },
+    {
+      "session": "plant19",
+      "pid": "5",
+      "gt": 77.0,
+      "depth_free_mm": 73.54227558758136,
+      "depth_based_mm": 567.4075471852052
+    },
+    {
+      "session": "plant20",
+      "pid": "1",
+      "gt": 110.0,
+      "depth_free_mm": 110.453471954215,
+      "depth_based_mm": 103.46265438480282
+    },
+    {
+      "session": "plant20",
+      "pid": "2",
+      "gt": 120.0,
+      "depth_free_mm": 118.88712034758365,
+      "depth_based_mm": 118.23759950820833
+    },
+    {
+      "session": "plant20",
+      "pid": "3",
+      "gt": 134.0,
+      "depth_free_mm": 131.22681106257852,
+      "depth_based_mm": 124.4014142376856
+    },
+    {
+      "session": "plant20",
+      "pid": "4",
+      "gt": 165.0,
+      "depth_free_mm": 166.68952865650246,
+      "depth_based_mm": 162.3852585655414
+    },
+    {
+      "session": "plant20",
+      "pid": "5",
+      "gt": 159.0,
+      "depth_free_mm": 153.50146725398352,
+      "depth_based_mm": 146.29223591015386
+    }
+  ]
+}

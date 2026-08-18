@@ -1,0 +1,11 @@
+{
+  "model": "petiole_visible_20.pt",
+  "n_plants": 20,
+  "n_labelled": 92,
+  "detection_rate_pct": 85.9,
+  "auto_vs_caliper_mae_mm": 5.66,
+  "auto_vs_caliper_r": 0.981,
+  "auto_vs_manual_mae_mm": 4.26,
+  "n_auto": 107,
+  "n_gt": 92
+}

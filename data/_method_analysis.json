@@ -1,0 +1,37 @@
+{
+  "tau_mm": 5.0,
+  "decomposition_mean_mm": {
+    "click": 0.4520652173913043,
+    "pose_trans": 3.5447826086956518,
+    "pose_rot": 3.742391304347827,
+    "full": 5.150434782608696,
+    "quadrature": 5.18608695652174
+  },
+  "dominant": "pose_rot",
+  "throughput": {
+    "passive": {
+      "mean_views": 9.8,
+      "success_pct": 76.08695652173913,
+      "n_reached": 70,
+      "n": 92
+    },
+    "random": {
+      "mean_views": 9.716417910447761,
+      "success_pct": 72.82608695652173,
+      "n_reached": 67,
+      "n": 92
+    },
+    "coverage": {
+      "mean_views": 8.264705882352942,
+      "success_pct": 73.91304347826087,
+      "n_reached": 68,
+      "n": 92
+    },
+    "uncertainty": {
+      "mean_views": 4.513513513513513,
+      "success_pct": 80.43478260869566,
+      "n_reached": 74,
+      "n": 92
+    }
+  }
+}

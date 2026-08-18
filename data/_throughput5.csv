@@ -1,0 +1,736 @@
+cohort,plant,pid,strategy,n_views,reached,ci_mm,views
+laboratory,plant01,1,passive,16,False,5.3,
+laboratory,plant01,1,random,13,True,4.53,
+laboratory,plant01,1,coverage,8,True,4.85,
+laboratory,plant01,1,parallax,2,True,3.86,16 20
+laboratory,plant01,1,uncertainty,5,True,4.77,
+laboratory,plant01,2,passive,13,True,4.59,
+laboratory,plant01,2,random,7,True,4.8,
+laboratory,plant01,2,coverage,15,False,5.72,
+laboratory,plant01,2,parallax,13,True,4.59,4 20 10 21 6 0 1 2 5 13 18 19 23
+laboratory,plant01,2,uncertainty,11,True,4.92,
+laboratory,plant01,3,passive,7,True,3.99,
+laboratory,plant01,3,random,11,True,3.78,
+laboratory,plant01,3,coverage,7,True,4.06,
+laboratory,plant01,3,parallax,7,True,4.14,0 3 7 21 16 10 1
+laboratory,plant01,3,uncertainty,3,True,3.82,
+laboratory,plant01,4,passive,7,True,4.98,
+laboratory,plant01,4,random,14,True,4.29,
+laboratory,plant01,4,coverage,14,True,4.29,
+laboratory,plant01,4,parallax,2,True,4.86,2 21
+laboratory,plant01,4,uncertainty,2,True,4.64,
+laboratory,plant01,5,passive,11,False,6.24,
+laboratory,plant01,5,random,11,False,6.24,
+laboratory,plant01,5,coverage,11,False,6.24,
+laboratory,plant01,5,parallax,11,False,6.24,20 21 0 12 10 1 2 13 18 19 25
+laboratory,plant01,5,uncertainty,11,False,6.24,
+laboratory,plant02,1,passive,4,True,4.29,
+laboratory,plant02,1,random,6,True,3.69,
+laboratory,plant02,1,coverage,6,True,4.11,
+laboratory,plant02,1,parallax,2,True,2.53,3 16
+laboratory,plant02,1,uncertainty,2,True,4.5,
+laboratory,plant02,2,passive,4,True,3.29,
+laboratory,plant02,2,random,10,True,4.69,
+laboratory,plant02,2,coverage,8,True,4.89,
+laboratory,plant02,2,parallax,2,True,4.18,2 3
+laboratory,plant02,2,uncertainty,2,True,3.86,
+laboratory,plant02,3,passive,14,False,7.6,
+laboratory,plant02,3,random,14,False,7.6,
+laboratory,plant02,3,coverage,14,False,7.6,
+laboratory,plant02,3,parallax,14,False,7.6,0 1 2 3 4 11 13 5 14 15 17 21 22 23
+laboratory,plant02,3,uncertainty,14,False,7.6,
+laboratory,plant02,4,passive,8,True,3.56,
+laboratory,plant02,4,random,2,True,3.13,
+laboratory,plant02,4,coverage,4,True,4.9,
+laboratory,plant02,4,parallax,2,True,2.57,5 10
+laboratory,plant02,4,uncertainty,3,True,4.45,
+laboratory,plant03,1,passive,14,False,7.95,
+laboratory,plant03,1,random,14,False,7.95,
+laboratory,plant03,1,coverage,14,False,7.95,
+laboratory,plant03,1,parallax,14,False,7.95,0 1 2 10 11 18 13 21 20 24 16 17 19 25
+laboratory,plant03,1,uncertainty,14,False,7.95,
+laboratory,plant03,2,passive,11,False,10.39,
+laboratory,plant03,2,random,11,False,10.39,
+laboratory,plant03,2,coverage,11,False,10.39,
+laboratory,plant03,2,parallax,11,False,10.39,1 2 13 3 0 4 5 12 15 16 17
+laboratory,plant03,2,uncertainty,11,False,10.39,
+laboratory,plant03,3,passive,15,False,6.02,
+laboratory,plant03,3,random,15,False,6.02,
+laboratory,plant03,3,coverage,15,False,6.02,
+laboratory,plant03,3,parallax,15,False,6.02,5 20 10 6 21 0 1 2 3 4 7 8 13 22 23
+laboratory,plant03,3,uncertainty,15,False,6.02,
+laboratory,plant03,4,passive,14,True,4.89,
+laboratory,plant03,4,random,14,True,4.89,
+laboratory,plant03,4,coverage,10,True,4.95,
+laboratory,plant03,4,parallax,3,True,4.62,3 20 6
+laboratory,plant03,4,uncertainty,8,True,4.87,
+laboratory,plant03,5,passive,9,True,3.34,
+laboratory,plant03,5,random,10,True,4.39,
+laboratory,plant03,5,coverage,6,True,4.58,
+laboratory,plant03,5,parallax,2,True,3.2,1 25
+laboratory,plant03,5,uncertainty,2,True,3.08,
+laboratory,plant04,1,passive,12,True,4.36,
+laboratory,plant04,1,random,8,True,4.91,
+laboratory,plant04,1,coverage,2,True,2.76,
+laboratory,plant04,1,parallax,2,True,2.76,7 16
+laboratory,plant04,1,uncertainty,3,True,4.99,
+laboratory,plant04,2,passive,5,True,4.46,
+laboratory,plant04,2,random,8,True,4.89,
+laboratory,plant04,2,coverage,2,True,0.87,
+laboratory,plant04,2,parallax,2,True,0.87,7 16
+laboratory,plant04,2,uncertainty,2,True,1.55,
+laboratory,plant04,3,passive,15,False,5.33,
+laboratory,plant04,3,random,15,False,5.33,
+laboratory,plant04,3,coverage,15,False,5.33,
+laboratory,plant04,3,parallax,15,False,5.33,0 1 2 3 4 5 6 11 13 7 8 10 16 17 23
+laboratory,plant04,3,uncertainty,15,False,5.33,
+laboratory,plant05,1,passive,15,True,4.42,
+laboratory,plant05,1,random,15,True,4.42,
+laboratory,plant05,1,coverage,15,True,4.42,
+laboratory,plant05,1,parallax,15,True,4.42,10 13 6 21 12 0 1 2 9 16 17 20 22 24 26
+laboratory,plant05,1,uncertainty,13,True,4.99,
+laboratory,plant05,2,passive,13,True,4.93,
+laboratory,plant05,2,random,20,False,5.78,
+laboratory,plant05,2,coverage,3,True,3.59,
+laboratory,plant05,2,parallax,2,True,2.31,0 16
+laboratory,plant05,2,uncertainty,2,True,2.31,
+laboratory,plant05,3,passive,8,True,4.73,
+laboratory,plant05,3,random,10,True,4.92,
+laboratory,plant05,3,coverage,8,True,4.57,
+laboratory,plant05,3,parallax,5,True,4.39,0 7 20 13 10
+laboratory,plant05,3,uncertainty,4,True,4.76,
+laboratory,plant05,4,passive,12,True,3.97,
+laboratory,plant05,4,random,8,True,4.68,
+laboratory,plant05,4,coverage,11,True,4.31,
+laboratory,plant05,4,parallax,2,True,4.78,1 11
+laboratory,plant05,4,uncertainty,2,True,4.7,
+laboratory,plant05,5,passive,17,True,4.98,
+laboratory,plant05,5,random,23,False,5.47,
+laboratory,plant05,5,coverage,23,False,5.47,
+laboratory,plant05,5,parallax,15,True,4.59,1 16 3 21 6 0 2 4 5 7 9 10 11 12 13
+laboratory,plant05,5,uncertainty,4,True,4.67,
+laboratory,plant06,1,passive,13,True,4.08,
+laboratory,plant06,1,random,16,True,4.97,
+laboratory,plant06,1,coverage,8,True,4.91,
+laboratory,plant06,1,parallax,4,True,4.81,7 13 0 1
+laboratory,plant06,1,uncertainty,4,True,4.47,
+laboratory,plant06,2,passive,7,True,3.01,
+laboratory,plant06,2,random,8,True,4.46,
+laboratory,plant06,2,coverage,5,True,3.24,
+laboratory,plant06,2,parallax,2,True,2.32,7 16
+laboratory,plant06,2,uncertainty,2,True,3.01,
+laboratory,plant06,3,passive,21,False,6.34,
+laboratory,plant06,3,random,21,False,6.34,
+laboratory,plant06,3,coverage,21,False,6.34,
+laboratory,plant06,3,parallax,21,False,6.34,5 15 16 7 1 2 3 4 6 8 9 11 12 13 14 17 18 19 21 23 26
+laboratory,plant06,3,uncertainty,12,True,4.77,
+laboratory,plant06,4,passive,19,True,4.92,
+laboratory,plant06,4,random,19,True,4.92,
+laboratory,plant06,4,coverage,19,True,4.92,
+laboratory,plant06,4,parallax,19,True,4.92,0 1 2 3 4 5 6 11 21 7 8 12 14 15 16 17 19 22 23
+laboratory,plant06,4,uncertainty,15,True,4.98,
+laboratory,plant06,5,passive,6,True,4.86,
+laboratory,plant06,5,random,6,True,4.56,
+laboratory,plant06,5,coverage,3,True,4.58,
+laboratory,plant06,5,parallax,4,True,4.58,1 6 8 0
+laboratory,plant06,5,uncertainty,3,True,3.82,
+laboratory,plant07,1,passive,20,False,6.14,
+laboratory,plant07,1,random,20,False,6.14,
+laboratory,plant07,1,coverage,20,False,6.14,
+laboratory,plant07,1,parallax,5,True,4.62,0 1 2 8 16
+laboratory,plant07,1,uncertainty,20,False,6.14,
+laboratory,plant07,2,passive,20,False,13.26,
+laboratory,plant07,2,random,20,False,13.26,
+laboratory,plant07,2,coverage,20,False,13.26,
+laboratory,plant07,2,parallax,20,False,13.26,0 1 2 4 6 21 9 7 8 11 12 14 15 16 17 18 19 22 24 25
+laboratory,plant07,2,uncertainty,20,False,13.26,
+laboratory,plant07,3,passive,7,True,3.67,
+laboratory,plant07,3,random,19,False,6.69,
+laboratory,plant07,3,coverage,19,False,6.69,
+laboratory,plant07,3,parallax,2,True,4.27,1 10
+laboratory,plant07,3,uncertainty,3,True,3.77,
+laboratory,plant08,1,passive,18,False,5.41,
+laboratory,plant08,1,random,18,False,5.41,
+laboratory,plant08,1,coverage,18,False,5.41,
+laboratory,plant08,1,parallax,18,False,5.41,2 20 3 8 0 1 4 5 9 14 15 16 18 19 21 22 24 26
+laboratory,plant08,1,uncertainty,18,False,5.41,
+laboratory,plant08,2,passive,11,True,4.88,
+laboratory,plant08,2,random,14,True,4.19,
+laboratory,plant08,2,coverage,5,True,4.8,
+laboratory,plant08,2,parallax,2,True,3.64,1 16
+laboratory,plant08,2,uncertainty,2,True,3.89,
+laboratory,plant08,3,passive,14,True,4.24,
+laboratory,plant08,3,random,17,True,4.46,
+laboratory,plant08,3,coverage,14,True,4.71,
+laboratory,plant08,3,parallax,2,True,3.12,3 16
+laboratory,plant08,3,uncertainty,5,True,4.45,
+laboratory,plant09,1,passive,13,True,4.66,
+laboratory,plant09,1,random,10,True,4.72,
+laboratory,plant09,1,coverage,11,True,4.84,
+laboratory,plant09,1,parallax,5,True,4.7,3 20 14 6 21
+laboratory,plant09,1,uncertainty,7,True,4.78,
+laboratory,plant09,2,passive,7,True,4.72,
+laboratory,plant09,2,random,10,True,4.79,
+laboratory,plant09,2,coverage,5,True,4.33,
+laboratory,plant09,2,parallax,6,True,3.93,10 12 6 21 15 0
+laboratory,plant09,2,uncertainty,2,True,4.66,
+laboratory,plant09,3,passive,11,True,4.72,
+laboratory,plant09,3,random,10,True,4.71,
+laboratory,plant09,3,coverage,2,True,3.34,
+laboratory,plant09,3,parallax,2,True,3.34,7 16
+laboratory,plant09,3,uncertainty,4,True,4.84,
+laboratory,plant09,4,passive,13,False,7.95,
+laboratory,plant09,4,random,13,False,7.95,
+laboratory,plant09,4,coverage,13,False,7.95,
+laboratory,plant09,4,parallax,13,False,7.95,15 20 17 21 0 2 9 10 11 13 14 24 25
+laboratory,plant09,4,uncertainty,13,False,7.95,
+laboratory,plant09,5,passive,5,True,4.71,
+laboratory,plant09,5,random,7,True,3.88,
+laboratory,plant09,5,coverage,12,True,3.72,
+laboratory,plant09,5,parallax,6,True,4.8,0 4 20 6 3 1
+laboratory,plant09,5,uncertainty,4,True,3.4,
+laboratory,plant09,6,passive,17,True,4.56,
+laboratory,plant09,6,random,19,False,6.03,
+laboratory,plant09,6,coverage,19,False,6.03,
+laboratory,plant09,6,parallax,17,True,4.56,4 7 3 0 10 20 11 1 2 5 6 8 13 16 18 19 21
+laboratory,plant09,6,uncertainty,10,True,4.97,
+laboratory,plant10,1,passive,7,True,3.53,
+laboratory,plant10,1,random,14,True,4.84,
+laboratory,plant10,1,coverage,21,True,4.6,
+laboratory,plant10,1,parallax,4,True,4.34,2 20 3 6
+laboratory,plant10,1,uncertainty,4,True,4.35,
+laboratory,plant10,2,passive,8,True,4.58,
+laboratory,plant10,2,random,7,True,4.35,
+laboratory,plant10,2,coverage,9,True,4.15,
+laboratory,plant10,2,parallax,2,True,2.52,1 14
+laboratory,plant10,2,uncertainty,2,True,2.29,
+laboratory,plant10,3,passive,12,True,3.92,
+laboratory,plant10,3,random,8,True,4.95,
+laboratory,plant10,3,coverage,13,True,4.79,
+laboratory,plant10,3,parallax,11,True,4.75,3 10 12 20 18 0 1 2 4 5 6
+laboratory,plant10,3,uncertainty,7,True,4.78,
+laboratory,plant10,4,passive,10,True,3.35,
+laboratory,plant10,4,random,10,True,4.31,
+laboratory,plant10,4,coverage,2,True,2.56,
+laboratory,plant10,4,parallax,2,True,2.56,7 16
+laboratory,plant10,4,uncertainty,4,True,3.99,
+laboratory,plant10,5,passive,10,True,4.7,
+laboratory,plant10,5,random,7,True,4.48,
+laboratory,plant10,5,coverage,7,True,3.91,
+laboratory,plant10,5,parallax,5,True,4.98,5 25 20 18 21
+laboratory,plant10,5,uncertainty,6,True,4.69,
+laboratory,plant10,6,passive,20,True,4.62,
+laboratory,plant10,6,random,20,True,4.62,
+laboratory,plant10,6,coverage,18,True,4.96,
+laboratory,plant10,6,parallax,20,True,4.62,3 4 6 0 9 16 11 1 2 5 7 8 10 17 19 20 21 22 24 25
+laboratory,plant10,6,uncertainty,13,True,4.62,
+laboratory,plant10,7,passive,13,False,6.6,
+laboratory,plant10,7,random,13,False,6.6,
+laboratory,plant10,7,coverage,13,False,6.6,
+laboratory,plant10,7,parallax,13,False,6.6,20 23 10 0 1 2 3 4 5 7 11 18 19
+laboratory,plant10,7,uncertainty,13,False,6.6,
+laboratory,plant11,1,passive,8,True,4.43,
+laboratory,plant11,1,random,17,True,4.98,
+laboratory,plant11,1,coverage,3,True,3.6,
+laboratory,plant11,1,parallax,2,True,1.58,1 16
+laboratory,plant11,1,uncertainty,2,True,1.87,
+laboratory,plant11,2,passive,14,False,46.2,
+laboratory,plant11,2,random,14,False,46.2,
+laboratory,plant11,2,coverage,14,False,46.2,
+laboratory,plant11,2,parallax,14,False,46.2,0 1 2 3 4 5 6 8 7 9 13 16 22 23
+laboratory,plant11,2,uncertainty,14,False,46.2,
+laboratory,plant11,3,passive,5,True,4.31,
+laboratory,plant11,3,random,8,True,4.52,
+laboratory,plant11,3,coverage,2,True,2.79,
+laboratory,plant11,3,parallax,2,True,2.5,6 16
+laboratory,plant11,3,uncertainty,2,True,4.7,
+laboratory,plant11,4,passive,14,True,4.76,
+laboratory,plant11,4,random,16,True,4.59,
+laboratory,plant11,4,coverage,14,True,4.85,
+laboratory,plant11,4,parallax,9,True,4.84,6 20 18 16 0 1 2 3 4
+laboratory,plant11,4,uncertainty,4,True,4.8,
+laboratory,plant11,5,passive,17,False,6.77,
+laboratory,plant11,5,random,17,False,6.77,
+laboratory,plant11,5,coverage,17,False,6.77,
+laboratory,plant11,5,parallax,17,False,6.77,9 13 7 20 16 0 1 2 10 11 12 14 15 17 24 25 26
+laboratory,plant11,5,uncertainty,17,False,6.77,
+laboratory,plant11,6,passive,8,False,27.45,
+laboratory,plant11,6,random,8,False,27.45,
+laboratory,plant11,6,coverage,8,False,27.45,
+laboratory,plant11,6,parallax,8,False,27.45,7 10 11 12 14 15 16 24
+laboratory,plant11,6,uncertainty,8,False,27.45,
+laboratory,plant11,7,passive,12,False,12.78,
+laboratory,plant11,7,random,12,False,12.78,
+laboratory,plant11,7,coverage,12,False,12.78,
+laboratory,plant11,7,parallax,12,False,12.78,0 1 2 6 8 12 11 16 13 14 15 22
+laboratory,plant11,7,uncertainty,12,False,12.78,
+laboratory,plant12,1,passive,11,True,3.98,
+laboratory,plant12,1,random,7,True,4.94,
+laboratory,plant12,1,coverage,10,True,4.96,
+laboratory,plant12,1,parallax,2,True,1.82,7 11
+laboratory,plant12,1,uncertainty,3,True,3.01,
+laboratory,plant12,2,passive,6,True,4.53,
+laboratory,plant12,2,random,2,True,3.75,
+laboratory,plant12,2,coverage,2,True,1.53,
+laboratory,plant12,2,parallax,2,True,1.53,7 16
+laboratory,plant12,2,uncertainty,3,True,3.66,
+laboratory,plant12,3,passive,16,True,4.21,
+laboratory,plant12,3,random,12,True,4.83,
+laboratory,plant12,3,coverage,16,True,3.89,
+laboratory,plant12,3,parallax,14,True,4.87,9 25 3 7 19 11 4 1 2 10 13 14 15 16
+laboratory,plant12,3,uncertainty,8,True,4.59,
+laboratory,plant13,1,passive,19,True,4.6,
+laboratory,plant13,1,random,13,True,4.55,
+laboratory,plant13,1,coverage,7,True,4.25,
+laboratory,plant13,1,parallax,12,True,4.4,13 21 9 3 0 1 2 4 5 10 11 12
+laboratory,plant13,1,uncertainty,3,True,4.2,
+laboratory,plant13,2,passive,17,True,4.52,
+laboratory,plant13,2,random,10,True,4.84,
+laboratory,plant13,2,coverage,9,True,4.61,
+laboratory,plant13,2,parallax,2,True,4.02,15 21
+laboratory,plant13,2,uncertainty,7,True,4.35,
+laboratory,plant13,3,passive,8,True,4.69,
+laboratory,plant13,3,random,8,True,4.99,
+laboratory,plant13,3,coverage,4,True,3.81,
+laboratory,plant13,3,parallax,2,True,3.26,7 16
+laboratory,plant13,3,uncertainty,3,True,2.87,
+laboratory,plant13,4,passive,14,True,4.96,
+laboratory,plant13,4,random,16,False,5.4,
+laboratory,plant13,4,coverage,16,False,5.4,
+laboratory,plant13,4,parallax,14,True,4.96,1 2 3 11 13 7 0 4 5 16 17 18 19 20
+laboratory,plant13,4,uncertainty,14,True,4.86,
+laboratory,plant14,1,passive,11,True,3.61,
+laboratory,plant14,1,random,2,True,4.49,
+laboratory,plant14,1,coverage,5,True,3.39,
+laboratory,plant14,1,parallax,2,True,2.45,16 21
+laboratory,plant14,1,uncertainty,2,True,4.03,
+laboratory,plant14,2,passive,12,True,4.32,
+laboratory,plant14,2,random,10,True,4.39,
+laboratory,plant14,2,coverage,9,True,4.68,
+laboratory,plant14,2,parallax,2,True,2.4,3 16
+laboratory,plant14,2,uncertainty,3,True,4.67,
+laboratory,plant14,3,passive,8,True,4.6,
+laboratory,plant14,3,random,7,True,4.81,
+laboratory,plant14,3,coverage,7,True,4.14,
+laboratory,plant14,3,parallax,2,True,4.33,4 16
+laboratory,plant14,3,uncertainty,3,True,4.02,
+laboratory,plant14,4,passive,6,True,3.55,
+laboratory,plant14,4,random,6,True,4.48,
+laboratory,plant14,4,coverage,8,True,4.16,
+laboratory,plant14,4,parallax,2,True,3.07,5 16
+laboratory,plant14,4,uncertainty,3,True,3.55,
+laboratory,plant15,1,passive,4,True,4.56,
+laboratory,plant15,1,random,12,True,4.84,
+laboratory,plant15,1,coverage,11,True,4.83,
+laboratory,plant15,1,parallax,2,True,4.37,3 20
+laboratory,plant15,1,uncertainty,2,True,4.32,
+laboratory,plant15,2,passive,7,True,4.29,
+laboratory,plant15,2,random,6,True,4.71,
+laboratory,plant15,2,coverage,6,True,4.29,
+laboratory,plant15,2,parallax,2,True,4.8,3 20
+laboratory,plant15,2,uncertainty,2,True,4.68,
+laboratory,plant15,3,passive,20,False,5.43,
+laboratory,plant15,3,random,20,False,5.43,
+laboratory,plant15,3,coverage,20,False,5.43,
+laboratory,plant15,3,parallax,20,False,5.43,0 4 6 20 11 3 1 2 5 7 12 13 14 15 16 17 18 19 21 23
+laboratory,plant15,3,uncertainty,20,False,5.43,
+laboratory,plant15,4,passive,5,True,4.85,
+laboratory,plant15,4,random,2,True,4.43,
+laboratory,plant15,4,coverage,7,True,4.2,
+laboratory,plant15,4,parallax,2,True,4.4,3 20
+laboratory,plant15,4,uncertainty,2,True,4.82,
+laboratory,plant15,5,passive,16,False,5.98,
+laboratory,plant15,5,random,16,False,5.98,
+laboratory,plant15,5,coverage,16,False,5.98,
+laboratory,plant15,5,parallax,7,True,4.83,20 21 0 6 2 1 4
+laboratory,plant15,5,uncertainty,7,False,5.15,
+laboratory,plant16,1,passive,9,True,4.5,
+laboratory,plant16,1,random,6,True,4.43,
+laboratory,plant16,1,coverage,5,True,4.75,
+laboratory,plant16,1,parallax,2,True,2.16,16 21
+laboratory,plant16,1,uncertainty,2,True,4.32,
+laboratory,plant16,2,passive,14,True,4.66,
+laboratory,plant16,2,random,10,True,4.67,
+laboratory,plant16,2,coverage,12,True,4.42,
+laboratory,plant16,2,parallax,3,True,4.16,13 21 8
+laboratory,plant16,2,uncertainty,6,True,4.48,
+laboratory,plant16,3,passive,17,False,6.02,
+laboratory,plant16,3,random,17,False,6.02,
+laboratory,plant16,3,coverage,17,False,6.02,
+laboratory,plant16,3,parallax,2,True,4.37,10 20
+laboratory,plant16,3,uncertainty,3,True,4.09,
+laboratory,plant17,1,passive,12,True,4.55,
+laboratory,plant17,1,random,13,True,4.8,
+laboratory,plant17,1,coverage,12,True,4.12,
+laboratory,plant17,1,parallax,2,True,3.03,16 21
+laboratory,plant17,1,uncertainty,3,True,3.2,
+laboratory,plant17,2,passive,11,True,4.66,
+laboratory,plant17,2,random,12,True,4.65,
+laboratory,plant17,2,coverage,16,True,4.41,
+laboratory,plant17,2,parallax,8,True,3.88,3 20 0 1 2 21 4 5
+laboratory,plant17,2,uncertainty,7,False,5.13,
+laboratory,plant17,3,passive,13,False,6.15,
+laboratory,plant17,3,random,13,False,6.15,
+laboratory,plant17,3,coverage,13,False,6.15,
+laboratory,plant17,3,parallax,13,False,6.15,4 21 0 7 13 8 3 2 5 9 20 22 23
+laboratory,plant17,3,uncertainty,13,False,6.15,
+laboratory,plant17,4,passive,5,True,4.41,
+laboratory,plant17,4,random,12,True,4.86,
+laboratory,plant17,4,coverage,15,True,4.25,
+laboratory,plant17,4,parallax,8,True,4.77,0 4 21 2 6 1 3 5
+laboratory,plant17,4,uncertainty,4,True,4.51,
+laboratory,plant18,1,passive,11,True,4.56,
+laboratory,plant18,1,random,5,True,4.93,
+laboratory,plant18,1,coverage,6,True,3.96,
+laboratory,plant18,1,parallax,2,True,4.62,13 21
+laboratory,plant18,1,uncertainty,2,True,4.57,
+laboratory,plant18,2,passive,6,True,3.85,
+laboratory,plant18,2,random,18,True,4.11,
+laboratory,plant18,2,coverage,8,True,4.44,
+laboratory,plant18,2,parallax,2,True,3.96,5 13
+laboratory,plant18,2,uncertainty,2,True,4.86,
+laboratory,plant18,3,passive,6,True,4.74,
+laboratory,plant18,3,random,14,True,4.96,
+laboratory,plant18,3,coverage,9,True,4.78,
+laboratory,plant18,3,parallax,3,True,4.97,3 13 0
+laboratory,plant18,3,uncertainty,3,True,4.27,
+laboratory,plant18,4,passive,6,True,4.52,
+laboratory,plant18,4,random,9,True,4.73,
+laboratory,plant18,4,coverage,6,True,4.05,
+laboratory,plant18,4,parallax,3,True,4.68,2 21 6
+laboratory,plant18,4,uncertainty,3,True,3.58,
+laboratory,plant18,5,passive,11,True,3.57,
+laboratory,plant18,5,random,5,True,4.12,
+laboratory,plant18,5,coverage,5,True,4.19,
+laboratory,plant18,5,parallax,2,True,3.03,3 20
+laboratory,plant18,5,uncertainty,5,True,3.93,
+laboratory,plant18,6,passive,4,True,4.9,
+laboratory,plant18,6,random,6,True,4.94,
+laboratory,plant18,6,coverage,7,True,4.98,
+laboratory,plant18,6,parallax,13,True,4.91,2 4 21 6 0 1 3 5 7 8 20 22 23
+laboratory,plant18,6,uncertainty,3,True,4.75,
+laboratory,plant19,1,passive,17,True,4.01,
+laboratory,plant19,1,random,3,True,4.55,
+laboratory,plant19,1,coverage,7,True,4.96,
+laboratory,plant19,1,parallax,2,True,3.93,21 24
+laboratory,plant19,1,uncertainty,5,True,4.1,
+laboratory,plant19,2,passive,9,True,4.68,
+laboratory,plant19,2,random,3,True,3.08,
+laboratory,plant19,2,coverage,6,True,4.57,
+laboratory,plant19,2,parallax,2,True,3.81,4 11
+laboratory,plant19,2,uncertainty,3,True,3.36,
+laboratory,plant19,3,passive,13,True,4.56,
+laboratory,plant19,3,random,9,True,4.8,
+laboratory,plant19,3,coverage,12,True,4.87,
+laboratory,plant19,3,parallax,2,True,2.4,20 26
+laboratory,plant19,3,uncertainty,2,True,4.1,
+laboratory,plant19,4,passive,4,True,4.28,
+laboratory,plant19,4,random,4,True,3.86,
+laboratory,plant19,4,coverage,4,True,4.54,
+laboratory,plant19,4,parallax,2,True,3.76,5 25
+laboratory,plant19,4,uncertainty,2,True,4.35,
+laboratory,plant19,5,passive,12,True,4.03,
+laboratory,plant19,5,random,12,True,4.15,
+laboratory,plant19,5,coverage,6,True,4.49,
+laboratory,plant19,5,parallax,2,True,3.54,8 25
+laboratory,plant19,5,uncertainty,4,True,3.97,
+laboratory,plant20,1,passive,5,True,4.19,
+laboratory,plant20,1,random,9,True,4.32,
+laboratory,plant20,1,coverage,8,True,4.6,
+laboratory,plant20,1,parallax,2,True,2.65,3 16
+laboratory,plant20,1,uncertainty,2,True,4.63,
+laboratory,plant20,2,passive,14,True,4.32,
+laboratory,plant20,2,random,11,True,4.32,
+laboratory,plant20,2,coverage,4,True,3.35,
+laboratory,plant20,2,parallax,2,True,2.76,16 21
+laboratory,plant20,2,uncertainty,2,True,4.66,
+laboratory,plant20,3,passive,12,True,3.95,
+laboratory,plant20,3,random,9,True,3.59,
+laboratory,plant20,3,coverage,8,True,4.79,
+laboratory,plant20,3,parallax,2,True,4.89,10 21
+laboratory,plant20,3,uncertainty,3,True,4.51,
+laboratory,plant20,4,passive,16,False,8.59,
+laboratory,plant20,4,random,16,False,8.59,
+laboratory,plant20,4,coverage,16,False,8.59,
+laboratory,plant20,4,parallax,16,False,8.59,0 4 18 6 5 1 2 3 7 9 10 20 21 23 24 25
+laboratory,plant20,4,uncertainty,16,False,8.59,
+laboratory,plant20,5,passive,8,True,4.63,
+laboratory,plant20,5,random,6,True,4.25,
+laboratory,plant20,5,coverage,7,True,4.64,
+laboratory,plant20,5,parallax,2,True,4.19,7 20
+laboratory,plant20,5,uncertainty,3,True,3.88,
+greenhouse,greenhouse_p10,1,passive,15,False,7.32,
+greenhouse,greenhouse_p10,1,random,15,False,7.32,
+greenhouse,greenhouse_p10,1,coverage,15,False,7.32,
+greenhouse,greenhouse_p10,1,parallax,2,True,3.24,3 13
+greenhouse,greenhouse_p10,1,uncertainty,15,False,7.32,
+greenhouse,greenhouse_p10,2,passive,16,False,9.28,
+greenhouse,greenhouse_p10,2,random,16,False,9.28,
+greenhouse,greenhouse_p10,2,coverage,16,False,9.28,
+greenhouse,greenhouse_p10,2,parallax,2,True,2.52,7 17
+greenhouse,greenhouse_p10,2,uncertainty,16,False,9.28,
+greenhouse,greenhouse_p10,3,passive,16,False,6.94,
+greenhouse,greenhouse_p10,3,random,16,False,6.94,
+greenhouse,greenhouse_p10,3,coverage,16,False,6.94,
+greenhouse,greenhouse_p10,3,parallax,16,False,6.94,16 17 2 4 19 7 26 1 3 5 6 13 15 27 28 30
+greenhouse,greenhouse_p10,3,uncertainty,16,False,6.94,
+greenhouse,greenhouse_p11,1,passive,15,True,4.57,
+greenhouse,greenhouse_p11,1,random,13,True,4.29,
+greenhouse,greenhouse_p11,1,coverage,13,True,4.74,
+greenhouse,greenhouse_p11,1,parallax,2,True,4.71,3 18
+greenhouse,greenhouse_p11,1,uncertainty,3,True,3.46,
+greenhouse,greenhouse_p11,2,passive,11,True,4.46,
+greenhouse,greenhouse_p11,2,random,7,True,4.64,
+greenhouse,greenhouse_p11,2,coverage,3,True,3.95,
+greenhouse,greenhouse_p11,2,parallax,2,True,2.72,13 26
+greenhouse,greenhouse_p11,2,uncertainty,2,True,3.34,
+greenhouse,greenhouse_p11,3,passive,5,True,4.93,
+greenhouse,greenhouse_p11,3,random,7,True,4.46,
+greenhouse,greenhouse_p11,3,coverage,3,True,4.3,
+greenhouse,greenhouse_p11,3,parallax,2,True,3.78,17 26
+greenhouse,greenhouse_p11,3,uncertainty,5,True,3.35,
+greenhouse,greenhouse_p11,4,passive,16,True,4.65,
+greenhouse,greenhouse_p11,4,random,14,True,4.71,
+greenhouse,greenhouse_p11,4,coverage,15,True,4.66,
+greenhouse,greenhouse_p11,4,parallax,2,True,3.4,8 27
+greenhouse,greenhouse_p11,4,uncertainty,2,True,3.82,
+greenhouse,greenhouse_p12,1,passive,5,True,2.25,
+greenhouse,greenhouse_p12,1,random,4,True,4.94,
+greenhouse,greenhouse_p12,1,coverage,6,True,4.34,
+greenhouse,greenhouse_p12,1,parallax,2,True,2.24,13 27
+greenhouse,greenhouse_p12,1,uncertainty,2,True,2.43,
+greenhouse,greenhouse_p12,2,passive,9,True,4.45,
+greenhouse,greenhouse_p12,2,random,6,True,4.88,
+greenhouse,greenhouse_p12,2,coverage,6,True,4.61,
+greenhouse,greenhouse_p12,2,parallax,2,True,3.82,13 22
+greenhouse,greenhouse_p12,2,uncertainty,5,True,4.48,
+greenhouse,greenhouse_p12,3,passive,8,True,4.63,
+greenhouse,greenhouse_p12,3,random,3,True,4.97,
+greenhouse,greenhouse_p12,3,coverage,6,True,3.65,
+greenhouse,greenhouse_p12,3,parallax,2,True,4.07,13 25
+greenhouse,greenhouse_p12,3,uncertainty,3,True,4.79,
+greenhouse,greenhouse_p12,4,passive,8,True,4.46,
+greenhouse,greenhouse_p12,4,random,2,True,3.71,
+greenhouse,greenhouse_p12,4,coverage,5,True,4.83,
+greenhouse,greenhouse_p12,4,parallax,3,True,2.84,18 27 1
+greenhouse,greenhouse_p12,4,uncertainty,2,True,3.54,
+greenhouse,greenhouse_p13,1,passive,20,True,4.56,
+greenhouse,greenhouse_p13,1,random,19,True,4.74,
+greenhouse,greenhouse_p13,1,coverage,16,True,4.44,
+greenhouse,greenhouse_p13,1,parallax,15,True,4.8,22 30 12 23 5 26 11 0 4 8 9 14 17 18 20
+greenhouse,greenhouse_p13,1,uncertainty,13,True,4.69,
+greenhouse,greenhouse_p13,2,passive,8,True,4.89,
+greenhouse,greenhouse_p13,2,random,10,True,4.49,
+greenhouse,greenhouse_p13,2,coverage,6,True,4.99,
+greenhouse,greenhouse_p13,2,parallax,2,True,1.31,18 27
+greenhouse,greenhouse_p13,2,uncertainty,3,True,3.96,
+greenhouse,greenhouse_p13,3,passive,5,True,4.83,
+greenhouse,greenhouse_p13,3,random,4,True,4.7,
+greenhouse,greenhouse_p13,3,coverage,4,True,4.24,
+greenhouse,greenhouse_p13,3,parallax,2,True,3.2,3 12
+greenhouse,greenhouse_p13,3,uncertainty,3,True,4.17,
+greenhouse,greenhouse_p13,4,passive,20,True,4.76,
+greenhouse,greenhouse_p13,4,random,2,True,4.68,
+greenhouse,greenhouse_p13,4,coverage,7,True,4.41,
+greenhouse,greenhouse_p13,4,parallax,2,True,3.29,24 28
+greenhouse,greenhouse_p13,4,uncertainty,4,True,4.11,
+greenhouse,greenhouse_p14,1,passive,12,True,4.35,
+greenhouse,greenhouse_p14,1,random,3,True,3.89,
+greenhouse,greenhouse_p14,1,coverage,8,True,4.47,
+greenhouse,greenhouse_p14,1,parallax,2,True,2.41,19 23
+greenhouse,greenhouse_p14,1,uncertainty,5,True,4.33,
+greenhouse,greenhouse_p14,2,passive,2,True,3.97,
+greenhouse,greenhouse_p14,2,random,2,True,3.81,
+greenhouse,greenhouse_p14,2,coverage,2,True,4.75,
+greenhouse,greenhouse_p14,2,parallax,2,True,4.75,19 26
+greenhouse,greenhouse_p14,2,uncertainty,2,True,2.78,
+greenhouse,greenhouse_p14,3,passive,4,True,4.93,
+greenhouse,greenhouse_p14,3,random,4,True,3.17,
+greenhouse,greenhouse_p14,3,coverage,2,True,3.82,
+greenhouse,greenhouse_p14,3,parallax,2,True,3.82,19 26
+greenhouse,greenhouse_p14,3,uncertainty,2,True,2.9,
+greenhouse,greenhouse_p14,4,passive,10,True,4.21,
+greenhouse,greenhouse_p14,4,random,9,True,4.62,
+greenhouse,greenhouse_p14,4,coverage,5,True,4.26,
+greenhouse,greenhouse_p14,4,parallax,2,True,3.01,20 28
+greenhouse,greenhouse_p14,4,uncertainty,3,True,4.85,
+greenhouse,greenhouse_p15,1,passive,16,True,4.98,
+greenhouse,greenhouse_p15,1,random,15,True,4.52,
+greenhouse,greenhouse_p15,1,coverage,11,True,4.83,
+greenhouse,greenhouse_p15,1,parallax,15,True,4.84,8 21 1 12 26 22 13 0 2 9 14 15 16 17 18
+greenhouse,greenhouse_p15,1,uncertainty,15,True,4.5,
+greenhouse,greenhouse_p15,2,passive,4,True,2.34,
+greenhouse,greenhouse_p15,2,random,2,True,2.19,
+greenhouse,greenhouse_p15,2,coverage,3,True,4.83,
+greenhouse,greenhouse_p15,2,parallax,2,True,1.57,1 26
+greenhouse,greenhouse_p15,2,uncertainty,2,True,1.21,
+greenhouse,greenhouse_p15,3,passive,8,True,4.76,
+greenhouse,greenhouse_p15,3,random,6,True,4.82,
+greenhouse,greenhouse_p15,3,coverage,4,True,4.45,
+greenhouse,greenhouse_p15,3,parallax,2,True,2.15,25 28
+greenhouse,greenhouse_p15,3,uncertainty,3,True,3.38,
+greenhouse,greenhouse_p2,1,passive,13,True,4.96,
+greenhouse,greenhouse_p2,1,random,14,True,4.17,
+greenhouse,greenhouse_p2,1,coverage,10,True,4.6,
+greenhouse,greenhouse_p2,1,parallax,2,True,2.75,13 21
+greenhouse,greenhouse_p2,1,uncertainty,2,True,3.43,
+greenhouse,greenhouse_p2,2,passive,16,True,3.74,
+greenhouse,greenhouse_p2,2,random,22,True,4.59,
+greenhouse,greenhouse_p2,2,coverage,14,True,4.61,
+greenhouse,greenhouse_p2,2,parallax,5,True,4.98,1 12 10 0 20
+greenhouse,greenhouse_p2,2,uncertainty,4,True,4.8,
+greenhouse,greenhouse_p2,3,passive,20,False,5.29,
+greenhouse,greenhouse_p2,3,random,20,False,5.29,
+greenhouse,greenhouse_p2,3,coverage,20,False,5.29,
+greenhouse,greenhouse_p2,3,parallax,20,False,5.29,3 13 10 0 21 22 1 2 8 9 12 14 15 16 17 18 23 24 25 30
+greenhouse,greenhouse_p2,3,uncertainty,13,True,4.78,
+greenhouse,greenhouse_p2,4,passive,18,True,4.73,
+greenhouse,greenhouse_p2,4,random,11,True,4.56,
+greenhouse,greenhouse_p2,4,coverage,10,True,4.39,
+greenhouse,greenhouse_p2,4,parallax,2,True,3.11,13 25
+greenhouse,greenhouse_p2,4,uncertainty,3,True,2.74,
+greenhouse,greenhouse_p2,5,passive,11,True,4.75,
+greenhouse,greenhouse_p2,5,random,13,True,4.96,
+greenhouse,greenhouse_p2,5,coverage,7,True,4.64,
+greenhouse,greenhouse_p2,5,parallax,2,True,3.87,7 19
+greenhouse,greenhouse_p2,5,uncertainty,3,True,3.72,
+greenhouse,greenhouse_p3,1,passive,22,False,5.18,
+greenhouse,greenhouse_p3,1,random,17,True,4.73,
+greenhouse,greenhouse_p3,1,coverage,22,False,5.18,
+greenhouse,greenhouse_p3,1,parallax,11,True,4.75,8 19 10 23 11 22 0 1 2 3 9
+greenhouse,greenhouse_p3,1,uncertainty,9,True,4.5,
+greenhouse,greenhouse_p3,2,passive,23,True,4.5,
+greenhouse,greenhouse_p3,2,random,25,False,5.26,
+greenhouse,greenhouse_p3,2,coverage,23,True,4.85,
+greenhouse,greenhouse_p3,2,parallax,15,True,5.0,6 21 5 18 27 0 1 2 3 4 7 8 9 14 15
+greenhouse,greenhouse_p3,2,uncertainty,8,True,4.2,
+greenhouse,greenhouse_p3,3,passive,17,True,4.33,
+greenhouse,greenhouse_p3,3,random,11,True,4.91,
+greenhouse,greenhouse_p3,3,coverage,7,True,4.91,
+greenhouse,greenhouse_p3,3,parallax,2,True,4.68,26 29
+greenhouse,greenhouse_p3,3,uncertainty,2,True,4.72,
+greenhouse,greenhouse_p3,4,passive,18,False,5.64,
+greenhouse,greenhouse_p3,4,random,18,False,5.64,
+greenhouse,greenhouse_p3,4,coverage,18,False,5.64,
+greenhouse,greenhouse_p3,4,parallax,18,False,5.64,0 1 26 18 2 3 6 7 8 9 14 15 16 19 21 22 27 30
+greenhouse,greenhouse_p3,4,uncertainty,18,False,5.64,
+greenhouse,greenhouse_p4,1,passive,16,False,6.8,
+greenhouse,greenhouse_p4,1,random,16,False,6.8,
+greenhouse,greenhouse_p4,1,coverage,16,False,6.8,
+greenhouse,greenhouse_p4,1,parallax,16,False,6.8,20 21 1 19 2 3 12 13 14 15 16 17 18 26 29 30
+greenhouse,greenhouse_p4,1,uncertainty,16,False,6.8,
+greenhouse,greenhouse_p4,2,passive,16,True,4.82,
+greenhouse,greenhouse_p4,2,random,13,True,4.94,
+greenhouse,greenhouse_p4,2,coverage,12,True,4.39,
+greenhouse,greenhouse_p4,2,parallax,16,True,4.82,15 17 3 5 20 2 6 1 7 13 14 16 21 22 28 30
+greenhouse,greenhouse_p4,2,uncertainty,10,True,4.73,
+greenhouse,greenhouse_p5,1,passive,2,True,4.99,
+greenhouse,greenhouse_p5,1,random,7,True,3.99,
+greenhouse,greenhouse_p5,1,coverage,14,True,4.53,
+greenhouse,greenhouse_p5,1,parallax,2,True,3.81,0 12
+greenhouse,greenhouse_p5,1,uncertainty,2,True,3.81,
+greenhouse,greenhouse_p5,2,passive,3,True,4.6,
+greenhouse,greenhouse_p5,2,random,8,True,3.96,
+greenhouse,greenhouse_p5,2,coverage,8,True,4.15,
+greenhouse,greenhouse_p5,2,parallax,2,True,3.11,12 20
+greenhouse,greenhouse_p5,2,uncertainty,2,True,3.66,
+greenhouse,greenhouse_p5,3,passive,9,True,3.75,
+greenhouse,greenhouse_p5,3,random,5,True,4.47,
+greenhouse,greenhouse_p5,3,coverage,10,True,4.25,
+greenhouse,greenhouse_p5,3,parallax,2,True,3.53,28 29
+greenhouse,greenhouse_p5,3,uncertainty,2,True,3.21,
+greenhouse,greenhouse_p5,4,passive,6,True,4.52,
+greenhouse,greenhouse_p5,4,random,8,True,4.61,
+greenhouse,greenhouse_p5,4,coverage,7,True,4.66,
+greenhouse,greenhouse_p5,4,parallax,2,True,3.69,13 29
+greenhouse,greenhouse_p5,4,uncertainty,4,True,4.94,
+greenhouse,greenhouse_p5,5,passive,5,True,4.13,
+greenhouse,greenhouse_p5,5,random,8,True,4.1,
+greenhouse,greenhouse_p5,5,coverage,6,True,4.87,
+greenhouse,greenhouse_p5,5,parallax,2,True,3.85,14 28
+greenhouse,greenhouse_p5,5,uncertainty,5,True,4.98,
+greenhouse,greenhouse_p6,1,passive,10,True,4.61,
+greenhouse,greenhouse_p6,1,random,14,True,4.83,
+greenhouse,greenhouse_p6,1,coverage,16,True,4.92,
+greenhouse,greenhouse_p6,1,parallax,2,True,3.34,9 13
+greenhouse,greenhouse_p6,1,uncertainty,6,True,4.17,
+greenhouse,greenhouse_p6,2,passive,8,True,4.67,
+greenhouse,greenhouse_p6,2,random,11,True,3.94,
+greenhouse,greenhouse_p6,2,coverage,6,True,4.72,
+greenhouse,greenhouse_p6,2,parallax,2,True,1.46,6 12
+greenhouse,greenhouse_p6,2,uncertainty,4,True,3.56,
+greenhouse,greenhouse_p7,1,passive,14,True,3.93,
+greenhouse,greenhouse_p7,1,random,15,True,4.2,
+greenhouse,greenhouse_p7,1,coverage,8,True,4.56,
+greenhouse,greenhouse_p7,1,parallax,2,True,2.51,26 28
+greenhouse,greenhouse_p7,1,uncertainty,3,True,3.59,
+greenhouse,greenhouse_p8,1,passive,6,True,4.78,
+greenhouse,greenhouse_p8,1,random,8,True,4.21,
+greenhouse,greenhouse_p8,1,coverage,12,True,4.28,
+greenhouse,greenhouse_p8,1,parallax,2,True,4.35,8 13
+greenhouse,greenhouse_p8,1,uncertainty,5,True,4.99,
+greenhouse,greenhouse_p8,2,passive,3,True,4.77,
+greenhouse,greenhouse_p8,2,random,7,True,4.94,
+greenhouse,greenhouse_p8,2,coverage,7,True,3.25,
+greenhouse,greenhouse_p8,2,parallax,2,True,3.87,0 12
+greenhouse,greenhouse_p8,2,uncertainty,2,True,3.87,
+greenhouse,greenhouse_p8,3,passive,9,True,4.6,
+greenhouse,greenhouse_p8,3,random,6,True,3.87,
+greenhouse,greenhouse_p8,3,coverage,4,True,3.39,
+greenhouse,greenhouse_p8,3,parallax,2,True,3.74,12 23
+greenhouse,greenhouse_p8,3,uncertainty,2,True,3.35,
+greenhouse,greenhouse_p8,4,passive,9,True,4.55,
+greenhouse,greenhouse_p8,4,random,10,True,3.14,
+greenhouse,greenhouse_p8,4,coverage,7,True,4.72,
+greenhouse,greenhouse_p8,4,parallax,3,True,4.29,3 13 0
+greenhouse,greenhouse_p8,4,uncertainty,5,True,4.21,
+greenhouse,greenhouse_p8,5,passive,6,True,4.34,
+greenhouse,greenhouse_p8,5,random,5,True,4.5,
+greenhouse,greenhouse_p8,5,coverage,2,True,2.78,
+greenhouse,greenhouse_p8,5,parallax,2,True,2.78,13 26
+greenhouse,greenhouse_p8,5,uncertainty,4,True,4.91,
+greenhouse,greenhouse_p9,1,passive,12,True,4.43,
+greenhouse,greenhouse_p9,1,random,6,True,4.88,
+greenhouse,greenhouse_p9,1,coverage,2,True,2.25,
+greenhouse,greenhouse_p9,1,parallax,2,True,4.34,19 27
+greenhouse,greenhouse_p9,1,uncertainty,2,True,3.05,
+greenhouse,greenhouse_p9,2,passive,10,True,4.09,
+greenhouse,greenhouse_p9,2,random,9,True,4.26,
+greenhouse,greenhouse_p9,2,coverage,8,True,4.61,
+greenhouse,greenhouse_p9,2,parallax,2,True,3.88,17 29
+greenhouse,greenhouse_p9,2,uncertainty,2,True,3.71,
+greenhouse,greenhouse_p9,3,passive,8,True,4.54,
+greenhouse,greenhouse_p9,3,random,4,True,4.47,
+greenhouse,greenhouse_p9,3,coverage,6,True,4.4,
+greenhouse,greenhouse_p9,3,parallax,2,True,2.31,13 23
+greenhouse,greenhouse_p9,3,uncertainty,5,True,4.11,
+greenhouse,greenhouse_p9,4,passive,8,True,4.85,
+greenhouse,greenhouse_p9,4,random,10,True,3.54,
+greenhouse,greenhouse_p9,4,coverage,10,True,3.9,
+greenhouse,greenhouse_p9,4,parallax,2,True,2.74,14 27
+greenhouse,greenhouse_p9,4,uncertainty,4,True,4.16,
+greenhouse,greenhouse_p9,5,passive,7,True,4.94,
+greenhouse,greenhouse_p9,5,random,10,True,4.7,
+greenhouse,greenhouse_p9,5,coverage,9,True,3.78,
+greenhouse,greenhouse_p9,5,parallax,4,True,3.68,10 26 11 0
+greenhouse,greenhouse_p9,5,uncertainty,2,True,2.01,
+greenhouse,greenhouse_v1,1,passive,18,True,4.95,
+greenhouse,greenhouse_v1,1,random,18,True,4.63,
+greenhouse,greenhouse_v1,1,coverage,16,True,4.82,
+greenhouse,greenhouse_v1,1,parallax,9,True,4.81,6 29 21 0 1 26 17 2 4
+greenhouse,greenhouse_v1,1,uncertainty,4,True,4.84,
+greenhouse,greenhouse_v1,2,passive,19,True,4.98,
+greenhouse,greenhouse_v1,2,random,15,True,4.89,
+greenhouse,greenhouse_v1,2,coverage,9,True,4.12,
+greenhouse,greenhouse_v1,2,parallax,2,True,4.59,26 29
+greenhouse,greenhouse_v1,2,uncertainty,5,True,4.21,
+greenhouse,greenhouse_v1,3,passive,6,True,3.38,
+greenhouse,greenhouse_v1,3,random,2,True,4.2,
+greenhouse,greenhouse_v1,3,coverage,4,True,4.92,
+greenhouse,greenhouse_v1,3,parallax,2,True,2.8,17 26
+greenhouse,greenhouse_v1,3,uncertainty,3,True,4.65,
+greenhouse,greenhouse_v1,4,passive,22,False,8.51,
+greenhouse,greenhouse_v1,4,random,22,False,8.51,
+greenhouse,greenhouse_v1,4,coverage,22,False,8.51,
+greenhouse,greenhouse_v1,4,parallax,22,False,8.51,7 27 26 0 1 2 3 4 5 6 8 9 14 15 17 21 22 23 24 25 28 29
+greenhouse,greenhouse_v1,4,uncertainty,22,False,8.51,

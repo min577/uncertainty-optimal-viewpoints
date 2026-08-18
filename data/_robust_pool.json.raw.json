@@ -1,0 +1,488 @@
+{
+ "pool 100%": {
+  "laboratory|3|passive": [
+   0.0,
+   92
+  ],
+  "laboratory|3|random": [
+   3.260869565217391,
+   92
+  ],
+  "laboratory|3|coverage": [
+   10.869565217391305,
+   92
+  ],
+  "laboratory|3|uncertainty": [
+   46.73913043478261,
+   92
+  ],
+  "laboratory|4|passive": [
+   5.434782608695652,
+   92
+  ],
+  "laboratory|4|random": [
+   6.521739130434782,
+   92
+  ],
+  "laboratory|4|coverage": [
+   8.695652173913043,
+   92
+  ],
+  "laboratory|4|uncertainty": [
+   57.608695652173914,
+   92
+  ],
+  "laboratory|5|passive": [
+   11.956521739130435,
+   92
+  ],
+  "laboratory|5|random": [
+   4.3478260869565215,
+   92
+  ],
+  "laboratory|5|coverage": [
+   19.565217391304348,
+   92
+  ],
+  "laboratory|5|uncertainty": [
+   63.04347826086957,
+   92
+  ],
+  "laboratory|6|passive": [
+   18.478260869565215,
+   92
+  ],
+  "laboratory|6|random": [
+   8.695652173913043,
+   92
+  ],
+  "laboratory|6|coverage": [
+   23.91304347826087,
+   92
+  ],
+  "laboratory|6|uncertainty": [
+   61.95652173913043,
+   92
+  ],
+  "laboratory|7|passive": [
+   23.91304347826087,
+   92
+  ],
+  "laboratory|7|random": [
+   25.0,
+   92
+  ],
+  "laboratory|7|coverage": [
+   36.95652173913043,
+   92
+  ],
+  "laboratory|7|uncertainty": [
+   67.3913043478261,
+   92
+  ],
+  "greenhouse|3|passive": [
+   5.454545454545454,
+   55
+  ],
+  "greenhouse|3|random": [
+   9.090909090909092,
+   55
+  ],
+  "greenhouse|3|coverage": [
+   10.909090909090908,
+   55
+  ],
+  "greenhouse|3|uncertainty": [
+   47.27272727272727,
+   55
+  ],
+  "greenhouse|4|passive": [
+   9.090909090909092,
+   55
+  ],
+  "greenhouse|4|random": [
+   18.181818181818183,
+   55
+  ],
+  "greenhouse|4|coverage": [
+   20.0,
+   55
+  ],
+  "greenhouse|4|uncertainty": [
+   61.81818181818181,
+   55
+  ],
+  "greenhouse|5|passive": [
+   10.909090909090908,
+   55
+  ],
+  "greenhouse|5|random": [
+   25.454545454545453,
+   55
+  ],
+  "greenhouse|5|coverage": [
+   23.636363636363637,
+   55
+  ],
+  "greenhouse|5|uncertainty": [
+   76.36363636363637,
+   55
+  ],
+  "greenhouse|6|passive": [
+   21.818181818181817,
+   55
+  ],
+  "greenhouse|6|random": [
+   27.27272727272727,
+   55
+  ],
+  "greenhouse|6|coverage": [
+   34.54545454545455,
+   55
+  ],
+  "greenhouse|6|uncertainty": [
+   78.18181818181819,
+   55
+  ],
+  "greenhouse|7|passive": [
+   23.636363636363637,
+   55
+  ],
+  "greenhouse|7|random": [
+   38.18181818181819,
+   55
+  ],
+  "greenhouse|7|coverage": [
+   38.18181818181819,
+   55
+  ],
+  "greenhouse|7|uncertainty": [
+   78.18181818181819,
+   55
+  ]
+ },
+ "pool 70%": {
+  "laboratory|3|passive": [
+   4.3478260869565215,
+   92
+  ],
+  "laboratory|3|random": [
+   5.434782608695652,
+   92
+  ],
+  "laboratory|3|coverage": [
+   10.869565217391305,
+   92
+  ],
+  "laboratory|3|uncertainty": [
+   39.130434782608695,
+   92
+  ],
+  "laboratory|4|passive": [
+   7.608695652173914,
+   92
+  ],
+  "laboratory|4|random": [
+   3.260869565217391,
+   92
+  ],
+  "laboratory|4|coverage": [
+   14.130434782608695,
+   92
+  ],
+  "laboratory|4|uncertainty": [
+   50.0,
+   92
+  ],
+  "laboratory|5|passive": [
+   11.956521739130435,
+   92
+  ],
+  "laboratory|5|random": [
+   6.521739130434782,
+   92
+  ],
+  "laboratory|5|coverage": [
+   18.478260869565215,
+   92
+  ],
+  "laboratory|5|uncertainty": [
+   52.17391304347826,
+   92
+  ],
+  "laboratory|6|passive": [
+   14.285714285714285,
+   91
+  ],
+  "laboratory|6|random": [
+   16.483516483516482,
+   91
+  ],
+  "laboratory|6|coverage": [
+   20.87912087912088,
+   91
+  ],
+  "laboratory|6|uncertainty": [
+   52.74725274725275,
+   91
+  ],
+  "laboratory|7|passive": [
+   21.978021978021978,
+   91
+  ],
+  "laboratory|7|random": [
+   21.978021978021978,
+   91
+  ],
+  "laboratory|7|coverage": [
+   24.175824175824175,
+   91
+  ],
+  "laboratory|7|uncertainty": [
+   53.84615384615385,
+   91
+  ],
+  "greenhouse|3|passive": [
+   3.6363636363636362,
+   55
+  ],
+  "greenhouse|3|random": [
+   14.545454545454545,
+   55
+  ],
+  "greenhouse|3|coverage": [
+   10.909090909090908,
+   55
+  ],
+  "greenhouse|3|uncertainty": [
+   38.18181818181819,
+   55
+  ],
+  "greenhouse|4|passive": [
+   10.909090909090908,
+   55
+  ],
+  "greenhouse|4|random": [
+   20.0,
+   55
+  ],
+  "greenhouse|4|coverage": [
+   20.0,
+   55
+  ],
+  "greenhouse|4|uncertainty": [
+   50.90909090909091,
+   55
+  ],
+  "greenhouse|5|passive": [
+   12.727272727272727,
+   55
+  ],
+  "greenhouse|5|random": [
+   21.818181818181817,
+   55
+  ],
+  "greenhouse|5|coverage": [
+   25.454545454545453,
+   55
+  ],
+  "greenhouse|5|uncertainty": [
+   65.45454545454545,
+   55
+  ],
+  "greenhouse|6|passive": [
+   21.818181818181817,
+   55
+  ],
+  "greenhouse|6|random": [
+   29.09090909090909,
+   55
+  ],
+  "greenhouse|6|coverage": [
+   36.36363636363637,
+   55
+  ],
+  "greenhouse|6|uncertainty": [
+   65.45454545454545,
+   55
+  ],
+  "greenhouse|7|passive": [
+   27.77777777777778,
+   54
+  ],
+  "greenhouse|7|random": [
+   35.18518518518518,
+   54
+  ],
+  "greenhouse|7|coverage": [
+   38.88888888888889,
+   54
+  ],
+  "greenhouse|7|uncertainty": [
+   68.51851851851852,
+   54
+  ]
+ },
+ "pool 50%": {
+  "laboratory|3|passive": [
+   3.260869565217391,
+   92
+  ],
+  "laboratory|3|random": [
+   2.1739130434782608,
+   92
+  ],
+  "laboratory|3|coverage": [
+   8.695652173913043,
+   92
+  ],
+  "laboratory|3|uncertainty": [
+   28.26086956521739,
+   92
+  ],
+  "laboratory|4|passive": [
+   8.791208791208792,
+   91
+  ],
+  "laboratory|4|random": [
+   3.296703296703297,
+   91
+  ],
+  "laboratory|4|coverage": [
+   9.89010989010989,
+   91
+  ],
+  "laboratory|4|uncertainty": [
+   38.46153846153847,
+   91
+  ],
+  "laboratory|5|passive": [
+   9.89010989010989,
+   91
+  ],
+  "laboratory|5|random": [
+   15.384615384615385,
+   91
+  ],
+  "laboratory|5|coverage": [
+   13.186813186813188,
+   91
+  ],
+  "laboratory|5|uncertainty": [
+   39.56043956043956,
+   91
+  ],
+  "laboratory|6|passive": [
+   17.28395061728395,
+   81
+  ],
+  "laboratory|6|random": [
+   24.691358024691358,
+   81
+  ],
+  "laboratory|6|coverage": [
+   16.049382716049383,
+   81
+  ],
+  "laboratory|6|uncertainty": [
+   40.74074074074074,
+   81
+  ],
+  "laboratory|7|passive": [
+   29.333333333333332,
+   75
+  ],
+  "laboratory|7|random": [
+   24.0,
+   75
+  ],
+  "laboratory|7|coverage": [
+   25.333333333333336,
+   75
+  ],
+  "laboratory|7|uncertainty": [
+   46.666666666666664,
+   75
+  ],
+  "greenhouse|3|passive": [
+   12.727272727272727,
+   55
+  ],
+  "greenhouse|3|random": [
+   10.909090909090908,
+   55
+  ],
+  "greenhouse|3|coverage": [
+   12.727272727272727,
+   55
+  ],
+  "greenhouse|3|uncertainty": [
+   45.45454545454545,
+   55
+  ],
+  "greenhouse|4|passive": [
+   20.0,
+   55
+  ],
+  "greenhouse|4|random": [
+   27.27272727272727,
+   55
+  ],
+  "greenhouse|4|coverage": [
+   18.181818181818183,
+   55
+  ],
+  "greenhouse|4|uncertainty": [
+   58.18181818181818,
+   55
+  ],
+  "greenhouse|5|passive": [
+   29.629629629629626,
+   54
+  ],
+  "greenhouse|5|random": [
+   27.77777777777778,
+   54
+  ],
+  "greenhouse|5|coverage": [
+   27.77777777777778,
+   54
+  ],
+  "greenhouse|5|uncertainty": [
+   61.111111111111114,
+   54
+  ],
+  "greenhouse|6|passive": [
+   33.9622641509434,
+   53
+  ],
+  "greenhouse|6|random": [
+   35.84905660377358,
+   53
+  ],
+  "greenhouse|6|coverage": [
+   35.84905660377358,
+   53
+  ],
+  "greenhouse|6|uncertainty": [
+   66.0377358490566,
+   53
+  ],
+  "greenhouse|7|passive": [
+   43.39622641509434,
+   53
+  ],
+  "greenhouse|7|random": [
+   41.509433962264154,
+   53
+  ],
+  "greenhouse|7|coverage": [
+   43.39622641509434,
+   53
+  ],
+  "greenhouse|7|uncertainty": [
+   60.37735849056604,
+   53
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+cohort,N_petioles,strategy,strategy_label,hex_color,marker,line_style,view_budget,k_reaching_outcome,percent,wilson_lo_percent,wilson_hi_percent,errbar_minus,errbar_plus
+Laboratory,92,passive,Passive (taught order),#000000,s,"6,3",2,0,0.0,0.0,4.01,0.0,4.01
+Laboratory,92,passive,Passive (taught order),#000000,s,"6,3",3,0,0.0,0.0,4.01,0.0,4.01
+Laboratory,92,passive,Passive (taught order),#000000,s,"6,3",4,5,5.43,2.34,12.1,3.09,6.66
+Laboratory,92,passive,Passive (taught order),#000000,s,"6,3",5,11,11.96,6.81,20.15,5.15,8.2
+Laboratory,92,passive,Passive (taught order),#000000,s,"6,3",6,17,18.48,11.87,27.61,6.61,9.14
+Laboratory,92,passive,Passive (taught order),#000000,s,"6,3",7,22,23.91,16.36,33.56,7.56,9.65
+Laboratory,92,random,Random,#000000,o,"1.5,2",2,0,0.0,0.0,4.01,0.0,4.01
+Laboratory,92,random,Random,#000000,o,"1.5,2",3,3,3.26,1.12,9.15,2.15,5.89
+Laboratory,92,random,Random,#000000,o,"1.5,2",4,6,6.52,3.02,13.51,3.5,6.98
+Laboratory,92,random,Random,#000000,o,"1.5,2",5,4,4.35,1.7,10.65,2.64,6.3
+Laboratory,92,random,Random,#000000,o,"1.5,2",6,8,8.7,4.47,16.23,4.22,7.53
+Laboratory,92,random,Random,#000000,o,"1.5,2",7,23,25.0,17.28,34.73,7.72,9.73
+Laboratory,92,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",2,6,6.52,3.02,13.51,3.5,6.98
+Laboratory,92,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",3,10,10.87,6.01,18.86,4.86,7.99
+Laboratory,92,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",4,8,8.7,4.47,16.23,4.22,7.53
+Laboratory,92,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",5,18,19.57,12.75,28.82,6.82,9.26
+Laboratory,92,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",6,22,23.91,16.36,33.56,7.56,9.65
+Laboratory,92,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",7,34,36.96,27.8,47.16,9.16,10.2
+Laboratory,92,parallax,Max-parallax (target-aware),#000000,v,solid,2,44,47.83,37.91,57.91,9.91,10.09
+Laboratory,92,parallax,Max-parallax (target-aware),#000000,v,solid,3,42,45.65,35.85,55.8,9.8,10.15
+Laboratory,92,parallax,Max-parallax (target-aware),#000000,v,solid,4,38,41.3,31.79,51.52,9.52,10.21
+Laboratory,92,parallax,Max-parallax (target-aware),#000000,v,solid,5,44,47.83,37.91,57.91,9.91,10.09
+Laboratory,92,parallax,Max-parallax (target-aware),#000000,v,solid,6,46,50.0,39.99,60.01,10.01,10.01
+Laboratory,92,parallax,Max-parallax (target-aware),#000000,v,solid,7,51,55.43,45.26,65.17,10.17,9.74
+Laboratory,92,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,2,24,26.09,18.2,35.89,7.88,9.8
+Laboratory,92,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,3,43,46.74,36.88,56.86,9.86,10.12
+Laboratory,92,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,4,53,57.61,47.41,67.2,10.2,9.59
+Laboratory,92,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,5,58,63.04,52.84,72.2,10.2,9.16
+Laboratory,92,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,6,57,61.96,51.75,71.21,10.21,9.25
+Laboratory,92,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,7,62,67.39,57.28,76.11,10.11,8.71
+Greenhouse,55,passive,Passive (taught order),#000000,s,"6,3",2,1,1.82,0.32,9.61,1.5,7.79
+Greenhouse,55,passive,Passive (taught order),#000000,s,"6,3",3,3,5.45,1.87,14.85,3.58,9.4
+Greenhouse,55,passive,Passive (taught order),#000000,s,"6,3",4,5,9.09,3.95,19.58,5.15,10.49
+Greenhouse,55,passive,Passive (taught order),#000000,s,"6,3",5,6,10.91,5.1,21.83,5.81,10.92
+Greenhouse,55,passive,Passive (taught order),#000000,s,"6,3",6,12,21.82,12.95,34.37,8.87,12.55
+Greenhouse,55,passive,Passive (taught order),#000000,s,"6,3",7,13,23.64,14.37,36.35,9.27,12.71
+Greenhouse,55,random,Random,#000000,o,"1.5,2",2,1,1.82,0.32,9.61,1.5,7.79
+Greenhouse,55,random,Random,#000000,o,"1.5,2",3,5,9.09,3.95,19.58,5.15,10.49
+Greenhouse,55,random,Random,#000000,o,"1.5,2",4,10,18.18,10.19,30.33,7.99,12.15
+Greenhouse,55,random,Random,#000000,o,"1.5,2",5,14,25.45,15.81,38.3,9.64,12.85
+Greenhouse,55,random,Random,#000000,o,"1.5,2",6,15,27.27,17.28,40.23,9.99,12.96
+Greenhouse,55,random,Random,#000000,o,"1.5,2",7,21,38.18,26.52,51.39,11.67,13.21
+Greenhouse,55,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",2,4,7.27,2.86,17.26,4.41,9.99
+Greenhouse,55,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",3,6,10.91,5.1,21.83,5.81,10.92
+Greenhouse,55,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",4,11,20.0,11.55,32.37,8.45,12.37
+Greenhouse,55,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",5,13,23.64,14.37,36.35,9.27,12.71
+Greenhouse,55,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",6,19,34.55,23.36,47.75,11.18,13.2
+Greenhouse,55,coverage,Coverage-NBV,#000000,^,"6,2,1.5,2",7,21,38.18,26.52,51.39,11.67,13.21
+Greenhouse,55,parallax,Max-parallax (target-aware),#000000,v,solid,2,40,72.73,59.77,82.72,12.96,9.99
+Greenhouse,55,parallax,Max-parallax (target-aware),#000000,v,solid,3,32,58.18,45.03,70.26,13.15,12.08
+Greenhouse,55,parallax,Max-parallax (target-aware),#000000,v,solid,4,23,41.82,29.74,54.97,12.08,13.15
+Greenhouse,55,parallax,Max-parallax (target-aware),#000000,v,solid,5,25,45.45,33.03,58.48,12.43,13.02
+Greenhouse,55,parallax,Max-parallax (target-aware),#000000,v,solid,6,27,49.09,36.38,61.92,12.71,12.83
+Greenhouse,55,parallax,Max-parallax (target-aware),#000000,v,solid,7,30,54.55,41.52,66.97,13.02,12.43
+Greenhouse,55,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,2,17,30.91,20.28,44.03,10.63,13.12
+Greenhouse,55,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,3,26,47.27,34.69,60.21,12.58,12.94
+Greenhouse,55,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,4,34,61.82,48.61,73.48,13.21,11.67
+Greenhouse,55,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,5,42,76.36,63.65,85.63,12.71,9.27
+Greenhouse,55,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,6,43,78.18,65.63,87.05,12.55,8.87
+Greenhouse,55,uncertainty,Uncertainty-optimal (ours),#ff0000,D,solid,7,43,78.18,65.63,87.05,12.55,8.87

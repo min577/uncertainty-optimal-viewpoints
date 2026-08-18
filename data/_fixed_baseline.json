@@ -1,0 +1,29 @@
+{
+  "n_petioles": 92,
+  "summary": {
+    "monocular": {
+      "success_pct": 0.0,
+      "mean_abs_err_mm": NaN,
+      "mean_ci_mm": NaN,
+      "n": 92
+    },
+    "overhead_stereo": {
+      "success_pct": 83.69565217391305,
+      "mean_abs_err_mm": 6.674690586504851,
+      "mean_ci_mm": 17.262836053507122,
+      "n": 92
+    },
+    "side_stereo": {
+      "success_pct": 32.608695652173914,
+      "mean_abs_err_mm": 14.32641858115408,
+      "mean_ci_mm": 41.776214364897484,
+      "n": 92
+    },
+    "active": {
+      "success_pct": 98.91304347826087,
+      "mean_abs_err_mm": 4.289949201174304,
+      "mean_ci_mm": 4.709794614713413,
+      "n": 92
+    }
+  }
+}
