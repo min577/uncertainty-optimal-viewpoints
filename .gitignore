@@ -5,7 +5,9 @@ __pycache__/
 *.pyc
 .venv/
 
-# raw captures and session folders are tens of GB; see README
+# raw captures and session folders are tens of GB; see README.
+# Scoped to the capture trees only - a blanket **/images/ would also swallow
+# dataset/train/images, which is part of the release.
 data/sessions/
-**/images/
-**/depths/
+data/**/depths/
+captures/
