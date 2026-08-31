@@ -1,0 +1,29 @@
+{
+ "budgets": [
+  5,
+  6,
+  7
+ ],
+ "n_permutations": 100000,
+ "statistic": "Wilcoxon signed-rank of per-petiole mean width difference (parallax minus ours, mm), plant-level sign-flip permutation, two-sided",
+ "cohorts": [
+  {
+   "cohort": "laboratory",
+   "n_petioles": 91,
+   "n_plants": 20,
+   "signed_rank_obs": 1444.0,
+   "median_diff_mm": 0.146,
+   "share_favoring_ours": 0.582,
+   "p_two_sided": 0.01998
+  },
+  {
+   "cohort": "greenhouse",
+   "n_petioles": 53,
+   "n_plants": 15,
+   "signed_rank_obs": 394.0,
+   "median_diff_mm": 0.24,
+   "share_favoring_ours": 0.604,
+   "p_two_sided": 0.04536
+  }
+ ]
+}

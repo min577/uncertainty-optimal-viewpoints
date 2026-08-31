@@ -1,0 +1,22 @@
+{
+  "Laboratory": {
+    "n_petioles": 86,
+    "mean_abs_diff_mm": 5.14,
+    "median_abs_diff_mm": 1.89,
+    "within_sd_mm": 11.88,
+    "repeatability_coefficient_mm": 32.91,
+    "median_predicted_ci_mm": 6.5,
+    "caliper_mae_mm": 5.62,
+    "spearman_ci_vs_absdiff": 0.462
+  },
+  "Greenhouse": {
+    "n_petioles": 54,
+    "mean_abs_diff_mm": 2.34,
+    "median_abs_diff_mm": 1.45,
+    "within_sd_mm": 2.3,
+    "repeatability_coefficient_mm": 6.36,
+    "median_predicted_ci_mm": 4.38,
+    "caliper_mae_mm": 3.11,
+    "spearman_ci_vs_absdiff": 0.149
+  }
+}

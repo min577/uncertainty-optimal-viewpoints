@@ -1,0 +1,282 @@
+[
+ {
+  "cohort": "laboratory",
+  "budget": 3,
+  "sigma x0.5": {
+   "passive": 0.0,
+   "random": 13.0,
+   "coverage": 31.5,
+   "uncertainty_causal": 34.8,
+   "margin_vs_coverage": 3.3,
+   "n": 92
+  },
+  "sigma x1 (paper)": {
+   "passive": 0.0,
+   "random": 3.3,
+   "coverage": 10.9,
+   "uncertainty_causal": 6.5,
+   "margin_vs_coverage": -4.3,
+   "n": 92
+  },
+  "sigma x2": {
+   "passive": 0.0,
+   "random": 0.0,
+   "coverage": 1.1,
+   "uncertainty_causal": 0.0,
+   "margin_vs_coverage": -1.1,
+   "n": 92
+  }
+ },
+ {
+  "cohort": "laboratory",
+  "budget": 4,
+  "sigma x0.5": {
+   "passive": 22.8,
+   "random": 17.4,
+   "coverage": 54.3,
+   "uncertainty_causal": 41.3,
+   "margin_vs_coverage": -13.0,
+   "n": 92
+  },
+  "sigma x1 (paper)": {
+   "passive": 5.4,
+   "random": 6.5,
+   "coverage": 8.7,
+   "uncertainty_causal": 12.0,
+   "margin_vs_coverage": 3.3,
+   "n": 92
+  },
+  "sigma x2": {
+   "passive": 0.0,
+   "random": 0.0,
+   "coverage": 1.1,
+   "uncertainty_causal": 0.0,
+   "margin_vs_coverage": -1.1,
+   "n": 92
+  }
+ },
+ {
+  "cohort": "laboratory",
+  "budget": 5,
+  "sigma x0.5": {
+   "passive": 30.4,
+   "random": 29.3,
+   "coverage": 63.0,
+   "uncertainty_causal": 50.0,
+   "margin_vs_coverage": -13.0,
+   "n": 92
+  },
+  "sigma x1 (paper)": {
+   "passive": 12.0,
+   "random": 4.3,
+   "coverage": 19.6,
+   "uncertainty_causal": 19.6,
+   "margin_vs_coverage": 0.0,
+   "n": 92
+  },
+  "sigma x2": {
+   "passive": 0.0,
+   "random": 1.1,
+   "coverage": 1.1,
+   "uncertainty_causal": 0.0,
+   "margin_vs_coverage": -1.1,
+   "n": 92
+  }
+ },
+ {
+  "cohort": "laboratory",
+  "budget": 6,
+  "sigma x0.5": {
+   "passive": 32.6,
+   "random": 63.0,
+   "coverage": 72.8,
+   "uncertainty_causal": 56.5,
+   "margin_vs_coverage": -16.3,
+   "n": 92
+  },
+  "sigma x1 (paper)": {
+   "passive": 18.5,
+   "random": 8.7,
+   "coverage": 23.9,
+   "uncertainty_causal": 22.8,
+   "margin_vs_coverage": -1.1,
+   "n": 92
+  },
+  "sigma x2": {
+   "passive": 0.0,
+   "random": 0.0,
+   "coverage": 1.1,
+   "uncertainty_causal": 0.0,
+   "margin_vs_coverage": -1.1,
+   "n": 92
+  }
+ },
+ {
+  "cohort": "laboratory",
+  "budget": 7,
+  "sigma x0.5": {
+   "passive": 54.3,
+   "random": 71.7,
+   "coverage": 83.7,
+   "uncertainty_causal": 65.2,
+   "margin_vs_coverage": -18.5,
+   "n": 92
+  },
+  "sigma x1 (paper)": {
+   "passive": 23.9,
+   "random": 25.0,
+   "coverage": 37.0,
+   "uncertainty_causal": 26.1,
+   "margin_vs_coverage": -10.9,
+   "n": 92
+  },
+  "sigma x2": {
+   "passive": 0.0,
+   "random": 0.0,
+   "coverage": 0.0,
+   "uncertainty_causal": 0.0,
+   "margin_vs_coverage": 0.0,
+   "n": 92
+  }
+ },
+ {
+  "cohort": "greenhouse",
+  "budget": 3,
+  "sigma x0.5": {
+   "passive": 16.4,
+   "random": 21.8,
+   "coverage": 29.1,
+   "uncertainty_causal": 23.6,
+   "margin_vs_coverage": -5.5,
+   "n": 55
+  },
+  "sigma x1 (paper)": {
+   "passive": 5.5,
+   "random": 9.1,
+   "coverage": 10.9,
+   "uncertainty_causal": 9.1,
+   "margin_vs_coverage": -1.8,
+   "n": 55
+  },
+  "sigma x2": {
+   "passive": 0.0,
+   "random": 1.8,
+   "coverage": 5.5,
+   "uncertainty_causal": 1.8,
+   "margin_vs_coverage": -3.6,
+   "n": 55
+  }
+ },
+ {
+  "cohort": "greenhouse",
+  "budget": 4,
+  "sigma x0.5": {
+   "passive": 41.8,
+   "random": 43.6,
+   "coverage": 50.9,
+   "uncertainty_causal": 54.5,
+   "margin_vs_coverage": 3.6,
+   "n": 55
+  },
+  "sigma x1 (paper)": {
+   "passive": 9.1,
+   "random": 18.2,
+   "coverage": 20.0,
+   "uncertainty_causal": 18.2,
+   "margin_vs_coverage": -1.8,
+   "n": 55
+  },
+  "sigma x2": {
+   "passive": 1.8,
+   "random": 1.8,
+   "coverage": 7.3,
+   "uncertainty_causal": 3.6,
+   "margin_vs_coverage": -3.6,
+   "n": 55
+  }
+ },
+ {
+  "cohort": "greenhouse",
+  "budget": 5,
+  "sigma x0.5": {
+   "passive": 45.5,
+   "random": 60.0,
+   "coverage": 56.4,
+   "uncertainty_causal": 61.8,
+   "margin_vs_coverage": 5.5,
+   "n": 55
+  },
+  "sigma x1 (paper)": {
+   "passive": 10.9,
+   "random": 25.5,
+   "coverage": 23.6,
+   "uncertainty_causal": 30.9,
+   "margin_vs_coverage": 7.3,
+   "n": 55
+  },
+  "sigma x2": {
+   "passive": 1.8,
+   "random": 3.6,
+   "coverage": 3.6,
+   "uncertainty_causal": 1.8,
+   "margin_vs_coverage": -1.8,
+   "n": 55
+  }
+ },
+ {
+  "cohort": "greenhouse",
+  "budget": 6,
+  "sigma x0.5": {
+   "passive": 56.4,
+   "random": 69.1,
+   "coverage": 72.7,
+   "uncertainty_causal": 67.3,
+   "margin_vs_coverage": -5.5,
+   "n": 55
+  },
+  "sigma x1 (paper)": {
+   "passive": 21.8,
+   "random": 27.3,
+   "coverage": 34.5,
+   "uncertainty_causal": 36.4,
+   "margin_vs_coverage": 1.8,
+   "n": 55
+  },
+  "sigma x2": {
+   "passive": 1.8,
+   "random": 7.3,
+   "coverage": 3.6,
+   "uncertainty_causal": 1.8,
+   "margin_vs_coverage": -1.8,
+   "n": 55
+  }
+ },
+ {
+  "cohort": "greenhouse",
+  "budget": 7,
+  "sigma x0.5": {
+   "passive": 76.4,
+   "random": 74.5,
+   "coverage": 78.2,
+   "uncertainty_causal": 78.2,
+   "margin_vs_coverage": 0.0,
+   "n": 55
+  },
+  "sigma x1 (paper)": {
+   "passive": 23.6,
+   "random": 38.2,
+   "coverage": 38.2,
+   "uncertainty_causal": 45.5,
+   "margin_vs_coverage": 7.3,
+   "n": 55
+  },
+  "sigma x2": {
+   "passive": 1.8,
+   "random": 9.1,
+   "coverage": 1.8,
+   "uncertainty_causal": 3.6,
+   "margin_vs_coverage": 1.8,
+   "n": 55
+  }
+ }
+]

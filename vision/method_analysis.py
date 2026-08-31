@@ -108,12 +108,14 @@ def _figures(decomp, dmean, tsum, tau):
         figstyle.apply(base=15)
 
         # (a) CI decomposition — mean component p95 + quadrature-vs-full validation
-        fig, ax = plt.subplots(figsize=(6.0, 4.6))
+        # 11.0 in matches the width of the calibration row it is stacked under in Fig. S2;
+        # the merge keeps native size, so a narrower panel would sit small and centred.
+        fig, ax = plt.subplots(figsize=(11.0, 4.2))
         comps = ["click", "pose_trans", "pose_rot"]
         labs = ["Click\nannotation", "Pose\ntranslation", "Pose\nrotation"]
         # Origin house style: open (white) bars with a black outline; red marks the total
         vals = [dmean[c] for c in comps]
-        ax.bar(range(3), vals, color="white", edgecolor="black", lw=1.3, width=0.62)
+        ax.bar(range(3), vals, color="white", edgecolor="black", lw=1.3, width=0.7)
         for i, v in enumerate(vals):
             ax.annotate(f"{v:.1f}", (i, v), textcoords="offset points", xytext=(0, 3),
                         ha="center", fontsize=10)
@@ -123,7 +125,7 @@ def _figures(decomp, dmean, tsum, tau):
         ax.set_ylabel("Mean length-CI contribution (mm, p95)", fontweight="bold")
         ax.set_title("Uncertainty decomposition")
         ax.margins(y=0.16)
-        figstyle.legend(ax, loc="upper right")
+        figstyle.legend(ax, loc="upper left")
         fig.tight_layout(); fig.savefig(str(ABL / "ci_decomposition.png"))
         fig.savefig(str(ABL / "ci_decomposition.pdf")); plt.close(fig)
 

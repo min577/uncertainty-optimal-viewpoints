@@ -109,6 +109,53 @@ def select_parallax(crown_obs, junc_obs, intr, views, budget):
     return sorted(S)
 
 
+def _causal_parallax_score(crown_obs, junc_obs, intr, views, S, v):
+    """Causal analogue of _parallax_score: candidate v's ray to each endpoint comes from
+    projecting the CURRENT triangulated estimate (built only from the already-visited set S)
+    toward v's camera position -- never from v's real click. Falls back to pure camera-axis
+    spread (no endpoint information at all, same fallback as select_uncertainty_causal) until
+    both endpoints are triangulable from S alone. Higher is better throughout, matching the
+    original _parallax_score/select_parallax convention."""
+    if not vs._computable(crown_obs, junc_obs, S):
+        return vs._axis_spread(views, S | {v})
+    Pc, Pj = vs._current_estimate(crown_obs, junc_obs, intr, views, S)
+    if Pc is None or Pj is None:
+        return vs._axis_spread(views, S | {v})
+    cam_pos = np.asarray(views[v][1], float)
+    out = []
+    for P, obs in ((Pc, crown_obs), (Pj, junc_obs)):
+        dirs = [_ray(obs[i], views[i][0], intr) for i in S if obs[i] is not None]
+        d = np.asarray(P, float) - cam_pos
+        dirs.append(d / (np.linalg.norm(d) + 1e-12))
+        if len(dirs) < 2:
+            return -1.0
+        out.append(_max_pair_angle(dirs))
+    return min(out)
+
+
+def select_parallax_causal(crown_obs, junc_obs, intr, views, budget):
+    """CAUSAL max-parallax (2026-08-27 audit): select_parallax's _parallax_score plugs
+    candidate v's REAL click into the angle computation, i.e. it knows in advance whether v
+    will observe each endpoint -- the same oracle leak found in select_uncertainty. This
+    version ranks v only by the causal score above, and grows from empty with no oracle seed
+    (the original's best-pair seed also reads real clicks), so it is directly comparable to
+    select_uncertainty_causal."""
+    pool = vs._obs_pool(crown_obs, junc_obs)
+    budget = min(budget, len(pool))
+    S: set = set()
+    while len(S) < budget:
+        remaining = [v for v in pool if v not in S]
+        if not remaining:
+            break
+        cand, cbest = None, None
+        for v in remaining:
+            s = _causal_parallax_score(crown_obs, junc_obs, intr, views, S, v)
+            if cbest is None or s > cbest:
+                cand, cbest = v, s
+        S.add(cand)
+    return sorted(S)
+
+
 def _load(pdir: Path):
     intr, views, _ = tri.load_views(str(pdir))
     clicks = json.loads((pdir / "mv_clicks.json").read_text(encoding="utf-8"))

@@ -474,7 +474,15 @@ def _obs_pool(crown_obs, junc_obs):
 
 
 def select_uncertainty(crown_obs, junc_obs, intr, views, budget, *, n=200, **kw):
-    """PROPOSED objective: greedy forward selection MINIMISING predicted length-CI (p95)."""
+    """PROPOSED objective: greedy forward selection MINIMISING predicted length-CI (p95).
+
+    NOTE (2026-08-27): this scores an unvisited candidate v by plugging v's REAL click into
+    length_ci (via _sel_score), i.e. it knows whether v will actually observe each endpoint
+    before "visiting" it. That is oracle information a robot does not have -- see
+    select_uncertainty_causal below, which is the version that matches the paper's own
+    description of the offline ablation (predicted, forward-projected CI, never v's real
+    click). Kept as-is because other analyses (synthetic self-tests) depend on this exact
+    function; do not use it for any new causal/online-comparable result."""
     pool = _obs_pool(crown_obs, junc_obs); budget = min(budget, len(pool)); S: set[int] = set()
     while len(S) < budget:
         best_v, best_s = None, None
@@ -486,6 +494,37 @@ def select_uncertainty(crown_obs, junc_obs, intr, views, budget, *, n=200, **kw)
                 best_v, best_s = v, s
         if best_v is None:
             break
+        S.add(best_v)
+    return sorted(S)
+
+
+def _sel_score_causal(crown_obs, junc_obs, intr, views, S, v, **kw):
+    """Score of adding UNVISITED candidate v to the already-visited set S, causally: v's
+    contribution is its forward-projected SYNTHETIC observation (predicted_ci), never its
+    real click. S itself is real data (it has actually been visited), so _computable(S) is
+    legitimate -- the oracle leak in _sel_score was specifically about the candidate, not
+    the already-acquired set."""
+    if _computable(crown_obs, junc_obs, S):
+        return predicted_ci(crown_obs, junc_obs, intr, views, S, v, **kw)
+    return _BIG - _axis_spread(views, S | {v})   # bootstrap: geometry only, same as _sel_score
+
+
+def select_uncertainty_causal(crown_obs, junc_obs, intr, views, budget, *, n=200, **kw):
+    """CAUSAL offline objective, matching Section 3.5's description of the ablation: grows the
+    set from empty, scoring every unvisited candidate by its PREDICTED interval (forward
+    projection of the current estimate), with no seed and no reference to any candidate's real
+    click or true visibility. This is the function select_uncertainty should have been for
+    Table 4/5; see the 2026-08-27 audit."""
+    pool = _obs_pool(crown_obs, junc_obs); budget = min(budget, len(pool)); S: set[int] = set()
+    while len(S) < budget:
+        remaining = [v for v in pool if v not in S]
+        if not remaining:
+            break
+        best_v, best_s = None, None
+        for v in remaining:
+            s = _sel_score_causal(crown_obs, junc_obs, intr, views, S, v, n=n, **kw)
+            if best_s is None or s < best_s:
+                best_v, best_s = v, s
         S.add(best_v)
     return sorted(S)
 

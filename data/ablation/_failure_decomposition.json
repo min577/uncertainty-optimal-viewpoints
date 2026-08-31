@@ -1,0 +1,181 @@
+{
+ "tau_mm": 5.0,
+ "decomposition": [
+  {
+   "cohort": "laboratory",
+   "K": 2,
+   "N": 92,
+   "success": 3,
+   "beyond_pool": 30,
+   "budget_limited": 39,
+   "information_limited": 20
+  },
+  {
+   "cohort": "laboratory",
+   "K": 3,
+   "N": 92,
+   "success": 6,
+   "beyond_pool": 30,
+   "budget_limited": 22,
+   "information_limited": 34
+  },
+  {
+   "cohort": "laboratory",
+   "K": 4,
+   "N": 92,
+   "success": 11,
+   "beyond_pool": 30,
+   "budget_limited": 13,
+   "information_limited": 38
+  },
+  {
+   "cohort": "laboratory",
+   "K": 5,
+   "N": 92,
+   "success": 18,
+   "beyond_pool": 30,
+   "budget_limited": 9,
+   "information_limited": 35
+  },
+  {
+   "cohort": "laboratory",
+   "K": 6,
+   "N": 92,
+   "success": 21,
+   "beyond_pool": 30,
+   "budget_limited": 9,
+   "information_limited": 32
+  },
+  {
+   "cohort": "laboratory",
+   "K": 7,
+   "N": 92,
+   "success": 24,
+   "beyond_pool": 30,
+   "budget_limited": 4,
+   "information_limited": 34
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 2,
+   "N": 55,
+   "success": 8,
+   "beyond_pool": 9,
+   "budget_limited": 29,
+   "information_limited": 9
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 3,
+   "N": 55,
+   "success": 5,
+   "beyond_pool": 9,
+   "budget_limited": 20,
+   "information_limited": 21
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 4,
+   "N": 55,
+   "success": 10,
+   "beyond_pool": 9,
+   "budget_limited": 12,
+   "information_limited": 24
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 5,
+   "N": 55,
+   "success": 17,
+   "beyond_pool": 9,
+   "budget_limited": 4,
+   "information_limited": 25
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 6,
+   "N": 55,
+   "success": 20,
+   "beyond_pool": 9,
+   "budget_limited": 3,
+   "information_limited": 23
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 7,
+   "N": 55,
+   "success": 25,
+   "beyond_pool": 9,
+   "budget_limited": 3,
+   "information_limited": 18
+  }
+ ],
+ "oracle_levels": [
+  {
+   "cohort": "laboratory",
+   "K": 2,
+   "oracle": 24
+  },
+  {
+   "cohort": "laboratory",
+   "K": 3,
+   "oracle": 43
+  },
+  {
+   "cohort": "laboratory",
+   "K": 4,
+   "oracle": 53
+  },
+  {
+   "cohort": "laboratory",
+   "K": 5,
+   "oracle": 58
+  },
+  {
+   "cohort": "laboratory",
+   "K": 6,
+   "oracle": 57
+  },
+  {
+   "cohort": "laboratory",
+   "K": 7,
+   "oracle": 62
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 2,
+   "oracle": 17
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 3,
+   "oracle": 26
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 4,
+   "oracle": 34
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 5,
+   "oracle": 42
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 6,
+   "oracle": 43
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 7,
+   "oracle": 43
+  }
+ ],
+ "visibility_beyond_pool": {
+  "laboratory_beyond_pool_n": 30,
+  "scarce_endpoint_median_views_beyond_pool": 7.0,
+  "scarce_endpoint_median_views_attainable": 9.0,
+  "total_views": 27
+ }
+}

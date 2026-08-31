@@ -1,0 +1,622 @@
+{
+ "correlation": [
+  {
+   "cohort": "laboratory",
+   "K": 3,
+   "strategy": "uncertainty_causal",
+   "n": 51,
+   "spearman": 0.422,
+   "p": 0.002029840053956225,
+   "cluster_lo": 0.205,
+   "cluster_hi": 0.611
+  },
+  {
+   "cohort": "laboratory",
+   "K": 3,
+   "strategy": "parallax_causal",
+   "n": 51,
+   "spearman": 0.421,
+   "p": 0.0020956392282216814,
+   "cluster_lo": 0.2,
+   "cluster_hi": 0.607
+  },
+  {
+   "cohort": "laboratory",
+   "K": 3,
+   "strategy": "coverage",
+   "n": 41,
+   "spearman": 0.123,
+   "p": 0.4442544619076674,
+   "cluster_lo": -0.196,
+   "cluster_hi": 0.433
+  },
+  {
+   "cohort": "laboratory",
+   "K": 4,
+   "strategy": "uncertainty_causal",
+   "n": 76,
+   "spearman": 0.418,
+   "p": 0.00016911486444959957,
+   "cluster_lo": 0.222,
+   "cluster_hi": 0.598
+  },
+  {
+   "cohort": "laboratory",
+   "K": 4,
+   "strategy": "parallax_causal",
+   "n": 76,
+   "spearman": 0.508,
+   "p": 2.8444736768033627e-06,
+   "cluster_lo": 0.317,
+   "cluster_hi": 0.67
+  },
+  {
+   "cohort": "laboratory",
+   "K": 4,
+   "strategy": "coverage",
+   "n": 78,
+   "spearman": 0.238,
+   "p": 0.0359396618798787,
+   "cluster_lo": 0.087,
+   "cluster_hi": 0.402
+  },
+  {
+   "cohort": "laboratory",
+   "K": 5,
+   "strategy": "uncertainty_causal",
+   "n": 82,
+   "spearman": 0.484,
+   "p": 4.134842894668543e-06,
+   "cluster_lo": 0.289,
+   "cluster_hi": 0.665
+  },
+  {
+   "cohort": "laboratory",
+   "K": 5,
+   "strategy": "parallax_causal",
+   "n": 82,
+   "spearman": 0.544,
+   "p": 1.268197069922638e-07,
+   "cluster_lo": 0.391,
+   "cluster_hi": 0.683
+  },
+  {
+   "cohort": "laboratory",
+   "K": 5,
+   "strategy": "coverage",
+   "n": 88,
+   "spearman": 0.336,
+   "p": 0.0013573489480995622,
+   "cluster_lo": 0.148,
+   "cluster_hi": 0.497
+  },
+  {
+   "cohort": "laboratory",
+   "K": 6,
+   "strategy": "uncertainty_causal",
+   "n": 88,
+   "spearman": 0.446,
+   "p": 1.329427893446084e-05,
+   "cluster_lo": 0.249,
+   "cluster_hi": 0.613
+  },
+  {
+   "cohort": "laboratory",
+   "K": 6,
+   "strategy": "parallax_causal",
+   "n": 88,
+   "spearman": 0.542,
+   "p": 4.9048829136101446e-08,
+   "cluster_lo": 0.37,
+   "cluster_hi": 0.694
+  },
+  {
+   "cohort": "laboratory",
+   "K": 6,
+   "strategy": "coverage",
+   "n": 89,
+   "spearman": 0.324,
+   "p": 0.0019432733089633596,
+   "cluster_lo": 0.142,
+   "cluster_hi": 0.499
+  },
+  {
+   "cohort": "laboratory",
+   "K": 7,
+   "strategy": "uncertainty_causal",
+   "n": 91,
+   "spearman": 0.382,
+   "p": 0.00018830620672553373,
+   "cluster_lo": 0.154,
+   "cluster_hi": 0.583
+  },
+  {
+   "cohort": "laboratory",
+   "K": 7,
+   "strategy": "parallax_causal",
+   "n": 91,
+   "spearman": 0.509,
+   "p": 2.5995828315651546e-07,
+   "cluster_lo": 0.297,
+   "cluster_hi": 0.678
+  },
+  {
+   "cohort": "laboratory",
+   "K": 7,
+   "strategy": "coverage",
+   "n": 90,
+   "spearman": 0.305,
+   "p": 0.0034912745984565135,
+   "cluster_lo": 0.136,
+   "cluster_hi": 0.468
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 2,
+   "strategy": "uncertainty_causal",
+   "n": 8,
+   "spearman": 0.071,
+   "p": 0.8665262706759088,
+   "cluster_lo": -0.623,
+   "cluster_hi": 1.0
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 2,
+   "strategy": "parallax_causal",
+   "n": 8,
+   "spearman": 0.071,
+   "p": 0.8665262706759088,
+   "cluster_lo": -0.6,
+   "cluster_hi": 1.0
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 3,
+   "strategy": "uncertainty_causal",
+   "n": 24,
+   "spearman": 0.244,
+   "p": 0.24985580217173992,
+   "cluster_lo": -0.22,
+   "cluster_hi": 0.669
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 3,
+   "strategy": "parallax_causal",
+   "n": 24,
+   "spearman": 0.359,
+   "p": 0.08480057608167488,
+   "cluster_lo": -0.211,
+   "cluster_hi": 0.748
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 3,
+   "strategy": "coverage",
+   "n": 19,
+   "spearman": 0.1,
+   "p": 0.6837719442525738,
+   "cluster_lo": -0.533,
+   "cluster_hi": 0.575
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 4,
+   "strategy": "uncertainty_causal",
+   "n": 43,
+   "spearman": 0.07,
+   "p": 0.6566398940082536,
+   "cluster_lo": -0.158,
+   "cluster_hi": 0.285
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 4,
+   "strategy": "parallax_causal",
+   "n": 43,
+   "spearman": 0.212,
+   "p": 0.17321854681220827,
+   "cluster_lo": -0.067,
+   "cluster_hi": 0.486
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 4,
+   "strategy": "coverage",
+   "n": 40,
+   "spearman": -0.154,
+   "p": 0.3414403304027978,
+   "cluster_lo": -0.454,
+   "cluster_hi": 0.094
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 5,
+   "strategy": "uncertainty_causal",
+   "n": 46,
+   "spearman": 0.162,
+   "p": 0.2822344379715528,
+   "cluster_lo": -0.049,
+   "cluster_hi": 0.335
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 5,
+   "strategy": "parallax_causal",
+   "n": 46,
+   "spearman": 0.061,
+   "p": 0.687194865308139,
+   "cluster_lo": -0.183,
+   "cluster_hi": 0.254
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 5,
+   "strategy": "coverage",
+   "n": 43,
+   "spearman": 0.046,
+   "p": 0.7685708333844132,
+   "cluster_lo": -0.376,
+   "cluster_hi": 0.35
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 6,
+   "strategy": "uncertainty_causal",
+   "n": 48,
+   "spearman": 0.373,
+   "p": 0.009027372481693595,
+   "cluster_lo": 0.19,
+   "cluster_hi": 0.556
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 6,
+   "strategy": "parallax_causal",
+   "n": 48,
+   "spearman": 0.247,
+   "p": 0.09089817640185169,
+   "cluster_lo": 0.075,
+   "cluster_hi": 0.429
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 6,
+   "strategy": "coverage",
+   "n": 48,
+   "spearman": 0.29,
+   "p": 0.04585883778257926,
+   "cluster_lo": -0.049,
+   "cluster_hi": 0.485
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 7,
+   "strategy": "uncertainty_causal",
+   "n": 53,
+   "spearman": 0.376,
+   "p": 0.005516606483678338,
+   "cluster_lo": 0.21,
+   "cluster_hi": 0.541
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 7,
+   "strategy": "parallax_causal",
+   "n": 53,
+   "spearman": 0.316,
+   "p": 0.021163761484960485,
+   "cluster_lo": 0.146,
+   "cluster_hi": 0.453
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 7,
+   "strategy": "coverage",
+   "n": 51,
+   "spearman": 0.044,
+   "p": 0.760454394367696,
+   "cluster_lo": -0.202,
+   "cluster_hi": 0.264
+  }
+ ],
+ "pooled_K4_7": [
+  {
+   "cohort": "laboratory",
+   "strategy": "uncertainty_causal",
+   "n": 337,
+   "spearman": 0.426,
+   "p": 2.916773669417287e-16
+  },
+  {
+   "cohort": "laboratory",
+   "strategy": "parallax_causal",
+   "n": 337,
+   "spearman": 0.525,
+   "p": 3.018880577038677e-25
+  },
+  {
+   "cohort": "laboratory",
+   "strategy": "coverage",
+   "n": 345,
+   "spearman": 0.292,
+   "p": 3.4688879494291216e-08
+  },
+  {
+   "cohort": "greenhouse",
+   "strategy": "uncertainty_causal",
+   "n": 190,
+   "spearman": 0.28,
+   "p": 9.030108044903365e-05
+  },
+  {
+   "cohort": "greenhouse",
+   "strategy": "parallax_causal",
+   "n": 190,
+   "spearman": 0.216,
+   "p": 0.0027907632191991735
+  },
+  {
+   "cohort": "greenhouse",
+   "strategy": "coverage",
+   "n": 182,
+   "spearman": 0.085,
+   "p": 0.25371898943802507
+  }
+ ],
+ "effect_size": [
+  {
+   "cohort": "laboratory",
+   "K": 3,
+   "n_common": 51,
+   "n_identical_ci": 48,
+   "median_ratio_pct": 0.0,
+   "paired_pct_p25": 0.0,
+   "paired_pct_median": 0.0,
+   "paired_pct_p75": 0.0,
+   "hodges_lehmann_mm": 0.0,
+   "median_parallax_ci_mm": 8.02,
+   "wilcoxon_p": 0.5929800980174267,
+   "rank_biserial": -0.33
+  },
+  {
+   "cohort": "laboratory",
+   "K": 4,
+   "n_common": 76,
+   "n_identical_ci": 36,
+   "median_ratio_pct": 2.7,
+   "paired_pct_p25": 0.0,
+   "paired_pct_median": 0.0,
+   "paired_pct_p75": 2.8,
+   "hodges_lehmann_mm": 0.0,
+   "median_parallax_ci_mm": 10.21,
+   "wilcoxon_p": 0.08412704582536285,
+   "rank_biserial": 0.31
+  },
+  {
+   "cohort": "laboratory",
+   "K": 5,
+   "n_common": 82,
+   "n_identical_ci": 17,
+   "median_ratio_pct": 17.8,
+   "paired_pct_p25": -0.9,
+   "paired_pct_median": 0.0,
+   "paired_pct_p75": 22.5,
+   "hodges_lehmann_mm": 0.38,
+   "median_parallax_ci_mm": 9.83,
+   "wilcoxon_p": 0.004708035686410514,
+   "rank_biserial": 0.4
+  },
+  {
+   "cohort": "laboratory",
+   "K": 6,
+   "n_common": 88,
+   "n_identical_ci": 15,
+   "median_ratio_pct": 13.5,
+   "paired_pct_p25": -0.1,
+   "paired_pct_median": 0.5,
+   "paired_pct_p75": 21.0,
+   "hodges_lehmann_mm": 0.6,
+   "median_parallax_ci_mm": 9.69,
+   "wilcoxon_p": 0.0005442634635296543,
+   "rank_biserial": 0.47
+  },
+  {
+   "cohort": "laboratory",
+   "K": 7,
+   "n_common": 91,
+   "n_identical_ci": 12,
+   "median_ratio_pct": 20.8,
+   "paired_pct_p25": -2.0,
+   "paired_pct_median": 0.7,
+   "paired_pct_p75": 27.2,
+   "hodges_lehmann_mm": 0.39,
+   "median_parallax_ci_mm": 8.42,
+   "wilcoxon_p": 0.006730672094540958,
+   "rank_biserial": 0.35
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 3,
+   "n_common": 24,
+   "n_identical_ci": 18,
+   "median_ratio_pct": 0.0,
+   "paired_pct_p25": -0.1,
+   "paired_pct_median": 0.0,
+   "paired_pct_p75": 0.0,
+   "hodges_lehmann_mm": 0.0,
+   "median_parallax_ci_mm": 8.62,
+   "wilcoxon_p": 0.027707849358079864,
+   "rank_biserial": -1.0
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 4,
+   "n_common": 43,
+   "n_identical_ci": 22,
+   "median_ratio_pct": 8.3,
+   "paired_pct_p25": 0.0,
+   "paired_pct_median": 0.0,
+   "paired_pct_p75": 5.0,
+   "hodges_lehmann_mm": 0.0,
+   "median_parallax_ci_mm": 8.63,
+   "wilcoxon_p": 0.6893679346514224,
+   "rank_biserial": 0.1
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 5,
+   "n_common": 46,
+   "n_identical_ci": 6,
+   "median_ratio_pct": 20.3,
+   "paired_pct_p25": -0.4,
+   "paired_pct_median": 2.8,
+   "paired_pct_p75": 19.7,
+   "hodges_lehmann_mm": 0.46,
+   "median_parallax_ci_mm": 7.91,
+   "wilcoxon_p": 0.027496390775169653,
+   "rank_biserial": 0.4
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 6,
+   "n_common": 48,
+   "n_identical_ci": 4,
+   "median_ratio_pct": 18.1,
+   "paired_pct_p25": -5.1,
+   "paired_pct_median": 2.1,
+   "paired_pct_p75": 27.9,
+   "hodges_lehmann_mm": 0.61,
+   "median_parallax_ci_mm": 6.5,
+   "wilcoxon_p": 0.022173815097649093,
+   "rank_biserial": 0.4
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 7,
+   "n_common": 53,
+   "n_identical_ci": 7,
+   "median_ratio_pct": 8.4,
+   "paired_pct_p25": -2.1,
+   "paired_pct_median": 2.8,
+   "paired_pct_p75": 20.1,
+   "hodges_lehmann_mm": 0.38,
+   "median_parallax_ci_mm": 6.38,
+   "wilcoxon_p": 0.0415917337220019,
+   "rank_biserial": 0.35
+  }
+ ],
+ "paired_dci_derr": [
+  {
+   "cohort": "laboratory",
+   "K": 3,
+   "n": 51,
+   "spearman": -0.36,
+   "p": 0.009427115537785954,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": -0.03,
+   "n_err_gt10_ours": 1,
+   "n_err_gt10_parallax": 1
+  },
+  {
+   "cohort": "laboratory",
+   "K": 4,
+   "n": 76,
+   "spearman": 0.348,
+   "p": 0.0020854322076911147,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": 0.07,
+   "n_err_gt10_ours": 10,
+   "n_err_gt10_parallax": 10
+  },
+  {
+   "cohort": "laboratory",
+   "K": 5,
+   "n": 82,
+   "spearman": 0.053,
+   "p": 0.6351259628351303,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": 0.73,
+   "n_err_gt10_ours": 11,
+   "n_err_gt10_parallax": 14
+  },
+  {
+   "cohort": "laboratory",
+   "K": 6,
+   "n": 88,
+   "spearman": 0.305,
+   "p": 0.0038965866068242008,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": 1.29,
+   "n_err_gt10_ours": 10,
+   "n_err_gt10_parallax": 13
+  },
+  {
+   "cohort": "laboratory",
+   "K": 7,
+   "n": 91,
+   "spearman": 0.21,
+   "p": 0.04585836265751419,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": 3.38,
+   "n_err_gt10_ours": 7,
+   "n_err_gt10_parallax": 11
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 3,
+   "n": 24,
+   "spearman": 0.632,
+   "p": 0.0009263250166053499,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": -0.38,
+   "n_err_gt10_ours": 2,
+   "n_err_gt10_parallax": 2
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 4,
+   "n": 43,
+   "spearman": 0.248,
+   "p": 0.10860971797507296,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": 0.12,
+   "n_err_gt10_ours": 2,
+   "n_err_gt10_parallax": 4
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 5,
+   "n": 46,
+   "spearman": 0.122,
+   "p": 0.41781857538589495,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": 0.27,
+   "n_err_gt10_ours": 2,
+   "n_err_gt10_parallax": 3
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 6,
+   "n": 48,
+   "spearman": 0.136,
+   "p": 0.35828853974685954,
+   "median_derr_mm": -0.03,
+   "mean_derr_mm": -0.11,
+   "n_err_gt10_ours": 2,
+   "n_err_gt10_parallax": 3
+  },
+  {
+   "cohort": "greenhouse",
+   "K": 7,
+   "n": 53,
+   "spearman": 0.166,
+   "p": 0.23487462624286276,
+   "median_derr_mm": 0.0,
+   "mean_derr_mm": 0.13,
+   "n_err_gt10_ours": 3,
+   "n_err_gt10_parallax": 3
+  }
+ ]
+}

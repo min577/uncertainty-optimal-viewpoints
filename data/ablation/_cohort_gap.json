@@ -1,0 +1,1178 @@
+[
+ {
+  "plant": "plant01",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 11,
+  "ci_mm": 4.556664966133255
+ },
+ {
+  "plant": "plant01",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 9,
+  "ci_mm": 5.703057591240743
+ },
+ {
+  "plant": "plant01",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 9,
+  "ci_mm": 3.4235564299600014
+ },
+ {
+  "plant": "plant01",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 12,
+  "ci_mm": 4.560312692013532
+ },
+ {
+  "plant": "plant01",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 6,
+  "ci_mm": 6.677612248874894
+ },
+ {
+  "plant": "plant02",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 21,
+  "ci_mm": 2.2604563341214146
+ },
+ {
+  "plant": "plant02",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 19,
+  "ci_mm": 2.9364227979948296
+ },
+ {
+  "plant": "plant02",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 8,
+  "ci_mm": 7.565525758506908
+ },
+ {
+  "plant": "plant02",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 19,
+  "ci_mm": 2.912639342913568
+ },
+ {
+  "plant": "plant03",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 6,
+  "ci_mm": 8.285951837103823
+ },
+ {
+  "plant": "plant03",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 4,
+  "n_junc": 10,
+  "ci_mm": 9.902343874985721
+ },
+ {
+  "plant": "plant03",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 10,
+  "ci_mm": 6.130366683468772
+ },
+ {
+  "plant": "plant03",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 9,
+  "ci_mm": 5.337131077386893
+ },
+ {
+  "plant": "plant03",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 14,
+  "ci_mm": 2.517489212762296
+ },
+ {
+  "plant": "plant04",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 13,
+  "n_junc": 8,
+  "ci_mm": 4.002717748430086
+ },
+ {
+  "plant": "plant04",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 6,
+  "n_junc": 17,
+  "ci_mm": 3.827345625608686
+ },
+ {
+  "plant": "plant04",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 5,
+  "ci_mm": 5.459393133616416
+ },
+ {
+  "plant": "plant05",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 8,
+  "ci_mm": 4.554446597425994
+ },
+ {
+  "plant": "plant05",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 5,
+  "n_junc": 20,
+  "ci_mm": 5.683065862930963
+ },
+ {
+  "plant": "plant05",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 14,
+  "ci_mm": 4.002595174941234
+ },
+ {
+  "plant": "plant05",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 22,
+  "ci_mm": 2.8998559556718106
+ },
+ {
+  "plant": "plant05",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 22,
+  "ci_mm": 5.200397840461747
+ },
+ {
+  "plant": "plant06",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 12,
+  "n_junc": 22,
+  "ci_mm": 4.1909940299585315
+ },
+ {
+  "plant": "plant06",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 11,
+  "n_junc": 24,
+  "ci_mm": 2.3931339628436064
+ },
+ {
+  "plant": "plant06",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 12,
+  "n_junc": 14,
+  "ci_mm": 6.34527771802162
+ },
+ {
+  "plant": "plant06",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 11,
+  "ci_mm": 5.059985943782237
+ },
+ {
+  "plant": "plant06",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 19,
+  "ci_mm": 2.9512077974363677
+ },
+ {
+  "plant": "plant07",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 5,
+  "n_junc": 16,
+  "ci_mm": 6.427318561762384
+ },
+ {
+  "plant": "plant07",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 4,
+  "n_junc": 16,
+  "ci_mm": 12.251257305722184
+ },
+ {
+  "plant": "plant07",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 5,
+  "n_junc": 18,
+  "ci_mm": 7.063800425752827
+ },
+ {
+  "plant": "plant08",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 13,
+  "ci_mm": 5.51228915357315
+ },
+ {
+  "plant": "plant08",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 16,
+  "ci_mm": 3.7466293646687348
+ },
+ {
+  "plant": "plant08",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 22,
+  "ci_mm": 4.302411811959047
+ },
+ {
+  "plant": "plant09",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 12,
+  "n_junc": 8,
+  "ci_mm": 3.888975703302009
+ },
+ {
+  "plant": "plant09",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 14,
+  "n_junc": 19,
+  "ci_mm": 3.1412089264864846
+ },
+ {
+  "plant": "plant09",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 16,
+  "ci_mm": 4.16469343336432
+ },
+ {
+  "plant": "plant09",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 9,
+  "ci_mm": 8.086158412790496
+ },
+ {
+  "plant": "plant09",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 17,
+  "ci_mm": 3.3756678122713026
+ },
+ {
+  "plant": "plant09",
+  "petiole": "6",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 12,
+  "ci_mm": 6.034610743660252
+ },
+ {
+  "plant": "plant10",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 17,
+  "ci_mm": 4.757628805944947
+ },
+ {
+  "plant": "plant10",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 6,
+  "n_junc": 15,
+  "ci_mm": 3.4316745153382158
+ },
+ {
+  "plant": "plant10",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 15,
+  "ci_mm": 4.1091037995199144
+ },
+ {
+  "plant": "plant10",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 6,
+  "n_junc": 12,
+  "ci_mm": 3.3219708036849127
+ },
+ {
+  "plant": "plant10",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 12,
+  "n_junc": 14,
+  "ci_mm": 2.9884977294275075
+ },
+ {
+  "plant": "plant10",
+  "petiole": "6",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 13,
+  "ci_mm": 4.805069070148459
+ },
+ {
+  "plant": "plant10",
+  "petiole": "7",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 6,
+  "ci_mm": 6.485342749481347
+ },
+ {
+  "plant": "plant11",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 20,
+  "ci_mm": 3.232500142362859
+ },
+ {
+  "plant": "plant11",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 11,
+  "n_junc": 3,
+  "ci_mm": 37.95194559104202
+ },
+ {
+  "plant": "plant11",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 15,
+  "n_junc": 25,
+  "ci_mm": 2.0779688227898205
+ },
+ {
+  "plant": "plant11",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 12,
+  "n_junc": 13,
+  "ci_mm": 4.659322196561604
+ },
+ {
+  "plant": "plant11",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 11,
+  "n_junc": 14,
+  "ci_mm": 6.722532899163056
+ },
+ {
+  "plant": "plant11",
+  "petiole": "6",
+  "n_views": 27,
+  "n_crown": 6,
+  "n_junc": 3,
+  "ci_mm": 27.400152964531525
+ },
+ {
+  "plant": "plant11",
+  "petiole": "7",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 4,
+  "ci_mm": 12.507406671810585
+ },
+ {
+  "plant": "plant12",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 19,
+  "ci_mm": 3.3419577919936785
+ },
+ {
+  "plant": "plant12",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 14,
+  "n_junc": 20,
+  "ci_mm": 1.6674021428652033
+ },
+ {
+  "plant": "plant12",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 13,
+  "n_junc": 8,
+  "ci_mm": 4.7849360796339155
+ },
+ {
+  "plant": "plant13",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 19,
+  "ci_mm": 3.744745899861158
+ },
+ {
+  "plant": "plant13",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 14,
+  "ci_mm": 4.686610339873333
+ },
+ {
+  "plant": "plant13",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 14,
+  "n_junc": 22,
+  "ci_mm": 2.482923582766695
+ },
+ {
+  "plant": "plant13",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 11,
+  "n_junc": 8,
+  "ci_mm": 5.360020265941515
+ },
+ {
+  "plant": "plant14",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 18,
+  "ci_mm": 3.2920365302062677
+ },
+ {
+  "plant": "plant14",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 21,
+  "ci_mm": 2.9778335326989094
+ },
+ {
+  "plant": "plant14",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 15,
+  "n_junc": 21,
+  "ci_mm": 2.2633770953851666
+ },
+ {
+  "plant": "plant14",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 15,
+  "n_junc": 20,
+  "ci_mm": 2.2551957813947965
+ },
+ {
+  "plant": "plant15",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 25,
+  "ci_mm": 3.6658636636696116
+ },
+ {
+  "plant": "plant15",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 23,
+  "ci_mm": 2.8322690486568973
+ },
+ {
+  "plant": "plant15",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 14,
+  "ci_mm": 5.408418659861084
+ },
+ {
+  "plant": "plant15",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 25,
+  "ci_mm": 2.3824672553712034
+ },
+ {
+  "plant": "plant15",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 11,
+  "ci_mm": 6.129172219138546
+ },
+ {
+  "plant": "plant16",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 12,
+  "n_junc": 19,
+  "ci_mm": 3.04839018916055
+ },
+ {
+  "plant": "plant16",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 9,
+  "ci_mm": 4.734943279713178
+ },
+ {
+  "plant": "plant16",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 12,
+  "ci_mm": 6.079127419777393
+ },
+ {
+  "plant": "plant17",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 18,
+  "ci_mm": 4.022079481102921
+ },
+ {
+  "plant": "plant17",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 16,
+  "ci_mm": 4.6650528031194725
+ },
+ {
+  "plant": "plant17",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 6,
+  "ci_mm": 6.672691560980596
+ },
+ {
+  "plant": "plant17",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 20,
+  "ci_mm": 4.34456679388866
+ },
+ {
+  "plant": "plant18",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 21,
+  "ci_mm": 3.941161797400305
+ },
+ {
+  "plant": "plant18",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 25,
+  "ci_mm": 3.499135507333378
+ },
+ {
+  "plant": "plant18",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 25,
+  "ci_mm": 3.5809288284462326
+ },
+ {
+  "plant": "plant18",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 17,
+  "ci_mm": 2.1603229208860455
+ },
+ {
+  "plant": "plant18",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 10,
+  "ci_mm": 3.51279468804551
+ },
+ {
+  "plant": "plant18",
+  "petiole": "6",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 11,
+  "ci_mm": 5.037818582795943
+ },
+ {
+  "plant": "plant19",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 15,
+  "n_junc": 15,
+  "ci_mm": 3.188368609639525
+ },
+ {
+  "plant": "plant19",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 20,
+  "n_junc": 25,
+  "ci_mm": 1.7924384325255858
+ },
+ {
+  "plant": "plant19",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 8,
+  "n_junc": 15,
+  "ci_mm": 4.386410943818035
+ },
+ {
+  "plant": "plant19",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 15,
+  "n_junc": 24,
+  "ci_mm": 1.8479006395231536
+ },
+ {
+  "plant": "plant19",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 16,
+  "n_junc": 12,
+  "ci_mm": 2.743737836081479
+ },
+ {
+  "plant": "plant20",
+  "petiole": "1",
+  "n_views": 27,
+  "n_crown": 11,
+  "n_junc": 25,
+  "ci_mm": 3.0251715914575428
+ },
+ {
+  "plant": "plant20",
+  "petiole": "2",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 16,
+  "ci_mm": 2.682796825511261
+ },
+ {
+  "plant": "plant20",
+  "petiole": "3",
+  "n_views": 27,
+  "n_crown": 7,
+  "n_junc": 14,
+  "ci_mm": 4.258439985203097
+ },
+ {
+  "plant": "plant20",
+  "petiole": "4",
+  "n_views": 27,
+  "n_crown": 9,
+  "n_junc": 10,
+  "ci_mm": 8.586304821250067
+ },
+ {
+  "plant": "plant20",
+  "petiole": "5",
+  "n_views": 27,
+  "n_crown": 10,
+  "n_junc": 20,
+  "ci_mm": 2.6846974616650954
+ },
+ {
+  "plant": "gh_p10",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 9,
+  "n_junc": 9,
+  "ci_mm": 7.0499973490077465
+ },
+ {
+  "plant": "gh_p10",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 8,
+  "n_junc": 10,
+  "ci_mm": 9.819143443980966
+ },
+ {
+  "plant": "gh_p10",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 10,
+  "n_junc": 8,
+  "ci_mm": 6.645461546665182
+ },
+ {
+  "plant": "gh_p11",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 18,
+  "n_junc": 10,
+  "ci_mm": 3.023134701130701
+ },
+ {
+  "plant": "gh_p11",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 14,
+  "n_junc": 14,
+  "ci_mm": 3.09908404639733
+ },
+ {
+  "plant": "gh_p11",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 13,
+  "n_junc": 12,
+  "ci_mm": 2.8233264374633293
+ },
+ {
+  "plant": "gh_p11",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 15,
+  "n_junc": 16,
+  "ci_mm": 3.7154285406477072
+ },
+ {
+  "plant": "gh_p12",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 14,
+  "n_junc": 15,
+  "ci_mm": 1.4962937532454959
+ },
+ {
+  "plant": "gh_p12",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 12,
+  "n_junc": 16,
+  "ci_mm": 2.4177907113496673
+ },
+ {
+  "plant": "gh_p12",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 19,
+  "n_junc": 12,
+  "ci_mm": 2.459839490004441
+ },
+ {
+  "plant": "gh_p12",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 19,
+  "n_junc": 15,
+  "ci_mm": 2.151595250014495
+ },
+ {
+  "plant": "gh_p13",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 16,
+  "n_junc": 6,
+  "ci_mm": 4.85636655766897
+ },
+ {
+  "plant": "gh_p13",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 15,
+  "n_junc": 13,
+  "ci_mm": 2.894946773149016
+ },
+ {
+  "plant": "gh_p13",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 21,
+  "n_junc": 13,
+  "ci_mm": 2.2049116126817268
+ },
+ {
+  "plant": "gh_p13",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 24,
+  "n_junc": 7,
+  "ci_mm": 3.9069836063727905
+ },
+ {
+  "plant": "gh_p14",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 20,
+  "n_junc": 10,
+  "ci_mm": 2.515951305699531
+ },
+ {
+  "plant": "gh_p14",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 23,
+  "n_junc": 22,
+  "ci_mm": 0.8992486224322391
+ },
+ {
+  "plant": "gh_p14",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 24,
+  "n_junc": 18,
+  "ci_mm": 1.2625594139072334
+ },
+ {
+  "plant": "gh_p14",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 24,
+  "n_junc": 15,
+  "ci_mm": 1.9369439232523433
+ },
+ {
+  "plant": "gh_p15",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 16,
+  "n_junc": 10,
+  "ci_mm": 4.6919717172961555
+ },
+ {
+  "plant": "gh_p15",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 9,
+  "n_junc": 9,
+  "ci_mm": 2.742147907526153
+ },
+ {
+  "plant": "gh_p15",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 9,
+  "n_junc": 4,
+  "ci_mm": 3.837452994760092
+ },
+ {
+  "plant": "gh_p2",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 17,
+  "n_junc": 12,
+  "ci_mm": 3.5554334495298434
+ },
+ {
+  "plant": "gh_p2",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 19,
+  "n_junc": 8,
+  "ci_mm": 3.85941619601099
+ },
+ {
+  "plant": "gh_p2",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 16,
+  "n_junc": 13,
+  "ci_mm": 5.304307161338201
+ },
+ {
+  "plant": "gh_p2",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 17,
+  "n_junc": 16,
+  "ci_mm": 3.9007870233158286
+ },
+ {
+  "plant": "gh_p2",
+  "petiole": "5",
+  "n_views": 31,
+  "n_crown": 15,
+  "n_junc": 16,
+  "ci_mm": 3.4807004510003168
+ },
+ {
+  "plant": "gh_p3",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 18,
+  "n_junc": 8,
+  "ci_mm": 5.163212302337925
+ },
+ {
+  "plant": "gh_p3",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 16,
+  "n_junc": 14,
+  "ci_mm": 5.084351639820554
+ },
+ {
+  "plant": "gh_p3",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 17,
+  "n_junc": 8,
+  "ci_mm": 4.373068493026821
+ },
+ {
+  "plant": "gh_p3",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 15,
+  "n_junc": 4,
+  "ci_mm": 5.973126267148416
+ },
+ {
+  "plant": "gh_p4",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 13,
+  "n_junc": 5,
+  "ci_mm": 7.128292566291368
+ },
+ {
+  "plant": "gh_p4",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 14,
+  "n_junc": 7,
+  "ci_mm": 4.889407189975827
+ },
+ {
+  "plant": "gh_p5",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 20,
+  "n_junc": 10,
+  "ci_mm": 3.7611019937550623
+ },
+ {
+  "plant": "gh_p5",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 22,
+  "n_junc": 17,
+  "ci_mm": 2.0756273518662454
+ },
+ {
+  "plant": "gh_p5",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 20,
+  "n_junc": 19,
+  "ci_mm": 2.0498178114284684
+ },
+ {
+  "plant": "gh_p5",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 16,
+  "n_junc": 14,
+  "ci_mm": 2.4835994036306204
+ },
+ {
+  "plant": "gh_p5",
+  "petiole": "5",
+  "n_views": 31,
+  "n_crown": 17,
+  "n_junc": 14,
+  "ci_mm": 2.466418305541346
+ },
+ {
+  "plant": "gh_p6",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 19,
+  "n_junc": 10,
+  "ci_mm": 3.7183671245601886
+ },
+ {
+  "plant": "gh_p6",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 14,
+  "n_junc": 11,
+  "ci_mm": 3.3966896726641522
+ },
+ {
+  "plant": "gh_p7",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 16,
+  "n_junc": 5,
+  "ci_mm": 3.3973284352393733
+ },
+ {
+  "plant": "gh_p8",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 19,
+  "n_junc": 16,
+  "ci_mm": 2.1878793887436885
+ },
+ {
+  "plant": "gh_p8",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 20,
+  "n_junc": 15,
+  "ci_mm": 2.1862325191659338
+ },
+ {
+  "plant": "gh_p8",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 17,
+  "n_junc": 19,
+  "ci_mm": 1.9958646863232232
+ },
+ {
+  "plant": "gh_p8",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 15,
+  "n_junc": 11,
+  "ci_mm": 2.898934696829855
+ },
+ {
+  "plant": "gh_p8",
+  "petiole": "5",
+  "n_views": 31,
+  "n_crown": 18,
+  "n_junc": 13,
+  "ci_mm": 1.982976945610858
+ },
+ {
+  "plant": "gh_p9",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 19,
+  "n_junc": 14,
+  "ci_mm": 1.9109176296324861
+ },
+ {
+  "plant": "gh_p9",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 11,
+  "n_junc": 16,
+  "ci_mm": 2.7086499624566756
+ },
+ {
+  "plant": "gh_p9",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 17,
+  "n_junc": 16,
+  "ci_mm": 2.523809260983164
+ },
+ {
+  "plant": "gh_p9",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 15,
+  "n_junc": 19,
+  "ci_mm": 2.538008221526084
+ },
+ {
+  "plant": "gh_p9",
+  "petiole": "5",
+  "n_views": 31,
+  "n_crown": 16,
+  "n_junc": 21,
+  "ci_mm": 2.185089318524369
+ },
+ {
+  "plant": "gh_p1",
+  "petiole": "1",
+  "n_views": 31,
+  "n_crown": 17,
+  "n_junc": 14,
+  "ci_mm": 4.150359849885973
+ },
+ {
+  "plant": "gh_p1",
+  "petiole": "2",
+  "n_views": 31,
+  "n_crown": 19,
+  "n_junc": 7,
+  "ci_mm": 3.7425084138146545
+ },
+ {
+  "plant": "gh_p1",
+  "petiole": "3",
+  "n_views": 31,
+  "n_crown": 20,
+  "n_junc": 12,
+  "ci_mm": 2.4771270084608474
+ },
+ {
+  "plant": "gh_p1",
+  "petiole": "4",
+  "n_views": 31,
+  "n_crown": 18,
+  "n_junc": 7,
+  "ci_mm": 8.80449153522774
+ }
+]

@@ -11,7 +11,7 @@ from __future__ import annotations
 import csv
 from pathlib import Path
 
-from vision.fig_levels5 import levels, COHORTS, STRATS, TAU
+from vision.fig_levels5_causal import levels, COHORTS, STRATS, TAU
 from vision.fig_ablation_forest import ceiling
 
 ABL = Path("data/ablation")

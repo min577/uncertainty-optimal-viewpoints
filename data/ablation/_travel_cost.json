@@ -1,0 +1,26 @@
+{
+  "Laboratory": {
+    "plants": 20,
+    "petioles": 92,
+    "mean_sweep_m": 2.85,
+    "mean_ours_m": 1.5,
+    "mean_coverage_m": 1.43,
+    "ours_pct_of_sweep": 52.7,
+    "coverage_pct_of_sweep": 50.1,
+    "ours_vs_coverage_pct": 5.2,
+    "mean_poses_ours": 10.1,
+    "mean_poses_coverage": 9.1
+  },
+  "Greenhouse": {
+    "plants": 15,
+    "petioles": 55,
+    "mean_sweep_m": 4.4,
+    "mean_ours_m": 2.12,
+    "mean_coverage_m": 1.82,
+    "ours_pct_of_sweep": 48.1,
+    "coverage_pct_of_sweep": 41.4,
+    "ours_vs_coverage_pct": 16.3,
+    "mean_poses_ours": 10.0,
+    "mean_poses_coverage": 9.2
+  }
+}

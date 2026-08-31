@@ -1,0 +1,16 @@
+{
+  "Laboratory": {
+    "n": 86,
+    "r_all": 32.9,
+    "r_accepted": 2.95,
+    "n_accepted": 28,
+    "median_abs": 1.89
+  },
+  "Greenhouse": {
+    "n": 54,
+    "r_all": 6.4,
+    "r_accepted": 6.26,
+    "n_accepted": 29,
+    "median_abs": 1.45
+  }
+}

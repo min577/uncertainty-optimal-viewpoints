@@ -105,17 +105,23 @@ def _figure(cover, cover_cal, cfac, z, recs):
         matplotlib.use("Agg")
         import matplotlib.pyplot as plt
         from vision import figstyle
-        figstyle.apply(base=15)
-        fig, ax = plt.subplots(1, 2, figsize=(11.0, 4.6))
+        # Authored close to the printed page width so the figure is not scaled down: three
+        # panels in one row had to shrink to 0.39x on the page, making the text a third the
+        # size of Fig. S1's. Two on top, one spanning the bottom, keeps it near 1.0x.
+        figstyle.apply(base=12)
+        fig = plt.figure(figsize=(6.8, 6.6))
+        gs = fig.add_gridspec(2, 2)
+        ax = [fig.add_subplot(gs[0, 0]), fig.add_subplot(gs[0, 1]), fig.add_subplot(gs[1, :])]
         # (a) reliability curve
         xs = [p * 100 for p in LEVELS]
-        ax[0].plot([0, 100], [0, 100], ls=(0, (4, 3)), color="#9a9a9a", lw=1.2, label="ideal")
-        ax[0].plot(xs, [cover[p] * 100 for p in LEVELS], "-o", color=figstyle.OCHRE, lw=2.2, ms=8,
-                   mec="white", label="raw predicted CI")
-        ax[0].plot(xs, [cover_cal[p] * 100 for p in LEVELS], "-s", color=figstyle.NAVY, lw=2.2, ms=8,
-                   mec="white", label=f"recalibrated (×{cfac:.1f})")
-        ax[0].set_xlabel("Nominal coverage (%)"); ax[0].set_ylabel("Empirical coverage (%)")
-        ax[0].set_title("(a) CI reliability"); ax[0].set_xlim(45, 100); ax[0].set_ylim(30, 106)
+        ax[0].plot([0, 100], [0, 100], ls=(0, (4, 3)), color="black", lw=1.0, label="ideal")
+        ax[0].plot(xs, [cover[p] * 100 for p in LEVELS], "-o", color="black", lw=1.8, ms=9,
+                   mfc="none", mec="black", mew=1.4, label="raw predicted CI")
+        ax[0].plot(xs, [cover_cal[p] * 100 for p in LEVELS], "-s", color="red", lw=1.8, ms=9,
+                   mfc="none", mec="red", mew=1.4, label=f"recalibrated (×{cfac:.1f})")
+        ax[0].set_xlabel("Nominal coverage (%)", fontweight="bold")
+        ax[0].set_ylabel("Empirical coverage (%)", fontweight="bold")
+        ax[0].set_title("(a) CI reliability"); ax[0].set_xlim(45, 100); ax[0].set_ylim(30, 122)
         figstyle.legend(ax[0], loc="upper left")
         # (b) z histogram vs N(0,1)
         ax[1].hist(z, bins=12, density=True, color="white", edgecolor="black", linewidth=1.1)
@@ -123,10 +129,36 @@ def _figure(cover, cover_cal, cfac, z, recs):
         ax[1].plot(xx, np.exp(-xx**2 / 2) / np.sqrt(2 * np.pi), color="red", lw=1.8,
                    label="$\\mathcal{N}(0,1)$")
         ax[1].axvline(0, color="black", lw=0.9, ls=(0, (3, 3)))
-        ax[1].set_xlabel("Standardized residual  $z=(L-\\mathrm{GT})/\\sigma$")
+        ax[1].set_xlabel("Standardized residual  $z=(L-\\mathrm{GT})/\\sigma$", fontweight="bold")
         ax[1].set_ylabel("Density", fontweight="bold")
         ax[1].set_title(f"(b) z: mean {z.mean():+.2f}, std {z.std(ddof=1):.2f}")
         figstyle.legend(ax[1], loc="upper right")
+        # (c) uncertainty decomposition, read from the stored per-petiole CSV so this panel
+        # never re-runs the Monte-Carlo. Keeping it in the same row as (a) and (b) means the
+        # figure needs no stacking, which is what made the block widths disagree before.
+        import csv as _csv, statistics as _st
+        dcsv = ABL / "_ci_decomp.csv"
+        if dcsv.exists():
+            rows = list(_csv.DictReader(open(dcsv, encoding="utf-8")))
+            comps = ["click", "pose_trans", "pose_rot"]
+            labs = ["Click\nannotation", "Pose\ntranslation", "Pose\nrotation"]
+            vals = [_st.mean(float(r[c]) for r in rows) for c in comps]
+            full = _st.mean(float(r["full"]) for r in rows)
+            ax[2].bar(range(3), vals, color="white", edgecolor="black", lw=1.3, width=0.62)
+            for i, v in enumerate(vals):
+                ax[2].annotate(f"{v:.1f}", (i, v), textcoords="offset points", xytext=(0, 3),
+                               ha="center", fontsize=10)
+            ax[2].axhline(full, color="red", ls=(0, (5, 3)), lw=1.4)
+            ax[2].set_xticks(range(3))
+            ax[2].set_xticklabels(labs, fontweight="bold")
+            ax[2].set_ylabel("Mean length-CI contribution (mm, p95)", fontweight="bold")
+            ax[2].set_title("(c) Uncertainty decomposition")
+            ax[2].margins(y=0.18)
+            ax[2].annotate(f"Full CI {full:.1f} mm", xy=(0.99, full),
+                           xycoords=("axes fraction", "data"), xytext=(0, 4),
+                           textcoords="offset points", ha="right", va="bottom",
+                           color="red", fontsize=11)
+
         fig.tight_layout()
         fig.savefig(str(ABL / "ci_calibration.png")); fig.savefig(str(ABL / "ci_calibration.pdf"))
         plt.close(fig)

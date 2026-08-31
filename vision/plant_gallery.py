@@ -20,9 +20,17 @@ ABL = Path("data/ablation")
 OUT = ABL / "plant_gallery.png"
 
 
-def _best_view(clicks: dict, n_frames: int) -> int:
-    """Frame index with the most non-null clicked endpoints across all petioles."""
-    best_i, best_c = 0, -1
+def _best_view(clicks: dict, n_frames: int, frames=None) -> int:
+    """Frame that shows the plant best: most clicked endpoints, but preferring a LEVEL camera.
+
+    Ranking by click count alone lands on frames whose optical axis is almost vertical (axis_z
+    close to 1.0), i.e. looking straight down into the pot, where the petioles are foreshortened.
+    Among the frames that still see most of the endpoints, take the one whose optical axis is
+    closest to a slight downward tilt (|axis_z| ~ 0.35). A fully horizontal camera goes too
+    far the other way: the plant stops filling the frame and foreground leaves block it.
+    """
+    import numpy as _np
+    counts = []
     for i in range(n_frames):
         c = 0
         for pid in clicks:
@@ -30,9 +38,14 @@ def _best_view(clicks: dict, n_frames: int) -> int:
                 arr = clicks[pid].get(key, [])
                 if i < len(arr) and arr[i]:
                     c += 1
-        if c > best_c:
-            best_i, best_c = i, c
-    return best_i
+        counts.append(c)
+    if not counts:
+        return 0
+    keep = max(counts) * 0.7
+    cand = [i for i, c in enumerate(counts) if c >= keep] or [int(_np.argmax(counts))]
+    if frames:
+        cand.sort(key=lambda i: abs(abs(float(_np.array(frames[i]["transform_matrix"])[2][2])) - 0.35))
+    return cand[0]
 
 
 def _plant_info(pdir: Path):
@@ -40,7 +53,7 @@ def _plant_info(pdir: Path):
     clicks = json.loads((pdir / "mv_clicks.json").read_text(encoding="utf-8"))
     tf = json.loads((pdir / "transforms.json").read_text(encoding="utf-8"))
     frames = tf["frames"]
-    idx = _best_view(clicks, len(frames))
+    idx = _best_view(clicks, len(frames), frames)
     fp = frames[idx]["file_path"]
     img_path = pdir / fp
     if not img_path.exists():                     # fallback: match by basename
@@ -83,8 +96,9 @@ def main():
             ax.text(0.5, 0.5, f"[no image]\n{e}", ha="center", va="center", fontsize=7)
         lo, hi = info["range"]
         num = info["name"].replace("plant", "").lstrip("0") or "0"
-        tag = f"  ·  {info['etio']} etiolated" if info["etio"] else ""
-        ax.set_title(f"Plant {int(num)}  ({info['n']} petioles, {lo:.0f}–{hi:.0f} mm){tag}",
+        # Identify the plant only. Petiole counts, length ranges and etiolation scores are
+        # tabulated in the supplementary tables; repeating them here duplicated the table.
+        ax.set_title(f"Plant {int(num)}",
                      fontsize=10, pad=4)
         ax.set_xticks([]); ax.set_yticks([])
         for s in ax.spines.values():
@@ -92,9 +106,7 @@ def main():
     for ax in axes[n:]:
         ax.axis("off")
 
-    fig.suptitle(f"Supplementary: captured strawberry seedlings "
-                 f"(N = {n} plants, {sum(i['n'] for i in infos)} petioles)",
-                 fontsize=12, y=1.005)
+    # no in-figure title: the supplementary caption names the cohort
     fig.tight_layout()
     fig.savefig(str(OUT)); fig.savefig(str(OUT.with_suffix(".pdf")))
     plt.close(fig)

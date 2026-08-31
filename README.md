@@ -1,6 +1,6 @@
 # uncertainty-optimal-viewpoints
 
-Code and data for **"Active viewpoints that minimize uncertainty in depth-free robotic
+Code and data for **"Uncertainty-minimizing active viewpoint selection for depth-free robotic
 measurement of strawberry petiole length"**.
 
 The robot chooses each next viewpoint by minimizing the predicted variance of the measured
@@ -14,7 +14,7 @@ depth sensor.
 | `vision/` | Viewpoint policy, depth-free triangulation, uncertainty model, ablations and figure scripts |
 | `weights/v3.pt` | Trained YOLO11m-pose keypoint detector (crown, junction) |
 | `dataset/` | Annotated keypoint training set, 383 labeled images (336 train / 31 val / 16 test) |
-| `data/` | Per-petiole measurements and caliper reference values behind every figure and table |
+| `data/ablation/` | Per-petiole measurements and caliper reference values behind every figure and table |
 
 ## Reproducing the paper's numbers
 
@@ -22,10 +22,13 @@ The Monte-Carlo steps are seeded (`np.random.default_rng(seed=0)`), so the repor
 reproduce exactly.
 
 ```bash
-python -m vision.depth_compare --all      # Table 2 row 1, Fig. S1
-python -m vision.ci_calibration           # Section 4.4, Fig. S2
-python -m vision.ablation_parallax        # Tables 4 and 5
-python -m vision.fig_levels5              # Figure 5
+python -m vision.depth_compare --all        # Table 2 row 1, Fig. S1
+python -m vision.ci_calibration             # Section 4.4, Fig. S2
+python -m vision.parallax_stats_causal      # Tables 4 and 5 (causal scoring)
+python -m vision.fig_levels5_causal         # Figure 5 (causal scoring)
+python -m vision.width_pooled_test          # pooled width test, Section 4.3
+python -m vision.ci_error_correlation       # CI-vs-error analysis, Sections 4.3-4.4
+python -m vision.failure_decomposition      # failure decomposition, Section 4.3
 ```
 
 > **Note.** `vision/depth_compare.py` defaults to a single session when run without arguments.
@@ -44,7 +47,22 @@ a plant appears on both sides of it.
 
 Raw image sets (tens of GB) are available from the corresponding author on request. The
 crown-visibility gate of Section 3.6 calls a commercial vision-language model API, so that one
-component needs a third-party key; the prompt is reproduced in the paper's supplementary Note S1.
+component needs a third-party key; the prompt is reproduced in the paper's supplementary Text S1.
+
+## Version 1.1.0
+
+The view-selection ablation is now scored **causally**: an unvisited candidate is scored from the
+forward projection of the current 3-D estimate, never from the candidate's own observation
+(`view_selection.select_uncertainty_causal`, `ablation_parallax.select_parallax_causal`). The
+`*_causal` scripts and result files under `data/` supersede the original hindsight-scored
+ablation, whose selector is retained in `view_selection.py` for reference only and must not be
+quoted as a policy result; `fig5_data.csv` and `fig5_ceiling.csv` are regenerated from the causal
+results. Also added: the pooled interval-width test (`width_pooled_test.py`), the CI-vs-error
+analysis (`ci_error_correlation.py`), the failure decomposition (`failure_decomposition.py`),
+split-half repeatability (`repeatability.py`), the calibration-factor decomposition
+(`calib_decomp.py`), the cohort-gap analysis (`cohort_gap.py`), the causal closed-loop protocol
+(`live_nbv.py`, `data/_live_protocol.csv`), and a corrected `data/_results_combined.csv` with its
+generator (`build_combined.py`).
 
 ## Citation
 
