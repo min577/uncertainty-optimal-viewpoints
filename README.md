@@ -1,5 +1,7 @@
 # uncertainty-optimal-viewpoints
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21995471.svg)](https://doi.org/10.5281/zenodo.21995471)
+
 Code and data for **"Uncertainty-minimizing active viewpoint selection for depth-free robotic
 measurement of strawberry petiole length"**.
 
